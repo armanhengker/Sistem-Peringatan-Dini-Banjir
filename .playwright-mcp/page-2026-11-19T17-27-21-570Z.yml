@@ -1,0 +1,467 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e100]:
+        - link "Sira Logo Sira Sistem Informasi Rawan Banjir" [ref=e102] [cursor=pointer]:
+          - /url: /
+          - img "Sira Logo" [ref=e104]
+          - generic [ref=e105]:
+            - generic [ref=e106]: Sira
+            - generic [ref=e107]: Sistem Informasi Rawan Banjir
+        - navigation [ref=e108]:
+          - paragraph [ref=e109]: Menu Utama
+          - link "Dashboard" [ref=e110] [cursor=pointer]:
+            - /url: /
+          - link "Peta Sebaran" [ref=e117] [cursor=pointer]:
+            - /url: /peta
+          - link "Prakiraan Cuaca" [ref=e121] [cursor=pointer]:
+            - /url: /cuaca
+          - link "Analisis & Prediksi" [ref=e128] [cursor=pointer]:
+            - /url: /prediksi
+          - link "Data Wilayah" [ref=e133] [cursor=pointer]:
+            - /url: /wilayah
+          - link "Kalibrasi & Model" [ref=e137] [cursor=pointer]:
+            - /url: /kalibrasi
+          - link "Mitigasi & Darurat" [ref=e140] [cursor=pointer]:
+            - /url: /darurat
+        - generic [ref=e144]:
+          - generic [ref=e145]: Auto-Sync BIG × BMKG
+          - paragraph [ref=e148]: Pembaruan otomatis setiap 15 menit.
+          - paragraph [ref=e149]: 20 Nov 2026, 00:26:13 WIB
+    - generic [ref=e54]:
+      - banner [ref=e55]:
+        - generic [ref=e56]:
+          - combobox "Pilih Kelurahan" [ref=e62] [cursor=pointer]:
+            - option "Kel. Miroto (Dataran Rendah)"
+            - option "Kel. Brumbungan (Dataran Rendah)"
+            - option "Kel. Jagalan (Dataran Rendah)"
+            - option "Kel. Kranggan (Dataran Rendah)"
+            - option "Kel. Gabahan (Dataran Rendah)"
+            - option "Kel. Kembangsari (Dataran Rendah)"
+            - option "Kel. Sekayu (Dataran Rendah)"
+            - option "Kel. Pandansari (Dataran Rendah)"
+            - option "Kel. Bangunharjo (Dataran Rendah)"
+            - option "Kel. Kauman (Dataran Rendah)"
+            - option "Kel. Purwodinatan (Dataran Rendah)"
+            - option "Kel. Karangkidul (Dataran Rendah)"
+            - option "Kel. Pekunden (Dataran Rendah)"
+            - option "Kel. Pendrikan Kidul (Dataran Rendah)"
+            - option "Kel. Pendrikan Lor (Dataran Rendah)"
+            - option "Kel. Bandarharjo (Pesisir)"
+            - option "Kel. Bulu Lor (Pesisir)"
+            - option "Kel. Plombokan (Pesisir)"
+            - option "Kel. Purwosari (Pesisir)"
+            - option "Kel. Kuningan (Pesisir)"
+            - option "Kel. Panggung Lor (Pesisir)"
+            - option "Kel. Panggung Kidul (Pesisir)"
+            - option "Kel. Dadapsari (Pesisir)"
+            - option "Kel. Tanjung Mas (Pesisir)"
+            - option "Kel. Kemijen (Pesisir)"
+            - option "Kel. Rejomulyo (Dataran Rendah)"
+            - option "Kel. Mlatibaru (Dataran Rendah)"
+            - option "Kel. Mlatiharjo (Dataran Rendah)"
+            - option "Kel. Kebonagung (Dataran Rendah)"
+            - option "Kel. Bugangan (Dataran Rendah)"
+            - option "Kel. Sarirejo (Dataran Rendah)"
+            - option "Kel. Rejosari (Dataran Rendah)"
+            - option "Kel. Karangturi (Dataran Rendah)"
+            - option "Kel. Karangtempel (Dataran Rendah)"
+            - option "Kel. Tambakrejo (Pesisir)"
+            - option "Kel. Kaligawe (Dataran Rendah)"
+            - option "Kel. Sawahbesar (Dataran Rendah)"
+            - option "Kel. Sambirejo (Dataran Rendah)"
+            - option "Kel. Siwalan (Dataran Rendah)"
+            - option "Kel. Pandean Lamper (Dataran Rendah)"
+            - option "Kel. Gayamsari (Dataran Rendah)"
+            - option "Kel. Penggaron Lor (Pesisir)"
+            - option "Kel. Muktiharjo Lor (Pesisir)"
+            - option "Kel. Gebangsari (Pesisir)"
+            - option "Kel. Genuksari (Pesisir)"
+            - option "Kel. Banjardowo (Pesisir)"
+            - option "Kel. Karangroto (Pesisir)"
+            - option "Kel. Kudu (Pesisir)"
+            - option "Kel. Sembungharjo (Pesisir)"
+            - option "Kel. Bangetayu Wetan (Pesisir)"
+            - option "Kel. Bangetayu Kulon (Pesisir)"
+            - option "Kel. Trimulyo (Pesisir)"
+            - option "Kel. Terboyo Wetan (Pesisir)"
+            - option "Kel. Terboyo Kulon (Pesisir)"
+            - option "Kel. Penggaron Kidul (Dataran Rendah)"
+            - option "Kel. Tlogomulyo (Dataran Rendah)"
+            - option "Kel. Tlogosari Wetan (Dataran Rendah)"
+            - option "Kel. Tlogosari Kulon (Dataran Rendah)"
+            - option "Kel. Muktiharjo Kidul (Dataran Rendah)"
+            - option "Kel. Plamongan Sari (Dataran Rendah)"
+            - option "Kel. Gemah (Dataran Rendah)"
+            - option "Kel. Pedurungan Kidul (Dataran Rendah)"
+            - option "Kel. Pedurungan Lor (Dataran Rendah)"
+            - option "Kel. Pedurungan Tengah (Dataran Rendah)"
+            - option "Kel. Palebon (Dataran Rendah)"
+            - option "Kel. Kalicari (Dataran Rendah)"
+            - option "Kel. Bulustalan (Transisi)"
+            - option "Kel. Barusari (Transisi)"
+            - option "Kel. Randusari (Transisi)"
+            - option "Kel. Mugassari (Transisi)"
+            - option "Kel. Pleburan (Transisi)"
+            - option "Kel. Wonodri (Transisi)"
+            - option "Kel. Peterongan (Transisi)"
+            - option "Kel. Lamper Kidul (Transisi)"
+            - option "Kel. Lamper Lor (Transisi)"
+            - option "Kel. Lamper Tengah (Transisi)"
+            - option "Kel. Candi (Perbukitan)"
+            - option "Kel. Karanganyar Gunung (Perbukitan)"
+            - option "Kel. Jatingaleh (Perbukitan)"
+            - option "Kel. Kaliwiru (Perbukitan)"
+            - option "Kel. Wonotingal (Perbukitan)"
+            - option "Kel. Tegalsari (Perbukitan)"
+            - option "Kel. Jomblang (Perbukitan)"
+            - option "Kel. Sampangan (Perbukitan)"
+            - option "Kel. Bendan Duwur (Perbukitan)"
+            - option "Kel. Bendan Ngisor (Perbukitan)"
+            - option "Kel. Karangrejo (Perbukitan)"
+            - option "Kel. Gajahmungkur (Perbukitan)"
+            - option "Kel. Lempongsari (Perbukitan)"
+            - option "Kel. Petompon (Perbukitan)"
+            - option "Kel. Bendungan (Perbukitan)"
+            - option "Kel. Meteseh (Perbukitan)"
+            - option "Kel. Rowosari (Perbukitan)"
+            - option "Kel. Kramas (Perbukitan)"
+            - option "Kel. Tembalang (Perbukitan)"
+            - option "Kel. Bulusan (Perbukitan)"
+            - option "Kel. Mangunharjo (Perbukitan)"
+            - option "Kel. Sambiroto (Perbukitan)"
+            - option "Kel. Jangli (Perbukitan)"
+            - option "Kel. Tandang (Perbukitan)"
+            - option "Kel. Kedungmundu (Perbukitan)"
+            - option "Kel. Sendangguwo (Perbukitan)"
+            - option "Kel. Sendangmulyo (Perbukitan)"
+            - option "Kel. Pudakpayung (Perbukitan)"
+            - option "Kel. Gedawang (Perbukitan)"
+            - option "Kel. Jabungan (Perbukitan)"
+            - option "Kel. Padangsari (Perbukitan)"
+            - option "Kel. Banyumanik (Perbukitan)" [selected]
+            - option "Kel. Srondol Wetan (Perbukitan)"
+            - option "Kel. Pedalangan (Perbukitan)"
+            - option "Kel. Sumurboto (Perbukitan)"
+            - option "Kel. Srondol Kulon (Perbukitan)"
+            - option "Kel. Tinjomoyo (Perbukitan)"
+            - option "Kel. Ngesrep (Perbukitan)"
+            - option "Kel. Gunungpati (Perbukitan)"
+            - option "Kel. Plalangan (Perbukitan)"
+            - option "Kel. Sumurrejo (Perbukitan)"
+            - option "Kel. Pakintelan (Perbukitan)"
+            - option "Kel. Mangunsari (Perbukitan)"
+            - option "Kel. Ngijo (Perbukitan)"
+            - option "Kel. Patemon (Perbukitan)"
+            - option "Kel. Sekaran (Perbukitan)"
+            - option "Kel. Sukorejo (Perbukitan)"
+            - option "Kel. Sadeng (Perbukitan)"
+            - option "Kel. Kandri (Perbukitan)"
+            - option "Kel. Cepoko (Perbukitan)"
+            - option "Kel. Jatirejo (Perbukitan)"
+            - option "Kel. Nongkosawit (Perbukitan)"
+            - option "Kel. Pongangan (Perbukitan)"
+            - option "Kel. Kalisegoro (Perbukitan)"
+            - option "Kel. Kembangarum (Pesisir)"
+            - option "Kel. Manyaran (Pesisir)"
+            - option "Kel. Ngemplak Simongan (Pesisir)"
+            - option "Kel. Bongsari (Pesisir)"
+            - option "Kel. Bojongsalaman (Pesisir)"
+            - option "Kel. Cabean (Pesisir)"
+            - option "Kel. Salaman Mloyo (Pesisir)"
+            - option "Kel. Gisikdrono (Pesisir)"
+            - option "Kel. Kalibanteng Kidul (Pesisir)"
+            - option "Kel. Kalibanteng Kulon (Pesisir)"
+            - option "Kel. Krapyak (Pesisir)"
+            - option "Kel. Tambakharjo (Pesisir)"
+            - option "Kel. Tawangsari (Pesisir)"
+            - option "Kel. Tawangmas (Pesisir)"
+            - option "Kel. Karangayu (Pesisir)"
+            - option "Kel. Krobokan (Pesisir)"
+            - option "Kel. Cangkiran (Perbukitan)"
+            - option "Kel. Bubakan (Perbukitan)"
+            - option "Kel. Karangmalang (Perbukitan)"
+            - option "Kel. Polaman (Perbukitan)"
+            - option "Kel. Purwosari (Perbukitan)"
+            - option "Kel. Tambangan (Perbukitan)"
+            - option "Kel. Wonolopo (Perbukitan)"
+            - option "Kel. Mijen (Perbukitan)"
+            - option "Kel. Jatibarang (Perbukitan)"
+            - option "Kel. Kedungpane (Perbukitan)"
+            - option "Kel. Ngadirgo (Perbukitan)"
+            - option "Kel. Wonoplumbon (Perbukitan)"
+            - option "Kel. Pesantren (Perbukitan)"
+            - option "Kel. Jatisari (Perbukitan)"
+            - option "Kel. Podorejo (Transisi)"
+            - option "Kel. Wates (Transisi)"
+            - option "Kel. Bringin (Transisi)"
+            - option "Kel. Gondoriyo (Transisi)"
+            - option "Kel. Ngaliyan (Transisi)"
+            - option "Kel. Bambankerep (Transisi)"
+            - option "Kel. Kalipancur (Transisi)"
+            - option "Kel. Purwoyoso (Transisi)"
+            - option "Kel. Tambakaji (Transisi)"
+            - option "Kel. Wonosari (Transisi)"
+            - option "Kel. Jrakah (Pesisir)"
+            - option "Kel. Tugurejo (Pesisir)"
+            - option "Kel. Karanganyar (Pesisir)"
+            - option "Kel. Randugarut (Pesisir)"
+            - option "Kel. Mangkang Wetan (Pesisir)"
+            - option "Kel. Mangunharjo (Pesisir)"
+            - option "Kel. Mangkang Kulon (Pesisir)"
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - button "+6j" [ref=e65] [cursor=pointer]
+              - button "+12j" [ref=e66] [cursor=pointer]
+              - button "+24j" [ref=e67] [cursor=pointer]
+              - button "+48j" [ref=e68] [cursor=pointer]
+              - button "+72j" [ref=e69] [cursor=pointer]
+            - button "Sync" [ref=e70] [cursor=pointer]
+      - main [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e80]:
+              - heading "Peta Sebaran 177 Kelurahan" [level=1] [ref=e81]
+              - paragraph [ref=e82]: Klik pin kelurahan pada peta untuk melihat elevasi pasang dan cuaca BMKG (adm4) secara real-time.
+            - generic [ref=e83]: Menampilkan 177 dari 177 Kelurahan
+          - generic [ref=e84]:
+            - generic [ref=e85]:
+              - button "Semua" [ref=e86]
+              - button "Aman" [ref=e87]
+              - button "Waspada" [ref=e88]
+              - button "Siaga" [ref=e89]
+              - button "Awas" [ref=e90]
+            - generic [ref=e91]:
+              - combobox [ref=e92]:
+                - option "Semua Kecamatan (177 Kel.)" [selected]
+                - option "Kec. Semarang Tengah"
+                - option "Kec. Semarang Utara"
+                - option "Kec. Semarang Timur"
+                - option "Kec. Gayamsari"
+                - option "Kec. Genuk"
+                - option "Kec. Pedurungan"
+                - option "Kec. Semarang Selatan"
+                - option "Kec. Candisari"
+                - option "Kec. Gajahmungkur"
+                - option "Kec. Tembalang"
+                - option "Kec. Banyumanik"
+                - option "Kec. Gunungpati"
+                - option "Kec. Semarang Barat"
+                - option "Kec. Mijen"
+                - option "Kec. Ngaliyan"
+                - option "Kec. Tugu"
+              - textbox "Cari kelurahan atau kode adm4..." [ref=e93]
+          - generic [ref=e94]:
+            - generic [ref=e96]:
+              - generic:
+                - generic:
+                  - img:
+                    - generic:
+                      - generic [ref=e150] [cursor=pointer]
+                      - generic [ref=e151] [cursor=pointer]
+                      - generic [ref=e152] [cursor=pointer]
+                      - generic [ref=e153] [cursor=pointer]
+                      - generic [ref=e154] [cursor=pointer]
+                      - generic [ref=e155] [cursor=pointer]
+                      - generic [ref=e156] [cursor=pointer]
+                      - generic [ref=e157] [cursor=pointer]
+                      - generic [ref=e158] [cursor=pointer]
+                      - generic [ref=e159] [cursor=pointer]
+                      - generic [ref=e160] [cursor=pointer]
+                      - generic [ref=e161] [cursor=pointer]
+                      - generic [ref=e162] [cursor=pointer]
+                      - generic [ref=e163] [cursor=pointer]
+                      - generic [ref=e164] [cursor=pointer]
+                      - generic [ref=e165] [cursor=pointer]
+                      - generic [ref=e166] [cursor=pointer]
+                      - generic [ref=e167] [cursor=pointer]
+                      - generic [ref=e168] [cursor=pointer]
+                      - generic [ref=e169] [cursor=pointer]
+                      - generic [ref=e170] [cursor=pointer]
+                      - generic [ref=e171] [cursor=pointer]
+                      - generic [ref=e172] [cursor=pointer]
+                      - generic [ref=e173] [cursor=pointer]
+                      - generic [ref=e174] [cursor=pointer]
+                      - generic [ref=e175] [cursor=pointer]
+                      - generic [ref=e176] [cursor=pointer]
+                      - generic [ref=e177] [cursor=pointer]
+                      - generic [ref=e178] [cursor=pointer]
+                      - generic [ref=e179] [cursor=pointer]
+                      - generic [ref=e180] [cursor=pointer]
+                      - generic [ref=e181] [cursor=pointer]
+                      - generic [ref=e182] [cursor=pointer]
+                      - generic [ref=e183] [cursor=pointer]
+                      - generic [ref=e184] [cursor=pointer]
+                      - generic [ref=e185] [cursor=pointer]
+                      - generic [ref=e186] [cursor=pointer]
+                      - generic [ref=e187] [cursor=pointer]
+                      - generic [ref=e188] [cursor=pointer]
+                      - generic [ref=e189] [cursor=pointer]
+                      - generic [ref=e190] [cursor=pointer]
+                      - generic [ref=e191] [cursor=pointer]
+                      - generic [ref=e192] [cursor=pointer]
+                      - generic [ref=e193] [cursor=pointer]
+                      - generic [ref=e194] [cursor=pointer]
+                      - generic [ref=e195] [cursor=pointer]
+                      - generic [ref=e196] [cursor=pointer]
+                      - generic [ref=e197] [cursor=pointer]
+                      - generic [ref=e198] [cursor=pointer]
+                      - generic [ref=e199] [cursor=pointer]
+                      - generic [ref=e200] [cursor=pointer]
+                      - generic [ref=e201] [cursor=pointer]
+                      - generic [ref=e202] [cursor=pointer]
+                      - generic [ref=e203] [cursor=pointer]
+                      - generic [ref=e204] [cursor=pointer]
+                      - generic [ref=e205] [cursor=pointer]
+                      - generic [ref=e206] [cursor=pointer]
+                      - generic [ref=e207] [cursor=pointer]
+                      - generic [ref=e208] [cursor=pointer]
+                      - generic [ref=e209] [cursor=pointer]
+                      - generic [ref=e210] [cursor=pointer]
+                      - generic [ref=e211] [cursor=pointer]
+                      - generic [ref=e212] [cursor=pointer]
+                      - generic [ref=e213] [cursor=pointer]
+                      - generic [ref=e214] [cursor=pointer]
+                      - generic [ref=e215] [cursor=pointer]
+                      - generic [ref=e216] [cursor=pointer]
+                      - generic [ref=e217] [cursor=pointer]
+                      - generic [ref=e218] [cursor=pointer]
+                      - generic [ref=e219] [cursor=pointer]
+                      - generic [ref=e220] [cursor=pointer]
+                      - generic [ref=e221] [cursor=pointer]
+                      - generic [ref=e222] [cursor=pointer]
+                      - generic [ref=e223] [cursor=pointer]
+                      - generic [ref=e224] [cursor=pointer]
+                      - generic [ref=e225] [cursor=pointer]
+                      - generic [ref=e226] [cursor=pointer]
+                      - generic [ref=e227] [cursor=pointer]
+                      - generic [ref=e228] [cursor=pointer]
+                      - generic [ref=e229] [cursor=pointer]
+                      - generic [ref=e230] [cursor=pointer]
+                      - generic [ref=e231] [cursor=pointer]
+                      - generic [ref=e232] [cursor=pointer]
+                      - generic [ref=e233] [cursor=pointer]
+                      - generic [ref=e234] [cursor=pointer]
+                      - generic [ref=e235] [cursor=pointer]
+                      - generic [ref=e236] [cursor=pointer]
+                      - generic [ref=e237] [cursor=pointer]
+                      - generic [ref=e238] [cursor=pointer]
+                      - generic [ref=e239] [cursor=pointer]
+                      - generic [ref=e240] [cursor=pointer]
+                      - generic [ref=e241] [cursor=pointer]
+                      - generic [ref=e242] [cursor=pointer]
+                      - generic [ref=e243] [cursor=pointer]
+                      - generic [ref=e244] [cursor=pointer]
+                      - generic [ref=e245] [cursor=pointer]
+                      - generic [ref=e246] [cursor=pointer]
+                      - generic [ref=e247] [cursor=pointer]
+                      - generic [ref=e248] [cursor=pointer]
+                      - generic [ref=e249] [cursor=pointer]
+                      - generic [ref=e250] [cursor=pointer]
+                      - generic [ref=e251] [cursor=pointer]
+                      - generic [ref=e252] [cursor=pointer]
+                      - generic [ref=e253] [cursor=pointer]
+                      - generic [ref=e254] [cursor=pointer]
+                      - generic [ref=e255] [cursor=pointer]
+                      - generic [ref=e256] [cursor=pointer]
+                      - generic [ref=e257] [cursor=pointer]
+                      - generic [ref=e258] [cursor=pointer]
+                      - generic [ref=e259] [cursor=pointer]
+                      - generic [ref=e260] [cursor=pointer]
+                      - generic [ref=e261] [cursor=pointer]
+                      - generic [ref=e262] [cursor=pointer]
+                      - generic [ref=e263] [cursor=pointer]
+                      - generic [ref=e264] [cursor=pointer]
+                      - generic [ref=e265] [cursor=pointer]
+                      - generic [ref=e266] [cursor=pointer]
+                      - generic [ref=e267] [cursor=pointer]
+                      - generic [ref=e268] [cursor=pointer]
+                      - generic [ref=e269] [cursor=pointer]
+                      - generic [ref=e270] [cursor=pointer]
+                      - generic [ref=e271] [cursor=pointer]
+                      - generic [ref=e272] [cursor=pointer]
+                      - generic [ref=e273] [cursor=pointer]
+                      - generic [ref=e274] [cursor=pointer]
+                      - generic [ref=e275] [cursor=pointer]
+                      - generic [ref=e276] [cursor=pointer]
+                      - generic [ref=e277] [cursor=pointer]
+                      - generic [ref=e278] [cursor=pointer]
+                      - generic [ref=e279] [cursor=pointer]
+                      - generic [ref=e280] [cursor=pointer]
+                      - generic [ref=e281] [cursor=pointer]
+                      - generic [ref=e282] [cursor=pointer]
+                      - generic [ref=e283] [cursor=pointer]
+                      - generic [ref=e284] [cursor=pointer]
+                      - generic [ref=e285] [cursor=pointer]
+                      - generic [ref=e286] [cursor=pointer]
+                      - generic [ref=e287] [cursor=pointer]
+                      - generic [ref=e288] [cursor=pointer]
+                      - generic [ref=e289] [cursor=pointer]
+                      - generic [ref=e290] [cursor=pointer]
+                      - generic [ref=e291] [cursor=pointer]
+                      - generic [ref=e292] [cursor=pointer]
+                      - generic [ref=e293] [cursor=pointer]
+                      - generic [ref=e294] [cursor=pointer]
+                      - generic [ref=e295] [cursor=pointer]
+                      - generic [ref=e296] [cursor=pointer]
+                      - generic [ref=e297] [cursor=pointer]
+                      - generic [ref=e298] [cursor=pointer]
+                      - generic [ref=e299] [cursor=pointer]
+                      - generic [ref=e300] [cursor=pointer]
+                      - generic [ref=e301] [cursor=pointer]
+                      - generic [ref=e302] [cursor=pointer]
+                      - generic [ref=e303] [cursor=pointer]
+                      - generic [ref=e304] [cursor=pointer]
+                      - generic [ref=e305] [cursor=pointer]
+                      - generic [ref=e306] [cursor=pointer]
+                      - generic [ref=e307] [cursor=pointer]
+                      - generic [ref=e308] [cursor=pointer]
+                      - generic [ref=e309] [cursor=pointer]
+                      - generic [ref=e310] [cursor=pointer]
+                      - generic [ref=e311] [cursor=pointer]
+                      - generic [ref=e312] [cursor=pointer]
+                      - generic [ref=e313] [cursor=pointer]
+                      - generic [ref=e314] [cursor=pointer]
+                      - generic [ref=e315] [cursor=pointer]
+                      - generic [ref=e316] [cursor=pointer]
+                      - generic [ref=e317] [cursor=pointer]
+                      - generic [ref=e318] [cursor=pointer]
+                      - generic [ref=e319] [cursor=pointer]
+                      - generic [ref=e320] [cursor=pointer]
+                      - generic [ref=e321] [cursor=pointer]
+                      - generic [ref=e322] [cursor=pointer]
+                      - generic [ref=e323] [cursor=pointer]
+                      - generic [ref=e324] [cursor=pointer]
+                      - generic [ref=e325] [cursor=pointer]
+              - generic:
+                - generic [ref=e326]:
+                  - button "Zoom in" [ref=e327] [cursor=pointer]: +
+                  - button "Zoom out" [ref=e328] [cursor=pointer]: −
+                - generic [ref=e329]:
+                  - link "Leaflet" [ref=e330] [cursor=pointer]:
+                    - /url: https://leafletjs.com
+                  - text: "| © OpenStreetMap"
+            - generic [ref=e97]:
+              - generic [ref=e335]:
+                - generic [ref=e336]:
+                  - generic [ref=e337]:
+                    - paragraph [ref=e338]: Detail Kelurahan
+                    - heading "Kel. Banyumanik" [level=2] [ref=e339]
+                    - paragraph [ref=e340]: Kec. Banyumanik • Zona Perbukitan • BMKG 33.74.11.1005
+                  - generic [ref=e341]: Aman
+                - paragraph [ref=e342]: Kel. Banyumanik, Kec. Banyumanik — Kawasan perbukitan selatan dengan curah hujan orografis tinggi.
+                - generic [ref=e343]:
+                  - generic [ref=e344]:
+                    - paragraph [ref=e345]: Puncak Efektif (+24j)
+                    - paragraph [ref=e346]: 0.44 m
+                  - generic [ref=e347]:
+                    - paragraph [ref=e348]: Cuaca BMKG
+                    - paragraph [ref=e349]: 23°C • Hujan Ringan
+                  - generic [ref=e350]:
+                    - paragraph [ref=e351]: Ambang Waspada
+                    - paragraph [ref=e352]: 0.8 m
+                  - generic [ref=e353]:
+                    - paragraph [ref=e354]: Ambang Siaga
+                    - paragraph [ref=e355]: 1 m
+              - button "Lihat Prakiraan Cuaca Kel. Banyumanik →" [ref=e356]
+  - alert [ref=e99]

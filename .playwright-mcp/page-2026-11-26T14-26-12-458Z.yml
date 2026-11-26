@@ -1,0 +1,937 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "PantauBanjir Kota Semarang" [ref=e5] [cursor=pointer]:
+        - /url: https://pantaubanjir.semarangkota.go.id
+        - generic [ref=e7]:
+          - generic [ref=e8]: PantauBanjir
+          - generic [ref=e9]: Kota Semarang
+      - navigation [ref=e10]:
+        - link "Beranda" [ref=e11] [cursor=pointer]:
+          - /url: https://pantaubanjir.semarangkota.go.id
+        - link "CCTV" [ref=e12] [cursor=pointer]:
+          - /url: https://pantaubanjir.semarangkota.go.id/cctv
+        - link "Stasiun" [ref=e13] [cursor=pointer]:
+          - /url: https://pantaubanjir.semarangkota.go.id/stasiun
+        - link "Info" [ref=e14] [cursor=pointer]:
+          - /url: https://pantaubanjir.semarangkota.go.id/info
+      - button "Ganti tema terang atau gelap" [ref=e15]
+      - link "112" [ref=e18] [cursor=pointer]:
+        - /url: tel:112
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "CCTV Pantau Banjir" [level=1] [ref=e24]
+        - paragraph [ref=e25]: Pantau kondisi sungai, titik genangan, dan rumah pompa secara langsung. Ketuk kamera untuk memutar siaran.
+      - searchbox "Cari nama atau lokasi kamera…" [ref=e29]
+      - generic [ref=e30]:
+        - button "Semua" [ref=e31]
+        - button "Sungai" [ref=e32]
+        - button "Genangan Air" [ref=e33]
+        - button "Rumah Pompa" [ref=e34]
+      - generic [ref=e35]:
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - button "Putar siaran SBF N1" [ref=e39]:
+              - generic [ref=e43]: Ketuk untuk putar
+            - generic [ref=e44]: LIVE
+          - generic [ref=e47]:
+            - heading "SBF N1" [level=3] [ref=e48]
+            - generic [ref=e49]: Sungai
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - button "Putar siaran Banger-Out" [ref=e53]:
+              - generic [ref=e57]: Ketuk untuk putar
+            - generic [ref=e58]: LIVE
+          - generic [ref=e61]:
+            - heading "Banger-Out" [level=3] [ref=e62]
+            - generic [ref=e63]: Sungai
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - button "Putar siaran Banger-SD-IN" [ref=e67]:
+              - generic [ref=e71]: Ketuk untuk putar
+            - generic [ref=e72]: LIVE
+          - generic [ref=e75]:
+            - heading "Banger-SD-IN" [level=3] [ref=e76]
+            - generic [ref=e77]: Sungai
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - button "Putar siaran Progo-IN" [ref=e81]:
+              - generic [ref=e85]: Ketuk untuk putar
+            - generic [ref=e86]: LIVE
+          - generic [ref=e89]:
+            - heading "Progo-IN" [level=3] [ref=e90]
+            - generic [ref=e91]: Sungai
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - button "Putar siaran Progo-OUT" [ref=e95]:
+              - generic [ref=e99]: Ketuk untuk putar
+            - generic [ref=e100]: LIVE
+          - generic [ref=e103]:
+            - heading "Progo-OUT" [level=3] [ref=e104]
+            - generic [ref=e105]: Sungai
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - button "Putar siaran Muktiharjo-Kolam" [ref=e109]:
+              - generic [ref=e113]: Ketuk untuk putar
+            - generic [ref=e114]: LIVE
+          - generic [ref=e117]:
+            - heading "Muktiharjo-Kolam" [level=3] [ref=e118]
+            - generic [ref=e119]: Sungai
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - button "Putar siaran KP.Kali-OUT" [ref=e123]:
+              - generic [ref=e127]: Ketuk untuk putar
+            - generic [ref=e128]: LIVE
+          - generic [ref=e131]:
+            - heading "KP.Kali-OUT" [level=3] [ref=e132]
+            - generic [ref=e133]: Sungai
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - button "Putar siaran KP.Kali-IN" [ref=e137]:
+              - generic [ref=e141]: Ketuk untuk putar
+            - generic [ref=e142]: LIVE
+          - generic [ref=e145]:
+            - heading "KP.Kali-IN" [level=3] [ref=e146]
+            - generic [ref=e147]: Sungai
+        - generic [ref=e149]:
+          - generic [ref=e150]:
+            - button "Putar siaran Manggis-IN" [ref=e151]:
+              - generic [ref=e155]: Ketuk untuk putar
+            - generic [ref=e156]: LIVE
+          - generic [ref=e159]:
+            - heading "Manggis-IN" [level=3] [ref=e160]
+            - generic [ref=e161]: Sungai
+        - generic [ref=e163]:
+          - generic [ref=e164]:
+            - button "Putar siaran Banjardowo-IN" [ref=e165]:
+              - generic [ref=e169]: Ketuk untuk putar
+            - generic [ref=e170]: LIVE
+          - generic [ref=e173]:
+            - heading "Banjardowo-IN" [level=3] [ref=e174]
+            - generic [ref=e175]: Sungai
+        - generic [ref=e177]:
+          - generic [ref=e178]:
+            - button "Putar siaran Gudang Senjata_Out" [ref=e179]:
+              - generic [ref=e183]: Ketuk untuk putar
+            - generic [ref=e184]: LIVE
+          - generic [ref=e187]:
+            - heading "Gudang Senjata_Out" [level=3] [ref=e188]
+            - generic [ref=e189]: Sungai
+        - generic [ref=e191]:
+          - generic [ref=e192]:
+            - button "Putar siaran Gdg Senjata-IN" [ref=e193]:
+              - generic [ref=e197]: Ketuk untuk putar
+            - generic [ref=e198]: LIVE
+          - generic [ref=e201]:
+            - heading "Gdg Senjata-IN" [level=3] [ref=e202]
+            - generic [ref=e203]: Sungai
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - button "Putar siaran KS-Kolam" [ref=e207]:
+              - generic [ref=e211]: Ketuk untuk putar
+            - generic [ref=e212]: LIVE
+          - generic [ref=e215]:
+            - heading "KS-Kolam" [level=3] [ref=e216]
+            - generic [ref=e217]: Sungai
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - button "Putar siaran TITIK NOL" [ref=e221]:
+              - generic [ref=e225]: Ketuk untuk putar
+            - generic [ref=e226]: LIVE
+          - generic [ref=e229]:
+            - heading "TITIK NOL" [level=3] [ref=e230]
+            - generic [ref=e231]: Sungai
+        - generic [ref=e233]:
+          - generic [ref=e234]:
+            - button "Putar siaran Semarang Indah_IN" [ref=e235]:
+              - generic [ref=e239]: Ketuk untuk putar
+            - generic [ref=e240]: LIVE
+          - generic [ref=e243]:
+            - heading "Semarang Indah_IN" [level=3] [ref=e244]
+            - generic [ref=e245]: Sungai
+        - generic [ref=e247]:
+          - generic [ref=e248]:
+            - button "Putar siaran Semarang Indah_OUT" [ref=e249]:
+              - generic [ref=e253]: Ketuk untuk putar
+            - generic [ref=e254]: LIVE
+          - generic [ref=e257]:
+            - heading "Semarang Indah_OUT" [level=3] [ref=e258]
+            - generic [ref=e259]: Sungai
+        - generic [ref=e261]:
+          - generic [ref=e262]:
+            - button "Putar siaran IPdome-Polder Tawang" [ref=e263]:
+              - generic [ref=e267]: Ketuk untuk putar
+            - generic [ref=e268]: LIVE
+          - generic [ref=e271]:
+            - heading "IPdome-Polder Tawang" [level=3] [ref=e272]
+            - generic [ref=e273]: Sungai
+        - generic [ref=e275]:
+          - generic [ref=e276]:
+            - button "Putar siaran Banger-IN" [ref=e277]:
+              - generic [ref=e281]: Ketuk untuk putar
+            - generic [ref=e282]: LIVE
+          - generic [ref=e285]:
+            - heading "Banger-IN" [level=3] [ref=e286]
+            - generic [ref=e287]: Sungai
+        - generic [ref=e289]:
+          - generic [ref=e290]:
+            - button "Putar siaran SBF N2" [ref=e291]:
+              - generic [ref=e295]: Ketuk untuk putar
+            - generic [ref=e296]: LIVE
+          - generic [ref=e299]:
+            - heading "SBF N2" [level=3] [ref=e300]
+            - generic [ref=e301]: Sungai
+        - generic [ref=e303]:
+          - generic [ref=e304]:
+            - button "Putar siaran IPdome-Madukoro" [ref=e305]:
+              - generic [ref=e309]: Ketuk untuk putar
+            - generic [ref=e310]: LIVE
+          - generic [ref=e313]:
+            - heading "IPdome-Madukoro" [level=3] [ref=e314]
+            - generic [ref=e315]: Sungai
+        - generic [ref=e317]:
+          - generic [ref=e318]:
+            - button "Putar siaran Bulu Drain-OUT" [ref=e319]:
+              - generic [ref=e323]: Ketuk untuk putar
+            - generic [ref=e324]: LIVE
+          - generic [ref=e327]:
+            - heading "Bulu Drain-OUT" [level=3] [ref=e328]
+            - generic [ref=e329]: Sungai
+        - generic [ref=e331]:
+          - generic [ref=e332]:
+            - button "Putar siaran SUPRIYADI" [ref=e333]:
+              - generic [ref=e337]: Ketuk untuk putar
+            - generic [ref=e338]: LIVE
+          - generic [ref=e341]:
+            - heading "SUPRIYADI" [level=3] [ref=e342]
+            - generic [ref=e343]: Genangan Air
+        - generic [ref=e345]:
+          - generic [ref=e346]:
+            - button "Putar siaran PETERONGAN" [ref=e347]:
+              - generic [ref=e351]: Ketuk untuk putar
+            - generic [ref=e352]: LIVE
+          - generic [ref=e355]:
+            - heading "PETERONGAN" [level=3] [ref=e356]
+            - generic [ref=e357]: Genangan Air
+        - generic [ref=e359]:
+          - generic [ref=e360]:
+            - button "Putar siaran JRAKAH" [ref=e361]:
+              - generic [ref=e365]: Ketuk untuk putar
+            - generic [ref=e366]: LIVE
+          - generic [ref=e369]:
+            - heading "JRAKAH" [level=3] [ref=e370]
+            - generic [ref=e371]: Genangan Air
+        - generic [ref=e373]:
+          - generic [ref=e374]:
+            - button "Putar siaran SP. AKPOL" [ref=e375]:
+              - generic [ref=e379]: Ketuk untuk putar
+            - generic [ref=e380]: LIVE
+          - generic [ref=e383]:
+            - heading "SP. AKPOL" [level=3] [ref=e384]
+            - generic [ref=e385]: Genangan Air
+        - generic [ref=e387]:
+          - generic [ref=e388]:
+            - button "Putar siaran Tugumuda 3" [ref=e389]:
+              - generic [ref=e393]: Ketuk untuk putar
+            - generic [ref=e394]: LIVE
+          - generic [ref=e397]:
+            - heading "Tugumuda 3" [level=3] [ref=e398]
+            - generic [ref=e399]: Genangan Air
+        - generic [ref=e401]:
+          - generic [ref=e402]:
+            - button "Putar siaran SIMPANG LIMA 1 360" [ref=e403]:
+              - generic [ref=e407]: Ketuk untuk putar
+            - generic [ref=e408]: LIVE
+          - generic [ref=e411]:
+            - heading "SIMPANG LIMA 1 360" [level=3] [ref=e412]
+            - generic [ref=e413]: Genangan Air
+        - generic [ref=e415]:
+          - generic [ref=e416]:
+            - button "Putar siaran SIMPANG LIMA 2" [ref=e417]:
+              - generic [ref=e421]: Ketuk untuk putar
+            - generic [ref=e422]: LIVE
+          - generic [ref=e425]:
+            - heading "SIMPANG LIMA 2" [level=3] [ref=e426]
+            - generic [ref=e427]: Genangan Air
+        - generic [ref=e429]:
+          - generic [ref=e430]:
+            - button "Putar siaran Bea Cukai" [ref=e431]:
+              - generic [ref=e435]: Ketuk untuk putar
+            - generic [ref=e436]: LIVE
+          - generic [ref=e439]:
+            - heading "Bea Cukai" [level=3] [ref=e440]
+            - generic [ref=e441]: Genangan Air
+        - generic [ref=e443]:
+          - generic [ref=e444]:
+            - button "Putar siaran INDRAPRASTA-IMAM BONJOL" [ref=e445]:
+              - generic [ref=e449]: Ketuk untuk putar
+            - generic [ref=e450]: LIVE
+          - generic [ref=e453]:
+            - heading "INDRAPRASTA-IMAM BONJOL" [level=3] [ref=e454]
+            - generic [ref=e455]: Genangan Air
+        - generic [ref=e457]:
+          - generic [ref=e458]:
+            - button "Putar siaran TLOGOSARI" [ref=e459]:
+              - generic [ref=e463]: Ketuk untuk putar
+            - generic [ref=e464]: LIVE
+          - generic [ref=e467]:
+            - heading "TLOGOSARI" [level=3] [ref=e468]
+            - generic [ref=e469]: Genangan Air
+        - generic [ref=e471]:
+          - generic [ref=e472]:
+            - button "Putar siaran Jembatan Mberok" [ref=e473]:
+              - generic [ref=e477]: Ketuk untuk putar
+            - generic [ref=e478]: LIVE
+          - generic [ref=e481]:
+            - heading "Jembatan Mberok" [level=3] [ref=e482]
+            - generic [ref=e483]: Genangan Air
+        - generic [ref=e485]:
+          - generic [ref=e486]:
+            - button "Putar siaran DPU-Museum Kota Lama" [ref=e487]:
+              - generic [ref=e491]: Ketuk untuk putar
+            - generic [ref=e492]: LIVE
+          - generic [ref=e495]:
+            - heading "DPU-Museum Kota Lama" [level=3] [ref=e496]
+            - generic [ref=e497]: Genangan Air
+        - generic [ref=e499]:
+          - generic [ref=e500]:
+            - button "Putar siaran DPU-Plumbon Mangkang" [ref=e501]:
+              - generic [ref=e505]: Ketuk untuk putar
+            - generic [ref=e506]: LIVE
+          - generic [ref=e509]:
+            - heading "DPU-Plumbon Mangkang" [level=3] [ref=e510]
+            - generic [ref=e511]: Genangan Air
+        - generic [ref=e513]:
+          - generic [ref=e514]:
+            - button "Putar siaran DPU-Kel.Wonosari" [ref=e515]:
+              - generic [ref=e519]: Ketuk untuk putar
+            - generic [ref=e520]: LIVE
+          - generic [ref=e523]:
+            - heading "DPU-Kel.Wonosari" [level=3] [ref=e524]
+            - generic [ref=e525]: Genangan Air
+        - generic [ref=e527]:
+          - generic [ref=e528]:
+            - button "Putar siaran DPU-Terowongan Soetta USM" [ref=e529]:
+              - generic [ref=e533]: Ketuk untuk putar
+            - generic [ref=e534]: LIVE
+          - generic [ref=e537]:
+            - heading "DPU-Terowongan Soetta USM" [level=3] [ref=e538]
+            - generic [ref=e539]: Genangan Air
+        - generic [ref=e541]:
+          - generic [ref=e542]:
+            - button "Putar siaran DPU_Pahlawan" [ref=e543]:
+              - generic [ref=e547]: Ketuk untuk putar
+            - generic [ref=e548]: LIVE
+          - generic [ref=e551]:
+            - heading "DPU_Pahlawan" [level=3] [ref=e552]
+            - generic [ref=e553]: Genangan Air
+        - generic [ref=e555]:
+          - generic [ref=e556]:
+            - button "Putar siaran Bawah Tol X3W_OUT" [ref=e557]:
+              - generic [ref=e561]: Ketuk untuk putar
+            - generic [ref=e562]: LIVE
+          - generic [ref=e565]:
+            - heading "Bawah Tol X3W_OUT" [level=3] [ref=e566]
+            - generic [ref=e567]: Genangan Air
+        - generic [ref=e569]:
+          - generic [ref=e570]:
+            - button "Putar siaran Bawah Tol X3W_IN" [ref=e571]:
+              - generic [ref=e575]: Ketuk untuk putar
+            - generic [ref=e576]: LIVE
+          - generic [ref=e579]:
+            - heading "Bawah Tol X3W_IN" [level=3] [ref=e580]
+            - generic [ref=e581]: Genangan Air
+        - generic [ref=e583]:
+          - generic [ref=e584]:
+            - button "Putar siaran Puri Anjasmoro_OUT" [ref=e585]:
+              - generic [ref=e589]: Ketuk untuk putar
+            - generic [ref=e590]: LIVE
+          - generic [ref=e593]:
+            - heading "Puri Anjasmoro_OUT" [level=3] [ref=e594]
+            - generic [ref=e595]: Genangan Air
+        - generic [ref=e597]:
+          - generic [ref=e598]:
+            - button "Putar siaran SBF C2" [ref=e599]:
+              - generic [ref=e603]: Ketuk untuk putar
+            - generic [ref=e604]: LIVE
+          - generic [ref=e607]:
+            - heading "SBF C2" [level=3] [ref=e608]
+            - generic [ref=e609]: Rumah Pompa
+        - generic [ref=e611]:
+          - generic [ref=e612]:
+            - button "Putar siaran SBF N1" [ref=e613]:
+              - generic [ref=e617]: Ketuk untuk putar
+            - generic [ref=e618]: LIVE
+          - generic [ref=e621]:
+            - heading "SBF N1" [level=3] [ref=e622]
+            - generic [ref=e623]: Rumah Pompa
+        - generic [ref=e625]:
+          - generic [ref=e626]:
+            - button "Putar siaran Kartini-Tanki" [ref=e627]:
+              - generic [ref=e631]: Ketuk untuk putar
+            - generic [ref=e632]: LIVE
+          - generic [ref=e635]:
+            - heading "Kartini-Tanki" [level=3] [ref=e636]
+            - generic [ref=e637]: Rumah Pompa
+        - generic [ref=e639]:
+          - generic [ref=e640]:
+            - button "Putar siaran Kartini-IN" [ref=e641]:
+              - generic [ref=e645]: Ketuk untuk putar
+            - generic [ref=e646]: LIVE
+          - generic [ref=e649]:
+            - heading "Kartini-IN" [level=3] [ref=e650]
+            - generic [ref=e651]: Rumah Pompa
+        - generic [ref=e653]:
+          - generic [ref=e654]:
+            - button "Putar siaran Kartini-Gerbang Depan" [ref=e655]:
+              - generic [ref=e659]: Ketuk untuk putar
+            - generic [ref=e660]: LIVE
+          - generic [ref=e663]:
+            - heading "Kartini-Gerbang Depan" [level=3] [ref=e664]
+            - generic [ref=e665]: Rumah Pompa
+        - generic [ref=e667]:
+          - generic [ref=e668]:
+            - button "Putar siaran KS-POMPA" [ref=e669]:
+              - generic [ref=e673]: Ketuk untuk putar
+            - generic [ref=e674]: LIVE
+          - generic [ref=e677]:
+            - heading "KS-POMPA" [level=3] [ref=e678]
+            - generic [ref=e679]: Rumah Pompa
+        - generic [ref=e681]:
+          - generic [ref=e682]:
+            - button "Putar siaran KS-Lorong Genset-1" [ref=e683]:
+              - generic [ref=e687]: Ketuk untuk putar
+            - generic [ref=e688]: LIVE
+          - generic [ref=e691]:
+            - heading "KS-Lorong Genset-1" [level=3] [ref=e692]
+            - generic [ref=e693]: Rumah Pompa
+        - generic [ref=e695]:
+          - generic [ref=e696]:
+            - button "Putar siaran KS-Genset" [ref=e697]:
+              - generic [ref=e701]: Ketuk untuk putar
+            - generic [ref=e702]: LIVE
+          - generic [ref=e705]:
+            - heading "KS-Genset" [level=3] [ref=e706]
+            - generic [ref=e707]: Rumah Pompa
+        - generic [ref=e709]:
+          - generic [ref=e710]:
+            - button "Putar siaran Banger-Tanki" [ref=e711]:
+              - generic [ref=e715]: Ketuk untuk putar
+            - generic [ref=e716]: LIVE
+          - generic [ref=e719]:
+            - heading "Banger-Tanki" [level=3] [ref=e720]
+            - generic [ref=e721]: Rumah Pompa
+        - generic [ref=e723]:
+          - generic [ref=e724]:
+            - button "Putar siaran Banger-Out" [ref=e725]:
+              - generic [ref=e729]: Ketuk untuk putar
+            - generic [ref=e730]: LIVE
+          - generic [ref=e733]:
+            - heading "Banger-Out" [level=3] [ref=e734]
+            - generic [ref=e735]: Rumah Pompa
+        - generic [ref=e737]:
+          - generic [ref=e738]:
+            - button "Putar siaran Banger-Lorong Pompa" [ref=e739]:
+              - generic [ref=e743]: Ketuk untuk putar
+            - generic [ref=e744]: LIVE
+          - generic [ref=e747]:
+            - heading "Banger-Lorong Pompa" [level=3] [ref=e748]
+            - generic [ref=e749]: Rumah Pompa
+        - generic [ref=e751]:
+          - generic [ref=e752]:
+            - button "Putar siaran Banger-SD-IN" [ref=e753]:
+              - generic [ref=e757]: Ketuk untuk putar
+            - generic [ref=e758]: LIVE
+          - generic [ref=e761]:
+            - heading "Banger-SD-IN" [level=3] [ref=e762]
+            - generic [ref=e763]: Rumah Pompa
+        - generic [ref=e765]:
+          - generic [ref=e766]:
+            - button "Putar siaran Progo-IN" [ref=e767]:
+              - generic [ref=e771]: Ketuk untuk putar
+            - generic [ref=e772]: LIVE
+          - generic [ref=e775]:
+            - heading "Progo-IN" [level=3] [ref=e776]
+            - generic [ref=e777]: Rumah Pompa
+        - generic [ref=e779]:
+          - generic [ref=e780]:
+            - button "Putar siaran Progo-OUT" [ref=e781]:
+              - generic [ref=e785]: Ketuk untuk putar
+            - generic [ref=e786]: LIVE
+          - generic [ref=e789]:
+            - heading "Progo-OUT" [level=3] [ref=e790]
+            - generic [ref=e791]: Rumah Pompa
+        - generic [ref=e793]:
+          - generic [ref=e794]:
+            - button "Putar siaran Muktiharjo-Kolam" [ref=e795]:
+              - generic [ref=e799]: Ketuk untuk putar
+            - generic [ref=e800]: LIVE
+          - generic [ref=e803]:
+            - heading "Muktiharjo-Kolam" [level=3] [ref=e804]
+            - generic [ref=e805]: Rumah Pompa
+        - generic [ref=e807]:
+          - generic [ref=e808]:
+            - button "Putar siaran Muktiharjo _Tanki" [ref=e809]:
+              - generic [ref=e813]: Ketuk untuk putar
+            - generic [ref=e814]: LIVE
+          - generic [ref=e817]:
+            - heading "Muktiharjo _Tanki" [level=3] [ref=e818]
+            - generic [ref=e819]: Rumah Pompa
+        - generic [ref=e821]:
+          - generic [ref=e822]:
+            - button "Putar siaran KP.Kali-OUT" [ref=e823]:
+              - generic [ref=e827]: Ketuk untuk putar
+            - generic [ref=e828]: LIVE
+          - generic [ref=e831]:
+            - heading "KP.Kali-OUT" [level=3] [ref=e832]
+            - generic [ref=e833]: Rumah Pompa
+        - generic [ref=e835]:
+          - generic [ref=e836]:
+            - button "Putar siaran KP.Kali-IN" [ref=e837]:
+              - generic [ref=e841]: Ketuk untuk putar
+            - generic [ref=e842]: LIVE
+          - generic [ref=e845]:
+            - heading "KP.Kali-IN" [level=3] [ref=e846]
+            - generic [ref=e847]: Rumah Pompa
+        - generic [ref=e849]:
+          - generic [ref=e850]:
+            - button "Putar siaran Manggis-OUT" [ref=e851]:
+              - generic [ref=e855]: Ketuk untuk putar
+            - generic [ref=e856]: LIVE
+          - generic [ref=e859]:
+            - heading "Manggis-OUT" [level=3] [ref=e860]
+            - generic [ref=e861]: Rumah Pompa
+        - generic [ref=e863]:
+          - generic [ref=e864]:
+            - button "Putar siaran Manggis-IN" [ref=e865]:
+              - generic [ref=e869]: Ketuk untuk putar
+            - generic [ref=e870]: LIVE
+          - generic [ref=e873]:
+            - heading "Manggis-IN" [level=3] [ref=e874]
+            - generic [ref=e875]: Rumah Pompa
+        - generic [ref=e877]:
+          - generic [ref=e878]:
+            - button "Putar siaran Majapahit-IN" [ref=e879]:
+              - generic [ref=e883]: Ketuk untuk putar
+            - generic [ref=e884]: LIVE
+          - generic [ref=e887]:
+            - heading "Majapahit-IN" [level=3] [ref=e888]
+            - generic [ref=e889]: Rumah Pompa
+        - generic [ref=e891]:
+          - generic [ref=e892]:
+            - button "Putar siaran Majapahit-OUT" [ref=e893]:
+              - generic [ref=e897]: Ketuk untuk putar
+            - generic [ref=e898]: LIVE
+          - generic [ref=e901]:
+            - heading "Majapahit-OUT" [level=3] [ref=e902]
+            - generic [ref=e903]: Rumah Pompa
+        - generic [ref=e905]:
+          - generic [ref=e906]:
+            - button "Putar siaran Banjardowo-OUT" [ref=e907]:
+              - generic [ref=e911]: Ketuk untuk putar
+            - generic [ref=e912]: LIVE
+          - generic [ref=e915]:
+            - heading "Banjardowo-OUT" [level=3] [ref=e916]
+            - generic [ref=e917]: Rumah Pompa
+        - generic [ref=e919]:
+          - generic [ref=e920]:
+            - button "Putar siaran Banjardowo-IN" [ref=e921]:
+              - generic [ref=e925]: Ketuk untuk putar
+            - generic [ref=e926]: LIVE
+          - generic [ref=e929]:
+            - heading "Banjardowo-IN" [level=3] [ref=e930]
+            - generic [ref=e931]: Rumah Pompa
+        - generic [ref=e933]:
+          - generic [ref=e934]:
+            - button "Putar siaran Gudang Senjata_Out" [ref=e935]:
+              - generic [ref=e939]: Ketuk untuk putar
+            - generic [ref=e940]: LIVE
+          - generic [ref=e943]:
+            - heading "Gudang Senjata_Out" [level=3] [ref=e944]
+            - generic [ref=e945]: Rumah Pompa
+        - generic [ref=e947]:
+          - generic [ref=e948]:
+            - button "Putar siaran Gdg Senjata-IN" [ref=e949]:
+              - generic [ref=e953]: Ketuk untuk putar
+            - generic [ref=e954]: LIVE
+          - generic [ref=e957]:
+            - heading "Gdg Senjata-IN" [level=3] [ref=e958]
+            - generic [ref=e959]: Rumah Pompa
+        - generic [ref=e961]:
+          - generic [ref=e962]:
+            - button "Putar siaran K. SMG-Halaman" [ref=e963]:
+              - generic [ref=e967]: Ketuk untuk putar
+            - generic [ref=e968]: LIVE
+          - generic [ref=e971]:
+            - heading "K. SMG-Halaman" [level=3] [ref=e972]
+            - generic [ref=e973]: Rumah Pompa
+        - generic [ref=e975]:
+          - generic [ref=e976]:
+            - button "Putar siaran Kali SMG-2" [ref=e977]:
+              - generic [ref=e981]: Ketuk untuk putar
+            - generic [ref=e982]: LIVE
+          - generic [ref=e985]:
+            - heading "Kali SMG-2" [level=3] [ref=e986]
+            - generic [ref=e987]: Rumah Pompa
+        - generic [ref=e989]:
+          - generic [ref=e990]:
+            - button "Putar siaran KS-Kolam" [ref=e991]:
+              - generic [ref=e995]: Ketuk untuk putar
+            - generic [ref=e996]: LIVE
+          - generic [ref=e999]:
+            - heading "KS-Kolam" [level=3] [ref=e1000]
+            - generic [ref=e1001]: Rumah Pompa
+        - generic [ref=e1003]:
+          - generic [ref=e1004]:
+            - button "Putar siaran KS-Out-1" [ref=e1005]:
+              - generic [ref=e1009]: Ketuk untuk putar
+            - generic [ref=e1010]: LIVE
+          - generic [ref=e1013]:
+            - heading "KS-Out-1" [level=3] [ref=e1014]
+            - generic [ref=e1015]: Rumah Pompa
+        - generic [ref=e1017]:
+          - generic [ref=e1018]:
+            - button "Putar siaran Mberok Out" [ref=e1019]:
+              - generic [ref=e1023]: Ketuk untuk putar
+            - generic [ref=e1024]: LIVE
+          - generic [ref=e1027]:
+            - heading "Mberok Out" [level=3] [ref=e1028]
+            - generic [ref=e1029]: Rumah Pompa
+        - generic [ref=e1031]:
+          - generic [ref=e1032]:
+            - button "Putar siaran TITIK NOL" [ref=e1033]:
+              - generic [ref=e1037]: Ketuk untuk putar
+            - generic [ref=e1038]: LIVE
+          - generic [ref=e1041]:
+            - heading "TITIK NOL" [level=3] [ref=e1042]
+            - generic [ref=e1043]: Rumah Pompa
+        - generic [ref=e1045]:
+          - generic [ref=e1046]:
+            - button "Putar siaran Semarang Indah_IN" [ref=e1047]:
+              - generic [ref=e1051]: Ketuk untuk putar
+            - generic [ref=e1052]: LIVE
+          - generic [ref=e1055]:
+            - heading "Semarang Indah_IN" [level=3] [ref=e1056]
+            - generic [ref=e1057]: Rumah Pompa
+        - generic [ref=e1059]:
+          - generic [ref=e1060]:
+            - button "Putar siaran Semarang Indah_OUT" [ref=e1061]:
+              - generic [ref=e1065]: Ketuk untuk putar
+            - generic [ref=e1066]: LIVE
+          - generic [ref=e1069]:
+            - heading "Semarang Indah_OUT" [level=3] [ref=e1070]
+            - generic [ref=e1071]: Rumah Pompa
+        - generic [ref=e1073]:
+          - generic [ref=e1074]:
+            - button "Putar siaran KS-Ruang Kontrol-1" [ref=e1075]:
+              - generic [ref=e1079]: Ketuk untuk putar
+            - generic [ref=e1080]: LIVE
+          - generic [ref=e1083]:
+            - heading "KS-Ruang Kontrol-1" [level=3] [ref=e1084]
+            - generic [ref=e1085]: Rumah Pompa
+        - generic [ref=e1087]:
+          - generic [ref=e1088]:
+            - button "Putar siaran Kol.Sugiono_Gerbang" [ref=e1089]:
+              - generic [ref=e1093]: Ketuk untuk putar
+            - generic [ref=e1094]: LIVE
+          - generic [ref=e1097]:
+            - heading "Kol.Sugiono_Gerbang" [level=3] [ref=e1098]
+            - generic [ref=e1099]: Rumah Pompa
+        - generic [ref=e1101]:
+          - generic [ref=e1102]:
+            - button "Putar siaran Trimulyo_OUT" [ref=e1103]:
+              - generic [ref=e1107]: Ketuk untuk putar
+            - generic [ref=e1108]: LIVE
+          - generic [ref=e1111]:
+            - heading "Trimulyo_OUT" [level=3] [ref=e1112]
+            - generic [ref=e1113]: Rumah Pompa
+        - generic [ref=e1115]:
+          - generic [ref=e1116]:
+            - button "Putar siaran Trimulyo_IN" [ref=e1117]:
+              - generic [ref=e1121]: Ketuk untuk putar
+            - generic [ref=e1122]: LIVE
+          - generic [ref=e1125]:
+            - heading "Trimulyo_IN" [level=3] [ref=e1126]
+            - generic [ref=e1127]: Rumah Pompa
+        - generic [ref=e1129]:
+          - generic [ref=e1130]:
+            - button "Putar siaran Trimulyo_Depan" [ref=e1131]:
+              - generic [ref=e1135]: Ketuk untuk putar
+            - generic [ref=e1136]: LIVE
+          - generic [ref=e1139]:
+            - heading "Trimulyo_Depan" [level=3] [ref=e1140]
+            - generic [ref=e1141]: Rumah Pompa
+        - generic [ref=e1143]:
+          - generic [ref=e1144]:
+            - button "Putar siaran DPU-Mberok2-OUT" [ref=e1145]:
+              - generic [ref=e1149]: Ketuk untuk putar
+            - generic [ref=e1150]: LIVE
+          - generic [ref=e1153]:
+            - heading "DPU-Mberok2-OUT" [level=3] [ref=e1154]
+            - generic [ref=e1155]: Rumah Pompa
+        - generic [ref=e1157]:
+          - generic [ref=e1158]:
+            - button "Putar siaran Madukoro_Depan" [ref=e1159]:
+              - generic [ref=e1163]: Ketuk untuk putar
+            - generic [ref=e1164]: LIVE
+          - generic [ref=e1167]:
+            - heading "Madukoro_Depan" [level=3] [ref=e1168]
+            - generic [ref=e1169]: Rumah Pompa
+        - generic [ref=e1171]:
+          - generic [ref=e1172]:
+            - button "Putar siaran Banger-Pompa" [ref=e1173]:
+              - generic [ref=e1177]: Ketuk untuk putar
+            - generic [ref=e1178]: LIVE
+          - generic [ref=e1181]:
+            - heading "Banger-Pompa" [level=3] [ref=e1182]
+            - generic [ref=e1183]: Rumah Pompa
+        - generic [ref=e1185]:
+          - generic [ref=e1186]:
+            - button "Putar siaran Sedompyong_Out" [ref=e1187]:
+              - generic [ref=e1191]: Ketuk untuk putar
+            - generic [ref=e1192]: LIVE
+          - generic [ref=e1195]:
+            - heading "Sedompyong_Out" [level=3] [ref=e1196]
+            - generic [ref=e1197]: Rumah Pompa
+        - generic [ref=e1199]:
+          - generic [ref=e1200]:
+            - button "Putar siaran Sedompyong_IN" [ref=e1201]:
+              - generic [ref=e1205]: Ketuk untuk putar
+            - generic [ref=e1206]: LIVE
+          - generic [ref=e1209]:
+            - heading "Sedompyong_IN" [level=3] [ref=e1210]
+            - generic [ref=e1211]: Rumah Pompa
+        - generic [ref=e1213]:
+          - generic [ref=e1214]:
+            - button "Putar siaran Jinunjung_Halaman" [ref=e1215]:
+              - generic [ref=e1219]: Ketuk untuk putar
+            - generic [ref=e1220]: LIVE
+          - generic [ref=e1223]:
+            - heading "Jinunjung_Halaman" [level=3] [ref=e1224]
+            - generic [ref=e1225]: Rumah Pompa
+        - generic [ref=e1227]:
+          - generic [ref=e1228]:
+            - button "Putar siaran Jinunjung_Bendung" [ref=e1229]:
+              - generic [ref=e1233]: Ketuk untuk putar
+            - generic [ref=e1234]: LIVE
+          - generic [ref=e1237]:
+            - heading "Jinunjung_Bendung" [level=3] [ref=e1238]
+            - generic [ref=e1239]: Rumah Pompa
+        - generic [ref=e1241]:
+          - generic [ref=e1242]:
+            - button "Putar siaran IPdome-Polder Tawang" [ref=e1243]:
+              - generic [ref=e1247]: Ketuk untuk putar
+            - generic [ref=e1248]: LIVE
+          - generic [ref=e1251]:
+            - heading "IPdome-Polder Tawang" [level=3] [ref=e1252]
+            - generic [ref=e1253]: Rumah Pompa
+        - generic [ref=e1255]:
+          - generic [ref=e1256]:
+            - button "Putar siaran Banger-IN" [ref=e1257]:
+              - generic [ref=e1261]: Ketuk untuk putar
+            - generic [ref=e1262]: LIVE
+          - generic [ref=e1265]:
+            - heading "Banger-IN" [level=3] [ref=e1266]
+            - generic [ref=e1267]: Rumah Pompa
+        - generic [ref=e1269]:
+          - generic [ref=e1270]:
+            - button "Putar siaran KS-Gerbang Depan" [ref=e1271]:
+              - generic [ref=e1275]: Ketuk untuk putar
+            - generic [ref=e1276]: LIVE
+          - generic [ref=e1279]:
+            - heading "KS-Gerbang Depan" [level=3] [ref=e1280]
+            - generic [ref=e1281]: Rumah Pompa
+        - generic [ref=e1283]:
+          - generic [ref=e1284]:
+            - button "Putar siaran Kali Baru -OUT" [ref=e1285]:
+              - generic [ref=e1289]: Ketuk untuk putar
+            - generic [ref=e1290]: LIVE
+          - generic [ref=e1293]:
+            - heading "Kali Baru -OUT" [level=3] [ref=e1294]
+            - generic [ref=e1295]: Rumah Pompa
+        - generic [ref=e1297]:
+          - generic [ref=e1298]:
+            - button "Putar siaran Kartini-OUT" [ref=e1299]:
+              - generic [ref=e1303]: Ketuk untuk putar
+            - generic [ref=e1304]: LIVE
+          - generic [ref=e1307]:
+            - heading "Kartini-OUT" [level=3] [ref=e1308]
+            - generic [ref=e1309]: Rumah Pompa
+        - generic [ref=e1311]:
+          - generic [ref=e1312]:
+            - button "Putar siaran Kdg Kebo-IN" [ref=e1313]:
+              - generic [ref=e1317]: Ketuk untuk putar
+            - generic [ref=e1318]: LIVE
+          - generic [ref=e1321]:
+            - heading "Kdg Kebo-IN" [level=3] [ref=e1322]
+            - generic [ref=e1323]: Rumah Pompa
+        - generic [ref=e1325]:
+          - generic [ref=e1326]:
+            - button "Putar siaran Kdg Kebo-OUT" [ref=e1327]:
+              - generic [ref=e1331]: Ketuk untuk putar
+            - generic [ref=e1332]: LIVE
+          - generic [ref=e1335]:
+            - heading "Kdg Kebo-OUT" [level=3] [ref=e1336]
+            - generic [ref=e1337]: Rumah Pompa
+        - generic [ref=e1339]:
+          - generic [ref=e1340]:
+            - button "Putar siaran SBF N2" [ref=e1341]:
+              - generic [ref=e1345]: Ketuk untuk putar
+            - generic [ref=e1346]: LIVE
+          - generic [ref=e1349]:
+            - heading "SBF N2" [level=3] [ref=e1350]
+            - generic [ref=e1351]: Rumah Pompa
+        - generic [ref=e1353]:
+          - generic [ref=e1354]:
+            - button "Putar siaran Bridge Fountain" [ref=e1355]:
+              - generic [ref=e1359]: Ketuk untuk putar
+            - generic [ref=e1360]: LIVE
+          - generic [ref=e1363]:
+            - heading "Bridge Fountain" [level=3] [ref=e1364]
+            - generic [ref=e1365]: Rumah Pompa
+        - generic [ref=e1367]:
+          - generic [ref=e1368]:
+            - button "Putar siaran IPdome-Madukoro" [ref=e1369]:
+              - generic [ref=e1373]: Ketuk untuk putar
+            - generic [ref=e1374]: LIVE
+          - generic [ref=e1377]:
+            - heading "IPdome-Madukoro" [level=3] [ref=e1378]
+            - generic [ref=e1379]: Rumah Pompa
+        - generic [ref=e1381]:
+          - generic [ref=e1382]:
+            - button "Putar siaran Bulu Drain-OUT" [ref=e1383]:
+              - generic [ref=e1387]: Ketuk untuk putar
+            - generic [ref=e1388]: LIVE
+          - generic [ref=e1391]:
+            - heading "Bulu Drain-OUT" [level=3] [ref=e1392]
+            - generic [ref=e1393]: Rumah Pompa
+        - generic [ref=e1395]:
+          - generic [ref=e1396]:
+            - button "Putar siaran Bulu Drain-IN" [ref=e1397]:
+              - generic [ref=e1401]: Ketuk untuk putar
+            - generic [ref=e1402]: LIVE
+          - generic [ref=e1405]:
+            - heading "Bulu Drain-IN" [level=3] [ref=e1406]
+            - generic [ref=e1407]: Rumah Pompa
+        - generic [ref=e1409]:
+          - generic [ref=e1410]:
+            - button "Putar siaran Mberok Baru_Pompa" [ref=e1411]:
+              - generic [ref=e1415]: Ketuk untuk putar
+            - generic [ref=e1416]: LIVE
+          - generic [ref=e1419]:
+            - heading "Mberok Baru_Pompa" [level=3] [ref=e1420]
+            - generic [ref=e1421]: Rumah Pompa
+        - generic [ref=e1423]:
+          - generic [ref=e1424]:
+            - button "Putar siaran KS-Screen" [ref=e1425]:
+              - generic [ref=e1429]: Ketuk untuk putar
+            - generic [ref=e1430]: LIVE
+          - generic [ref=e1433]:
+            - heading "KS-Screen" [level=3] [ref=e1434]
+            - generic [ref=e1435]: Rumah Pompa
+        - generic [ref=e1437]:
+          - generic [ref=e1438]:
+            - button "Putar siaran KS-OUT-2" [ref=e1439]:
+              - generic [ref=e1443]: Ketuk untuk putar
+            - generic [ref=e1444]: LIVE
+          - generic [ref=e1447]:
+            - heading "KS-OUT-2" [level=3] [ref=e1448]
+            - generic [ref=e1449]: Rumah Pompa
+        - generic [ref=e1451]:
+          - generic [ref=e1452]:
+            - button "Putar siaran SBF C1" [ref=e1453]:
+              - generic [ref=e1457]: Ketuk untuk putar
+            - generic [ref=e1458]: LIVE
+          - generic [ref=e1461]:
+            - heading "SBF C1" [level=3] [ref=e1462]
+            - generic [ref=e1463]: Rumah Pompa
+        - generic [ref=e1465]:
+          - generic [ref=e1466]:
+            - button "Putar siaran Bawah Tol X3W_OUT" [ref=e1467]:
+              - generic [ref=e1471]: Ketuk untuk putar
+            - generic [ref=e1472]: LIVE
+          - generic [ref=e1475]:
+            - heading "Bawah Tol X3W_OUT" [level=3] [ref=e1476]
+            - generic [ref=e1477]: Rumah Pompa
+        - generic [ref=e1479]:
+          - generic [ref=e1480]:
+            - button "Putar siaran Bawah Tol X3W_IN" [ref=e1481]:
+              - generic [ref=e1485]: Ketuk untuk putar
+            - generic [ref=e1486]: LIVE
+          - generic [ref=e1489]:
+            - heading "Bawah Tol X3W_IN" [level=3] [ref=e1490]
+            - generic [ref=e1491]: Rumah Pompa
+        - generic [ref=e1493]:
+          - generic [ref=e1494]:
+            - button "Putar siaran Lanal-OUT" [ref=e1495]:
+              - generic [ref=e1499]: Ketuk untuk putar
+            - generic [ref=e1500]: LIVE
+          - generic [ref=e1503]:
+            - heading "Lanal-OUT" [level=3] [ref=e1504]
+            - generic [ref=e1505]: Rumah Pompa
+        - generic [ref=e1507]:
+          - generic [ref=e1508]:
+            - button "Putar siaran SBF N3" [ref=e1509]:
+              - generic [ref=e1513]: Ketuk untuk putar
+            - generic [ref=e1514]: LIVE
+          - generic [ref=e1517]:
+            - heading "SBF N3" [level=3] [ref=e1518]
+            - generic [ref=e1519]: Rumah Pompa
+        - generic [ref=e1521]:
+          - generic [ref=e1522]:
+            - button "Putar siaran Kol Sugiono_IN" [ref=e1523]:
+              - generic [ref=e1527]: Ketuk untuk putar
+            - generic [ref=e1528]: LIVE
+          - generic [ref=e1531]:
+            - heading "Kol Sugiono_IN" [level=3] [ref=e1532]
+            - generic [ref=e1533]: Rumah Pompa
+      - paragraph [ref=e1534]: "Sumber: katalog CCTV Kota Semarang. Ketersediaan siaran bergantung pada kondisi kamera/jaringan di lapangan."
+  - contentinfo [ref=e1535]:
+    - generic [ref=e1536]:
+      - generic [ref=e1537]:
+        - generic [ref=e1538]:
+          - paragraph [ref=e1539]: PantauBanjir Semarang
+          - paragraph [ref=e1540]: Pemantauan Tinggi Muka Air & Banjir Kota Semarang
+          - paragraph [ref=e1541]: Pemerintah Kota SemarangDiskominfo · BPBD
+        - generic [ref=e1542]:
+          - paragraph [ref=e1543]: Darurat & Pengaduan
+          - link "Call Center 112 (24 jam)" [ref=e1544] [cursor=pointer]:
+            - /url: tel:112
+          - link "Lapor via WhatsApp Lapor Semar — 0812-1500-0512" [ref=e1545] [cursor=pointer]:
+            - /url: https://wa.me/6281215000512
+          - link "Website Lapor Semar" [ref=e1546] [cursor=pointer]:
+            - /url: https://laporsemar.semarangkota.go.id
+        - generic [ref=e1547]:
+          - paragraph [ref=e1548]: Tautan
+          - link "Lapor Semar (Website Pengaduan)" [ref=e1549] [cursor=pointer]:
+            - /url: https://laporsemar.semarangkota.go.id
+          - link "Prakiraan Cuaca BMKG" [ref=e1550] [cursor=pointer]:
+            - /url: https://www.bmkg.go.id/cuaca/prakiraan-cuaca/33.74
+          - link "Prakiraan Cuaca (CuacaLab)" [ref=e1551] [cursor=pointer]:
+            - /url: https://cuacalab.id
+          - link "Info Iklim Jateng" [ref=e1552] [cursor=pointer]:
+            - /url: https://iklimjateng.info
+          - link "Sumber Data (SiPantau)" [ref=e1553] [cursor=pointer]:
+            - /url: https://sipantau.semarangkota.go.id
+          - link "Portal Kota Semarang" [ref=e1554] [cursor=pointer]:
+            - /url: https://semarangkota.go.id
+      - generic [ref=e1556]:
+        - paragraph [ref=e1557]: Pengunjung Portal
+        - generic [ref=e1558]:
+          - generic [ref=e1559]:
+            - term [ref=e1560]: Hari ini
+            - definition [ref=e1561]: "992"
+          - generic [ref=e1562]:
+            - term [ref=e1563]: Minggu ini
+            - definition [ref=e1564]: "4.118"
+          - generic [ref=e1565]:
+            - term [ref=e1566]: Bulan ini
+            - definition [ref=e1567]: "20.997"
+          - generic [ref=e1568]:
+            - term [ref=e1569]: Tahun ini
+            - definition [ref=e1570]: "81.390"
+          - generic [ref=e1571]:
+            - term [ref=e1572]: Total
+            - definition [ref=e1573]: "185.755"
+      - paragraph [ref=e1575]: © 2026 Pemerintah Kota Semarang. Data bersumber dari SiPantau.

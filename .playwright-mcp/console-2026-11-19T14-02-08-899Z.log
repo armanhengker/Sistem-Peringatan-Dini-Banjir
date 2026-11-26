@@ -1,0 +1,15 @@
+[     812ms] [INFO] React Version-> 18.3.1 @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     815ms] [WARNING] An error occurred! For more details, see the full error text at https://go.apollo.dev/c/err#%7B%22version%22%3A%223.14.1%22%2C%22message%22%3A103%2C%22args%22%3A%5B%22ApolloClient%22%2C%22connectToDevTools%22%2C%22Please%20use%20%60devtools.enabled%60%20instead.%22%5D%7D @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     815ms] [INFO] Cache: Clearing out old indexed db (existing | new): netacad-cache-1790660812519-Learner-0-en-US | netacad-cache-1793984591793-Learner-0-en-US @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     848ms] [INFO] deleteIndexedDBDatabase: netacad-cache-1790660812519-Learner-0-en-US @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     848ms] [LOG] Cache: Deleting IndexedDB: netacad-cache-1793984591793-Learner-0-en-US @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     848ms] [INFO] deleteIndexedDBDatabase: netacad-cache-1793984591793-Learner-0-en-US @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     848ms] [INFO] Cache: indexedDB:  netacad-cache-1793984591793-Learner-0-en-US @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     848ms] [TIMEEND] Cache: findAndInvalidateCacheIfExpired: 33.135009765625 ms @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     860ms] [TIMEEND] Cache: persistCache: 11.68896484375 ms @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     860ms] [WARNING] An error occurred! For more details, see the full error text at https://go.apollo.dev/c/err#%7B%22version%22%3A%223.14.1%22%2C%22message%22%3A103%2C%22args%22%3A%5B%22ApolloClient%22%2C%22connectToDevTools%22%2C%22Please%20use%20%60devtools.enabled%60%20instead.%22%5D%7D @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     860ms] [LOG] OrgName exists orgName ::  skillsforall {id: ff9e491c-49be-4734-803e-a79e6e83dab1, name: skillsforall, displayName: Networking Academy, config: Object, theme: Object} @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[     861ms] [TIMEEND] Index:Load: 47.10888671875 ms @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[   10817ms] [LOG] Download the Apollo DevTools for a better development experience: %s https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[   10868ms] [LOG] keycloak: onKeycloakEvent onInitError {error: Timeout when waiting for 3rd party check iframe message.} @ https://www.netacad.com/static/js/main.58de3d3d.js:2
+[   23882ms] [LOG] New content is available and will be used when all tabs for this page are closed. See https://bit.ly/CRA-PWA. @ https://www.netacad.com/static/js/main.58de3d3d.js:2

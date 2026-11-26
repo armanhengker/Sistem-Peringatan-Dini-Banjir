@@ -1,0 +1,970 @@
+- generic [ref=f6e2]:
+  - generic [ref=f6e3]:
+    - generic [ref=f6e5]:
+      - time [ref=f6e6]: Selasa, 24 November 2026
+      - generic [ref=f6e7]:
+        - paragraph [ref=f6e8]:
+          - link "Standar Waktu Indonesia" [ref=f6e9] [cursor=pointer]:
+            - /url: https://jam.bmkg.go.id
+        - time [ref=f6e10]:
+          - generic [ref=f6e11]: "17 : 54 : 39"
+          - generic [ref=f6e12]: /
+          - generic [ref=f6e13]: "10 : 54 : 39 UTC"
+    - banner [ref=f6e14]:
+      - navigation "Menu Utama" [ref=f6e16]:
+        - link "Beranda" [ref=f6e18] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f6e25]:
+          - button "Peringatan Dini" [ref=f6e26] [cursor=pointer]
+          - button "Cuaca" [ref=f6e28] [cursor=pointer]
+          - button "Iklim" [ref=f6e30] [cursor=pointer]
+          - button "Gempa Bumi" [ref=f6e32] [cursor=pointer]
+          - button "Geofisika Terapan" [ref=f6e34] [cursor=pointer]
+          - button "Profil" [ref=f6e36] [cursor=pointer]
+        - link "Contact Center 196" [ref=f6e41] [cursor=pointer]:
+          - /url: /kontak
+  - main [ref=f6e45]:
+    - generic [ref=f6e47]:
+      - generic [ref=f6e48]:
+        - heading "Cuaca Saat Ini" [level=1] [ref=f6e50]
+        - generic [ref=f6e51]:
+          - generic [ref=f6e52]:
+            - button "Saat ini" [ref=f6e53] [cursor=pointer]
+            - button "Hari ini" [ref=f6e54] [cursor=pointer]
+            - button "Besok" [ref=f6e55] [cursor=pointer]
+            - button "Lusa" [ref=f6e56] [cursor=pointer]
+          - link "Lihat semua Prakiraan Cuaca" [ref=f6e57] [cursor=pointer]:
+            - /url: /cuaca/prakiraan-cuaca
+            - generic [ref=f6e58]: Lihat Semuanya
+      - generic [ref=f6e61]:
+        - generic [ref=f6e63]:
+          - generic [ref=f6e64]:
+            - button "Previous" [disabled] [ref=f6e65] [cursor=pointer]
+            - button "Next" [ref=f6e68] [cursor=pointer]
+          - generic [ref=f6e73]:
+            - link "Lihat detail peringatan dini nowcasting Sulawesi Selatan" [ref=f6e75] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/73
+              - generic [ref=f6e79]:
+                - paragraph [ref=f6e81]: Peringatan Dini Cuaca Sulawesi Selatan
+                - paragraph [ref=f6e83]: "24 Nov 2026 pukul 18.30–20.30 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Sulawesi Selatan. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Bali" [ref=f6e85] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/51
+              - generic [ref=f6e89]:
+                - paragraph [ref=f6e91]: Peringatan Dini Cuaca Bali
+                - paragraph [ref=f6e93]: "24 Nov 2026 pukul 18.00–20.00 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Bali. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Nusa Tenggara Timur" [ref=f6e95] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/53
+              - generic [ref=f6e99]:
+                - paragraph [ref=f6e101]: Peringatan Dini Cuaca Nusa Tenggara Timur
+                - paragraph [ref=f6e103]: "24 Nov 2026 pukul 18.20–19.30 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Nusa Tenggara Timur. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Jawa Tengah" [ref=f6e105] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/33
+              - generic [ref=f6e109]:
+                - paragraph [ref=f6e111]: Peringatan Dini Cuaca Jawa Tengah
+                - paragraph [ref=f6e113]: "24 Nov 2026 pukul 18.10–20.10 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Jawa Tengah. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Sulawesi Barat" [ref=f6e115] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/76
+              - generic [ref=f6e119]:
+                - paragraph [ref=f6e121]: Peringatan Dini Cuaca Sulawesi Barat
+                - paragraph [ref=f6e123]: "24 Nov 2026 pukul 18.00–21.00 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Sulawesi Barat. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Sulawesi Tenggara" [ref=f6e125] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/74
+              - generic [ref=f6e129]:
+                - paragraph [ref=f6e131]: Peringatan Dini Cuaca Sulawesi Tenggara
+                - paragraph [ref=f6e133]: "24 Nov 2026 pukul 18.10–20.10 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Sulawesi Tenggara. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Kalimantan Barat" [ref=f6e135] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/61
+              - generic [ref=f6e139]:
+                - paragraph [ref=f6e141]: Peringatan Dini Cuaca Kalimantan Barat
+                - paragraph [ref=f6e143]: "24 Nov 2026 pukul 17.40–19.40 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Kalimantan Barat. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Kalimantan Tengah" [ref=f6e145] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/62
+              - generic [ref=f6e149]:
+                - paragraph [ref=f6e151]: Peringatan Dini Cuaca Kalimantan Tengah
+                - paragraph [ref=f6e153]: "24 Nov 2026 pukul 17.40–19.30 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Kalimantan Tengah. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Banten" [ref=f6e155] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/36
+              - generic [ref=f6e159]:
+                - paragraph [ref=f6e161]: Peringatan Dini Cuaca Banten
+                - paragraph [ref=f6e163]: "24 Nov 2026 pukul 17.35–20.00 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Banten. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Kalimantan Utara" [ref=f6e165] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/65
+              - generic [ref=f6e169]:
+                - paragraph [ref=f6e171]: Peringatan Dini Cuaca Kalimantan Utara
+                - paragraph [ref=f6e173]: "24 Nov 2026 pukul 17.30–20.00 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Kalimantan Utara. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting DI Yogyakarta" [ref=f6e175] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/34
+              - generic [ref=f6e179]:
+                - paragraph [ref=f6e181]: Peringatan Dini Cuaca DI Yogyakarta
+                - paragraph [ref=f6e183]: "24 Nov 2026 pukul 17.21–18.50 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah DI Yogyakarta. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Kalimantan Timur" [ref=f6e185] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/64
+              - generic [ref=f6e189]:
+                - paragraph [ref=f6e191]: Peringatan Dini Cuaca Kalimantan Timur
+                - paragraph [ref=f6e193]: "24 Nov 2026 pukul 17.25–19.00 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Kalimantan Timur. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Sumatera Barat" [ref=f6e195] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/13
+              - generic [ref=f6e199]:
+                - paragraph [ref=f6e201]: Peringatan Dini Cuaca Sumatera Barat
+                - paragraph [ref=f6e203]: "24 Nov 2026 pukul 16.53–19.00 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Sumatera Barat. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Sumatera Selatan" [ref=f6e205] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/16
+              - generic [ref=f6e209]:
+                - paragraph [ref=f6e211]: Peringatan Dini Cuaca Sumatera Selatan
+                - paragraph [ref=f6e213]: "24 Nov 2026 pukul 17.10–19.10 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Sumatera Selatan. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Gorontalo" [ref=f6e215] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/75
+              - generic [ref=f6e219]:
+                - paragraph [ref=f6e221]: Peringatan Dini Cuaca Gorontalo
+                - paragraph [ref=f6e223]: "24 Nov 2026 pukul 16.51–19.00 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Gorontalo. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Jabodetabek" [ref=f6e225] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/31
+              - generic [ref=f6e229]:
+                - paragraph [ref=f6e231]: Peringatan Dini Cuaca Jabodetabek
+                - paragraph [ref=f6e233]: "24 Nov 2026 pukul 16.45–19.15 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Jabodetabek. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Kalimantan Selatan" [ref=f6e235] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/63
+              - generic [ref=f6e239]:
+                - paragraph [ref=f6e241]: Peringatan Dini Cuaca Kalimantan Selatan
+                - paragraph [ref=f6e243]: "24 Nov 2026 pukul 16.40–19.30 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Kalimantan Selatan. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Lampung" [ref=f6e245] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/18
+              - generic [ref=f6e249]:
+                - paragraph [ref=f6e251]: Peringatan Dini Cuaca Lampung
+                - paragraph [ref=f6e253]: "24 Nov 2026 pukul 16.35–18.00 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Lampung. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Jawa Barat" [ref=f6e255] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/32
+              - generic [ref=f6e259]:
+                - paragraph [ref=f6e261]: Peringatan Dini Cuaca Jawa Barat
+                - paragraph [ref=f6e263]: "24 Nov 2026 pukul 16.30–19.00 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Jawa Barat. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Jambi" [ref=f6e265] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/15
+              - generic [ref=f6e269]:
+                - paragraph [ref=f6e271]: Peringatan Dini Cuaca Jambi
+                - paragraph [ref=f6e273]: "24 Nov 2026 pukul 16.25–19.35 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Jambi. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Nusa Tenggara Barat" [ref=f6e275] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/52
+              - generic [ref=f6e279]:
+                - paragraph [ref=f6e281]: Peringatan Dini Cuaca Nusa Tenggara Barat
+                - paragraph [ref=f6e283]: "24 Nov 2026 pukul 16.05–19.00 WITA: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Nusa Tenggara Barat. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Riau" [ref=f6e285] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/14
+              - generic [ref=f6e289]:
+                - paragraph [ref=f6e291]: Peringatan Dini Cuaca Riau
+                - paragraph [ref=f6e293]: "24 Nov 2026 pukul 15.40–19.00 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Riau. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Jawa Timur" [ref=f6e295] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/35
+              - generic [ref=f6e299]:
+                - paragraph [ref=f6e301]: Peringatan Dini Cuaca Jawa Timur
+                - paragraph [ref=f6e303]: "24 Nov 2026 pukul 15.30–18.30 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Jawa Timur. Selengkapnya →"
+            - link "Lihat detail peringatan dini nowcasting Sumatera Utara" [ref=f6e305] [cursor=pointer]:
+              - /url: /peringatan-dini/curah-hujan/nowcasting/12
+              - generic [ref=f6e309]:
+                - paragraph [ref=f6e311]: Peringatan Dini Cuaca Sumatera Utara
+                - paragraph [ref=f6e313]: "24 Nov 2026 pukul 14.55–18.00 WIB: Berpotensi terjadi hujan sedang hingga lebat disertai petir dan angin kencang di beberapa wilayah Sumatera Utara. Selengkapnya →"
+        - generic [ref=f6e314]:
+          - generic [ref=f6e315]:
+            - button "Sebelumnya" [disabled] [ref=f6e316]
+            - button "Selanjutnya" [ref=f6e319] [cursor=pointer]
+          - generic [ref=f6e323]:
+            - link "Lihat cuaca Jakarta" [ref=f6e328] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/31.71.01.1001
+              - generic [ref=f6e329]:
+                - paragraph [ref=f6e330]: Jakarta
+                - time [ref=f6e331]: 17.40 WIB
+              - paragraph [ref=f6e338]: 27 °C
+              - paragraph [ref=f6e340]: Hujan Ringan
+            - link "Lihat cuaca Ambon" [ref=f6e345] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/81.71.02.1017
+              - generic [ref=f6e346]:
+                - paragraph [ref=f6e347]: Ambon
+                - time [ref=f6e348]: 19.40 WIT
+              - paragraph [ref=f6e358]: 26 °C
+              - paragraph [ref=f6e360]: Berawan Tebal
+            - link "Lihat cuaca Banda Aceh" [ref=f6e365] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/11.71.04.2001
+              - generic [ref=f6e366]:
+                - paragraph [ref=f6e367]: Banda Aceh
+                - time [ref=f6e368]: 17.40 WIB
+              - paragraph [ref=f6e375]: 26 °C
+              - paragraph [ref=f6e377]: Berawan
+            - link "Lihat cuaca Bandar Lampung" [ref=f6e382] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/18.71.07.1008
+              - generic [ref=f6e383]:
+                - paragraph [ref=f6e384]: Bandar Lampung
+                - time [ref=f6e385]: 17.40 WIB
+              - paragraph [ref=f6e392]: 26 °C
+              - paragraph [ref=f6e394]: Cerah
+            - link "Lihat cuaca Bandung" [ref=f6e399] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/32.73.09.1003
+              - generic [ref=f6e400]:
+                - paragraph [ref=f6e401]: Bandung
+                - time [ref=f6e402]: 17.40 WIB
+              - paragraph [ref=f6e409]: 22 °C
+              - paragraph [ref=f6e411]: Hujan Ringan
+            - link "Lihat cuaca Banjarbaru" [ref=f6e416] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/63.72.03.1004
+              - generic [ref=f6e417]:
+                - paragraph [ref=f6e418]: Banjarbaru
+                - time [ref=f6e419]: 18.40 WITA
+              - paragraph [ref=f6e426]: 26 °C
+              - paragraph [ref=f6e428]: Hujan Ringan
+            - link "Lihat cuaca Bengkulu" [ref=f6e433] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/17.71.02.1001
+              - generic [ref=f6e434]:
+                - paragraph [ref=f6e435]: Bengkulu
+                - time [ref=f6e436]: 17.40 WIB
+              - paragraph [ref=f6e445]: 26 °C
+              - paragraph [ref=f6e447]: Cerah Berawan
+            - link "Lihat cuaca Denpasar" [ref=f6e452] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/51.71.02.2002
+              - generic [ref=f6e453]:
+                - paragraph [ref=f6e454]: Denpasar
+                - time [ref=f6e455]: 18.40 WITA
+              - paragraph [ref=f6e462]: 27 °C
+              - paragraph [ref=f6e464]: Cerah
+            - link "Lihat cuaca Gorontalo" [ref=f6e469] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/75.71.08.1004
+              - generic [ref=f6e470]:
+                - paragraph [ref=f6e471]: Gorontalo
+                - time [ref=f6e472]: 18.40 WITA
+              - paragraph [ref=f6e479]: 27 °C
+              - paragraph [ref=f6e481]: Berawan
+            - link "Lihat cuaca Jambi" [ref=f6e486] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/15.71.01.1004
+              - generic [ref=f6e487]:
+                - paragraph [ref=f6e488]: Jambi
+                - time [ref=f6e489]: 17.40 WIB
+              - paragraph [ref=f6e499]: 26 °C
+              - paragraph [ref=f6e501]: Berawan Tebal
+            - link "Lihat cuaca Jayapura" [ref=f6e506] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/91.71.01.1002
+              - generic [ref=f6e507]:
+                - paragraph [ref=f6e508]: Jayapura
+                - time [ref=f6e509]: 19.40 WIT
+              - paragraph [ref=f6e516]: 25 °C
+              - paragraph [ref=f6e518]: Hujan Ringan
+            - link "Lihat cuaca Jayawijaya" [ref=f6e523] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/95.01.01.1001
+              - generic [ref=f6e524]:
+                - paragraph [ref=f6e525]: Jayawijaya
+                - time [ref=f6e526]: 19.40 WIT
+              - paragraph [ref=f6e533]: 17 °C
+              - paragraph [ref=f6e535]: Berawan
+            - link "Lihat cuaca Kendari" [ref=f6e540] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/74.71.04.1003
+              - generic [ref=f6e541]:
+                - paragraph [ref=f6e542]: Kendari
+                - time [ref=f6e543]: 18.40 WITA
+              - paragraph [ref=f6e553]: 28 °C
+              - paragraph [ref=f6e555]: Berawan Tebal
+            - link "Lihat cuaca Kupang" [ref=f6e560] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/53.71.04.1011
+              - generic [ref=f6e561]:
+                - paragraph [ref=f6e562]: Kupang
+                - time [ref=f6e563]: 18.40 WITA
+              - paragraph [ref=f6e573]: 28 °C
+              - paragraph [ref=f6e575]: Berawan Tebal
+            - link "Lihat cuaca Makassar" [ref=f6e580] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/73.71.09.1002
+              - generic [ref=f6e581]:
+                - paragraph [ref=f6e582]: Makassar
+                - time [ref=f6e583]: 18.40 WITA
+              - paragraph [ref=f6e590]: 28 °C
+              - paragraph [ref=f6e592]: Berawan
+            - link "Lihat cuaca Mamuju" [ref=f6e597] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/76.02.12.1002
+              - generic [ref=f6e598]:
+                - paragraph [ref=f6e599]: Mamuju
+                - time [ref=f6e600]: 18.40 WITA
+              - paragraph [ref=f6e607]: 27 °C
+              - paragraph [ref=f6e609]: Berawan
+            - link "Lihat cuaca Manado" [ref=f6e614] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/71.71.07.1006
+              - generic [ref=f6e615]:
+                - paragraph [ref=f6e616]: Manado
+                - time [ref=f6e617]: 18.40 WITA
+              - paragraph [ref=f6e624]: 25 °C
+              - paragraph [ref=f6e626]: Cerah
+            - link "Lihat cuaca Manokwari" [ref=f6e631] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/92.02.15.2003
+              - generic [ref=f6e632]:
+                - paragraph [ref=f6e633]: Manokwari
+                - time [ref=f6e634]: 19.40 WIT
+              - paragraph [ref=f6e641]: 26 °C
+              - paragraph [ref=f6e643]: Berawan
+            - link "Lihat cuaca Mataram" [ref=f6e648] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/52.71.02.1011
+              - generic [ref=f6e649]:
+                - paragraph [ref=f6e650]: Mataram
+                - time [ref=f6e651]: 18.40 WITA
+              - paragraph [ref=f6e661]: 26 °C
+              - paragraph [ref=f6e663]: Berawan Tebal
+            - link "Lihat cuaca Medan" [ref=f6e668] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/12.71.16.1001
+              - generic [ref=f6e669]:
+                - paragraph [ref=f6e670]: Medan
+                - time [ref=f6e671]: 17.40 WIB
+              - paragraph [ref=f6e678]: 26 °C
+              - paragraph [ref=f6e680]: Berawan
+            - link "Lihat cuaca Merauke" [ref=f6e685] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/93.01.01.1005
+              - generic [ref=f6e686]:
+                - paragraph [ref=f6e687]: Merauke
+                - time [ref=f6e688]: 19.40 WIT
+              - paragraph [ref=f6e698]: 29 °C
+              - paragraph [ref=f6e700]: Berawan Tebal
+            - link "Lihat cuaca Nabire" [ref=f6e705] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/94.01.01.1007
+              - generic [ref=f6e706]:
+                - paragraph [ref=f6e707]: Nabire
+                - time [ref=f6e708]: 19.40 WIT
+              - paragraph [ref=f6e715]: 26 °C
+              - paragraph [ref=f6e717]: Cerah
+            - link "Lihat cuaca Padang" [ref=f6e722] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/13.71.03.1005
+              - generic [ref=f6e723]:
+                - paragraph [ref=f6e724]: Padang
+                - time [ref=f6e725]: 17.40 WIB
+              - paragraph [ref=f6e732]: 26 °C
+              - paragraph [ref=f6e734]: Hujan Ringan
+            - link "Lihat cuaca Palangkaraya" [ref=f6e739] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/62.71.03.1002
+              - generic [ref=f6e740]:
+                - paragraph [ref=f6e741]: Palangkaraya
+                - time [ref=f6e742]: 17.40 WIB
+              - paragraph [ref=f6e749]: 25 °C
+              - paragraph [ref=f6e751]: Cerah
+            - link "Lihat cuaca Palembang" [ref=f6e756] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/16.71.05.1010
+              - generic [ref=f6e757]:
+                - paragraph [ref=f6e758]: Palembang
+                - time [ref=f6e759]: 17.40 WIB
+              - paragraph [ref=f6e766]: 26 °C
+              - paragraph [ref=f6e768]: Hujan Ringan
+            - link "Lihat cuaca Palu" [ref=f6e773] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/72.71.01.1006
+              - generic [ref=f6e774]:
+                - paragraph [ref=f6e775]: Palu
+                - time [ref=f6e776]: 18.40 WITA
+              - paragraph [ref=f6e783]: 25 °C
+              - paragraph [ref=f6e785]: Hujan Ringan
+            - link "Lihat cuaca Pangkal Pinang" [ref=f6e790] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/19.71.01.1007
+              - generic [ref=f6e791]:
+                - paragraph [ref=f6e792]: Pangkal Pinang
+                - time [ref=f6e793]: 17.40 WIB
+              - paragraph [ref=f6e803]: 27 °C
+              - paragraph [ref=f6e805]: Berawan Tebal
+            - link "Lihat cuaca Pekanbaru" [ref=f6e810] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/14.71.01.1002
+              - generic [ref=f6e811]:
+                - paragraph [ref=f6e812]: Pekanbaru
+                - time [ref=f6e813]: 17.40 WIB
+              - paragraph [ref=f6e820]: 26 °C
+              - paragraph [ref=f6e822]: Hujan Ringan
+            - link "Lihat cuaca Pontianak" [ref=f6e827] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/61.71.06.1002
+              - generic [ref=f6e828]:
+                - paragraph [ref=f6e829]: Pontianak
+                - time [ref=f6e830]: 17.40 WIB
+              - paragraph [ref=f6e837]: 26 °C
+              - paragraph [ref=f6e839]: Berawan
+            - link "Lihat cuaca Samarinda" [ref=f6e844] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/64.72.03.1002
+              - generic [ref=f6e845]:
+                - paragraph [ref=f6e846]: Samarinda
+                - time [ref=f6e847]: 18.40 WITA
+              - paragraph [ref=f6e854]: 26 °C
+              - paragraph [ref=f6e856]: Cerah
+            - link "Lihat cuaca Semarang" [ref=f6e861] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/33.74.07.1004
+              - generic [ref=f6e862]:
+                - paragraph [ref=f6e863]: Semarang
+                - time [ref=f6e864]: 17.40 WIB
+              - paragraph [ref=f6e871]: 27 °C
+              - paragraph [ref=f6e873]: Hujan Ringan
+            - link "Lihat cuaca Serang" [ref=f6e878] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/36.73.04.1010
+              - generic [ref=f6e879]:
+                - paragraph [ref=f6e880]: Serang
+                - time [ref=f6e881]: 17.40 WIB
+              - paragraph [ref=f6e891]: 28 °C
+              - paragraph [ref=f6e893]: Berawan Tebal
+            - link "Lihat cuaca Tidore Kepulauan" [ref=f6e898] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/82.72.02.1003
+              - generic [ref=f6e899]:
+                - paragraph [ref=f6e900]: Tidore Kepulauan
+                - time [ref=f6e901]: 19.40 WIT
+              - paragraph [ref=f6e908]: 27 °C
+              - paragraph [ref=f6e910]: Hujan Ringan
+            - link "Lihat cuaca Sorong" [ref=f6e915] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/96.71.01.1008
+              - generic [ref=f6e916]:
+                - paragraph [ref=f6e917]: Sorong
+                - time [ref=f6e918]: 19.40 WIT
+              - paragraph [ref=f6e928]: 27 °C
+              - paragraph [ref=f6e930]: Berawan Tebal
+            - link "Lihat cuaca Surabaya" [ref=f6e935] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/35.78.04.1001
+              - generic [ref=f6e936]:
+                - paragraph [ref=f6e937]: Surabaya
+                - time [ref=f6e938]: 17.40 WIB
+              - paragraph [ref=f6e947]: 28 °C
+              - paragraph [ref=f6e949]: Cerah Berawan
+            - link "Lihat cuaca Tanjung Pinang" [ref=f6e954] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/21.72.04.1002
+              - generic [ref=f6e955]:
+                - paragraph [ref=f6e956]: Tanjung Pinang
+                - time [ref=f6e957]: 17.40 WIB
+              - paragraph [ref=f6e964]: 26 °C
+              - paragraph [ref=f6e966]: Cerah
+            - link "Lihat cuaca Bulungan" [ref=f6e971] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/65.01.05.1002
+              - generic [ref=f6e972]:
+                - paragraph [ref=f6e973]: Bulungan
+                - time [ref=f6e974]: 18.40 WITA
+              - paragraph [ref=f6e981]: 25 °C
+              - paragraph [ref=f6e983]: Cerah
+            - link "Lihat cuaca Yogyakarta" [ref=f6e988] [cursor=pointer]:
+              - /url: /cuaca/prakiraan-cuaca/34.71.04.1001
+              - generic [ref=f6e989]:
+                - paragraph [ref=f6e990]: Yogyakarta
+                - time [ref=f6e991]: 17.40 WIB
+              - paragraph [ref=f6e1001]: 26 °C
+              - paragraph [ref=f6e1003]: Berawan Tebal
+    - generic [ref=f6e1007]:
+      - generic [ref=f6e1008]:
+        - link "Perbesar gambar gempa" [ref=f6e1009] [cursor=pointer]:
+          - /url: https://cdn.bmkg.go.id/20261123182716_rev/intensity_logo.jpg
+        - img "Gempa Bumi Terkini" [ref=f6e1013]
+      - generic [ref=f6e1014]:
+        - heading "Gempa Bumi Terkini" [level=1] [ref=f6e1016]
+        - time [ref=f6e1017]: 23 Nov 2026 • 18.24.32 WIB
+        - generic [ref=f6e1018]:
+          - generic [ref=f6e1019]: tidak berpotensi tsunami
+          - paragraph [ref=f6e1020]: 241 km TimurLaut RAJAAMPAT-PAPUABRTDY
+        - generic [ref=f6e1021]:
+          - generic [ref=f6e1022]:
+            - paragraph [ref=f6e1023]: "Magnitudo:"
+            - generic [ref=f6e1024]: 5,3
+          - generic [ref=f6e1028]:
+            - paragraph [ref=f6e1029]: "Kedalaman:"
+            - generic [ref=f6e1030]: 10 km
+          - generic [ref=f6e1036]:
+            - paragraph [ref=f6e1037]: "Koordinat Lokasi:"
+            - generic [ref=f6e1038]: 1,44 LU - 131,96 BT
+        - generic [ref=f6e1042]:
+          - paragraph [ref=f6e1043]: Saran BMKG
+          - paragraph [ref=f6e1044]: Hati-hati terhadap gempabumi susulan yang mungkin terjadi
+        - link "Lihat Detail" [ref=f6e1046] [cursor=pointer]:
+          - /url: /gempabumi/20261123182716
+    - generic [ref=f6e1052]:
+      - generic [ref=f6e1053]:
+        - heading "Kualitas Udara" [level=1] [ref=f6e1055]
+        - link "Lihat semua Kualitas Udara" [ref=f6e1056] [cursor=pointer]:
+          - /url: /kualitas-udara/pm25
+          - generic [ref=f6e1057]: Lihat Semuanya
+      - generic [ref=f6e1060]:
+        - generic [ref=f6e1061]:
+          - button "Sebelumnya" [disabled] [ref=f6e1062]
+          - button "Selanjutnya" [ref=f6e1065] [cursor=pointer]
+        - generic [ref=f6e1069]:
+          - link "Lihat PM2.5 Pesawaran" [ref=f6e1072] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_msg
+            - generic [ref=f6e1076]:
+              - paragraph [ref=f6e1077]: Pesawaran
+              - time [ref=f6e1078]: 16.00 WIB
+              - generic [ref=f6e1086]:
+                - paragraph [ref=f6e1087]: 33,2
+                - paragraph [ref=f6e1088]: Sedang
+          - link "Lihat PM2.5 Kemayoran" [ref=f6e1091] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_kmy3
+            - generic [ref=f6e1095]:
+              - paragraph [ref=f6e1096]: Kemayoran
+              - time [ref=f6e1097]: 16.00 WIB
+              - generic [ref=f6e1105]:
+                - paragraph [ref=f6e1106]: 26,9
+                - paragraph [ref=f6e1107]: Sedang
+          - link "Lihat PM2.5 Maros" [ref=f6e1110] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_mrs
+            - generic [ref=f6e1114]:
+              - paragraph [ref=f6e1115]: Maros
+              - time [ref=f6e1116]: 16.00 WIB
+              - generic [ref=f6e1124]:
+                - paragraph [ref=f6e1125]: 23,9
+                - paragraph [ref=f6e1126]: Sedang
+          - link "Lihat PM2.5 Kubu Raya" [ref=f6e1129] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_spd
+            - generic [ref=f6e1133]:
+              - paragraph [ref=f6e1134]: Kubu Raya
+              - time [ref=f6e1135]: 16.00 WIB
+              - generic [ref=f6e1143]:
+                - paragraph [ref=f6e1144]: "23"
+                - paragraph [ref=f6e1145]: Sedang
+          - link "Lihat PM2.5 Talang Betutu Palembang" [ref=f6e1148] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_pl3
+            - generic [ref=f6e1152]:
+              - paragraph [ref=f6e1153]: Talang Betutu Palembang
+              - time [ref=f6e1154]: 16.00 WIB
+              - generic [ref=f6e1162]:
+                - paragraph [ref=f6e1163]: 22,4
+                - paragraph [ref=f6e1164]: Sedang
+          - link "Lihat PM2.5 Musi 2 Palembang" [ref=f6e1167] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_plb4
+            - generic [ref=f6e1171]:
+              - paragraph [ref=f6e1172]: Musi 2 Palembang
+              - time [ref=f6e1173]: 16.00 WIB
+              - generic [ref=f6e1181]:
+                - paragraph [ref=f6e1182]: 22,1
+                - paragraph [ref=f6e1183]: Sedang
+          - link "Lihat PM2.5 Batam" [ref=f6e1186] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_btm2
+            - generic [ref=f6e1190]:
+              - paragraph [ref=f6e1191]: Batam
+              - time [ref=f6e1192]: 16.00 WIB
+              - generic [ref=f6e1200]:
+                - paragraph [ref=f6e1201]: 21,5
+                - paragraph [ref=f6e1202]: Sedang
+          - link "Lihat PM2.5 Kota Jambi" [ref=f6e1205] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_jm3
+            - generic [ref=f6e1209]:
+              - paragraph [ref=f6e1210]: Kota Jambi
+              - time [ref=f6e1211]: 16.00 WIB
+              - generic [ref=f6e1219]:
+                - paragraph [ref=f6e1220]: 18,6
+                - paragraph [ref=f6e1221]: Sedang
+          - link "Lihat PM2.5 Semarang" [ref=f6e1224] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_smg
+            - generic [ref=f6e1228]:
+              - paragraph [ref=f6e1229]: Semarang
+              - time [ref=f6e1230]: 16.00 WIB
+              - generic [ref=f6e1238]:
+                - paragraph [ref=f6e1239]: 17,5
+                - paragraph [ref=f6e1240]: Sedang
+          - link "Lihat PM2.5 Malang" [ref=f6e1243] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_krp
+            - generic [ref=f6e1247]:
+              - paragraph [ref=f6e1248]: Malang
+              - time [ref=f6e1249]: 16.00 WIB
+              - generic [ref=f6e1258]:
+                - paragraph [ref=f6e1259]: 14,2
+                - paragraph [ref=f6e1260]: Baik
+          - link "Lihat PM2.5 Medan" [ref=f6e1263] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_mdn2
+            - generic [ref=f6e1267]:
+              - paragraph [ref=f6e1268]: Medan
+              - time [ref=f6e1269]: 16.00 WIB
+              - generic [ref=f6e1278]:
+                - paragraph [ref=f6e1279]: 11,7
+                - paragraph [ref=f6e1280]: Baik
+          - link "Lihat PM2.5 Muaro Jambi" [ref=f6e1283] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_jm4
+            - generic [ref=f6e1287]:
+              - paragraph [ref=f6e1288]: Muaro Jambi
+              - time [ref=f6e1289]: 16.00 WIB
+              - generic [ref=f6e1298]:
+                - paragraph [ref=f6e1299]: 11,7
+                - paragraph [ref=f6e1300]: Baik
+          - link "Lihat PM2.5 Tanjung Harapan" [ref=f6e1303] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_tj2
+            - generic [ref=f6e1307]:
+              - paragraph [ref=f6e1308]: Tanjung Harapan
+              - time [ref=f6e1309]: 16.00 WIB
+              - generic [ref=f6e1318]:
+                - paragraph [ref=f6e1319]: 11,3
+                - paragraph [ref=f6e1320]: Baik
+          - link "Lihat PM2.5 Samarinda" [ref=f6e1323] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_sm2
+            - generic [ref=f6e1327]:
+              - paragraph [ref=f6e1328]: Samarinda
+              - time [ref=f6e1329]: 16.00 WIB
+              - generic [ref=f6e1338]:
+                - paragraph [ref=f6e1339]: 10,9
+                - paragraph [ref=f6e1340]: Baik
+          - link "Lihat PM2.5 Banjarbaru" [ref=f6e1343] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_bjb2
+            - generic [ref=f6e1347]:
+              - paragraph [ref=f6e1348]: Banjarbaru
+              - time [ref=f6e1349]: 16.00 WIB
+              - generic [ref=f6e1358]:
+                - paragraph [ref=f6e1359]: 10,7
+                - paragraph [ref=f6e1360]: Baik
+          - link "Lihat PM2.5 Sleman" [ref=f6e1363] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_yky
+            - generic [ref=f6e1367]:
+              - paragraph [ref=f6e1368]: Sleman
+              - time [ref=f6e1369]: 16.00 WIB
+              - generic [ref=f6e1378]:
+                - paragraph [ref=f6e1379]: 9,1
+                - paragraph [ref=f6e1380]: Baik
+          - link "Lihat PM2.5 Lore Lindu" [ref=f6e1383] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_plu
+            - generic [ref=f6e1387]:
+              - paragraph [ref=f6e1388]: Lore Lindu
+              - time [ref=f6e1389]: 16.00 WIB
+              - generic [ref=f6e1398]:
+                - paragraph [ref=f6e1399]: 7,4
+                - paragraph [ref=f6e1400]: Baik
+          - link "Lihat PM2.5 Sorong" [ref=f6e1403] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_srg
+            - generic [ref=f6e1407]:
+              - paragraph [ref=f6e1408]: Sorong
+              - time [ref=f6e1409]: 16.00 WIB
+              - generic [ref=f6e1418]:
+                - paragraph [ref=f6e1419]: 7,1
+                - paragraph [ref=f6e1420]: Baik
+          - link "Lihat PM2.5 Mempawah" [ref=f6e1423] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_ptn2
+            - generic [ref=f6e1427]:
+              - paragraph [ref=f6e1428]: Mempawah
+              - time [ref=f6e1429]: 16.00 WIB
+              - generic [ref=f6e1438]:
+                - paragraph [ref=f6e1439]: 4,6
+                - paragraph [ref=f6e1440]: Baik
+          - link "Lihat PM2.5 Indrapuri" [ref=f6e1443] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_idp2
+            - generic [ref=f6e1447]:
+              - paragraph [ref=f6e1448]: Indrapuri
+              - time [ref=f6e1449]: 16.00 WIB
+              - generic [ref=f6e1458]:
+                - paragraph [ref=f6e1459]: 3,3
+                - paragraph [ref=f6e1460]: Baik
+          - link "Lihat PM2.5 Kotabaru" [ref=f6e1463] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_kbr
+            - generic [ref=f6e1467]:
+              - paragraph [ref=f6e1468]: Kotabaru
+              - time [ref=f6e1469]: 16.00 WIB
+              - generic [ref=f6e1478]:
+                - paragraph [ref=f6e1479]: 2,1
+                - paragraph [ref=f6e1480]: Baik
+          - link "Lihat PM2.5 Palangkaraya" [ref=f6e1483] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_pr2
+            - generic [ref=f6e1487]:
+              - paragraph [ref=f6e1488]: Palangkaraya
+              - time [ref=f6e1489]: 16.00 WIB
+              - generic [ref=f6e1498]:
+                - paragraph [ref=f6e1499]: 1,5
+                - paragraph [ref=f6e1500]: Baik
+          - link "Lihat PM2.5 Pangkalanbun" [ref=f6e1503] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_pkn2
+            - generic [ref=f6e1507]:
+              - paragraph [ref=f6e1508]: Pangkalanbun
+              - time [ref=f6e1509]: 16.00 WIB
+              - generic [ref=f6e1518]:
+                - paragraph [ref=f6e1519]: 1,5
+                - paragraph [ref=f6e1520]: Baik
+          - link "Lihat PM2.5 Kototabang" [ref=f6e1523] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_ktb2
+            - generic [ref=f6e1527]:
+              - paragraph [ref=f6e1528]: Kototabang
+              - time [ref=f6e1529]: 16.00 WIB
+              - generic [ref=f6e1538]:
+                - paragraph [ref=f6e1539]: "1"
+                - paragraph [ref=f6e1540]: Baik
+          - link "Lihat PM2.5 Sintang" [ref=f6e1543] [cursor=pointer]:
+            - /url: /kualitas-udara/pm25/pm25_stg
+            - generic [ref=f6e1547]:
+              - paragraph [ref=f6e1548]: Sintang
+              - time [ref=f6e1549]: 16.00 WIB
+              - generic [ref=f6e1558]:
+                - paragraph [ref=f6e1559]: 0,8
+                - paragraph [ref=f6e1560]: Baik
+    - generic [ref=f6e1561]:
+      - generic [ref=f6e1563]:
+        - heading "Visualisasi Cuaca dan Iklim" [level=1] [ref=f6e1566]
+        - generic [ref=f6e1567]:
+          - button "Sebelumnya" [disabled] [ref=f6e1568]
+          - button "Selanjutnya" [ref=f6e1571] [cursor=pointer]
+      - generic [ref=f6e1577]:
+        - generic [ref=f6e1579]:
+          - generic [ref=f6e1580]:
+            - img "Citra Satelit" [ref=f6e1581]
+            - link "Perbesar gambar Citra Satelit" [ref=f6e1582] [cursor=pointer]:
+              - /url: https://dataweb.bmkg.go.id/cuaca/satelit/H08_EH_Indonesia.gif
+          - generic [ref=f6e1586]:
+            - paragraph [ref=f6e1587]: Citra Satelit
+            - paragraph [ref=f6e1588]: Citra satelit cuaca Himawari-9 IR Enhanced
+        - generic [ref=f6e1590]:
+          - generic [ref=f6e1591]:
+            - img "Prakiraan Tinggi Gelombang" [ref=f6e1592]
+            - link "Perbesar gambar Prakiraan Tinggi Gelombang" [ref=f6e1593] [cursor=pointer]:
+              - /url: https://dataweb.bmkg.go.id/maritim/gelombang-maritim.png
+          - generic [ref=f6e1597]:
+            - paragraph [ref=f6e1598]: Prakiraan Tinggi Gelombang
+            - paragraph [ref=f6e1599]: Prakiraan tinggi gelombang di perairan Indonesia
+        - generic [ref=f6e1601]:
+          - generic [ref=f6e1602]:
+            - img "Prakiraan Angin" [ref=f6e1603]
+            - link "Perbesar gambar Prakiraan Angin" [ref=f6e1604] [cursor=pointer]:
+              - /url: https://dataweb.bmkg.go.id/cuaca/angin/streamline-d10.jpg
+          - generic [ref=f6e1608]:
+            - paragraph [ref=f6e1609]: Prakiraan Angin
+            - paragraph [ref=f6e1610]: Prakiraan angin lapisan 3000 kaki di Indonesia
+        - generic [ref=f6e1612]:
+          - generic [ref=f6e1613]:
+            - img "Prediksi Hujan" [ref=f6e1614]
+            - link "Perbesar gambar Prediksi Hujan" [ref=f6e1615] [cursor=pointer]:
+              - /url: https://dataweb.bmkg.go.id/iklim/prediksi-hujan-bulanan/pch_bln_det_step2.png
+          - generic [ref=f6e1619]:
+            - paragraph [ref=f6e1620]: Prediksi Hujan
+            - paragraph [ref=f6e1621]: Prediksi hujan bulanan di wilayah Indonesia
+        - generic [ref=f6e1623]:
+          - generic [ref=f6e1624]:
+            - img "Hari Tanpa Hujan" [ref=f6e1625]
+            - link "Perbesar gambar Hari Tanpa Hujan" [ref=f6e1626] [cursor=pointer]:
+              - /url: https://dataweb.bmkg.go.id/iklim/hari-tanpa-hujan.png
+          - generic [ref=f6e1630]:
+            - paragraph [ref=f6e1631]: Hari Tanpa Hujan
+            - paragraph [ref=f6e1632]: Jumlah hari berturut-turut tanpa hujan di Indonesia
+        - generic [ref=f6e1634]:
+          - generic [ref=f6e1635]:
+            - img "Potensi Kebakaran Hutan" [ref=f6e1636]
+            - link "Perbesar gambar Potensi Kebakaran Hutan" [ref=f6e1637] [cursor=pointer]:
+              - /url: https://dataweb.bmkg.go.id/cuaca/spartan/36_indonesia_ffmc_01.png
+          - generic [ref=f6e1641]:
+            - paragraph [ref=f6e1642]: Potensi Kebakaran Hutan
+            - paragraph [ref=f6e1643]: Potensi kebakaran hutan dan lahan di Indonesia
+    - generic [ref=f6e1647]:
+      - heading "Akses Informasi Lainnya" [level=1] [ref=f6e1650]
+      - generic [ref=f6e1651]:
+        - generic [ref=f6e1652]:
+          - button "Sebelumnya" [disabled] [ref=f6e1653]
+          - button "Selanjutnya" [ref=f6e1656] [cursor=pointer]
+        - generic [ref=f6e1660]:
+          - link "Lihat Radar Cuaca" [ref=f6e1663] [cursor=pointer]:
+            - /url: /cuaca/radar
+            - generic [ref=f6e1666]:
+              - heading "Radar Cuaca" [level=2] [ref=f6e1667]
+              - paragraph [ref=f6e1668]: Lihat Detail
+          - link "Lihat Cuaca Maritim" [ref=f6e1673] [cursor=pointer]:
+            - /url: /cuaca/maritim
+            - generic [ref=f6e1676]:
+              - heading "Cuaca Maritim" [level=2] [ref=f6e1677]
+              - paragraph [ref=f6e1678]: Lihat Detail
+          - link "Lihat Cuaca Bandara" [ref=f6e1683] [cursor=pointer]:
+            - /url: /cuaca/bandara
+            - generic [ref=f6e1686]:
+              - heading "Cuaca Bandara" [level=2] [ref=f6e1687]
+              - paragraph [ref=f6e1688]: Lihat Detail
+          - link "Lihat Prediksi Musim" [ref=f6e1693] [cursor=pointer]:
+            - /url: /iklim/prediksi-musim
+            - generic [ref=f6e1696]:
+              - heading "Prediksi Musim" [level=2] [ref=f6e1697]
+              - paragraph [ref=f6e1698]: Lihat Detail
+          - link "Lihat Guncangan Tanah" [ref=f6e1703] [cursor=pointer]:
+            - /url: /gempabumi/ulasan-guncangan-tanah
+            - generic [ref=f6e1706]:
+              - heading "Guncangan Tanah" [level=2] [ref=f6e1707]
+              - paragraph [ref=f6e1708]: Lihat Detail
+          - link "Lihat Magnet Bumi" [ref=f6e1713] [cursor=pointer]:
+            - /url: /geofisika-potensial/magnet-bumi
+            - generic [ref=f6e1716]:
+              - heading "Magnet Bumi" [level=2] [ref=f6e1717]
+              - paragraph [ref=f6e1718]: Lihat Detail
+    - generic [ref=f6e1722]:
+      - generic [ref=f6e1723]:
+        - heading "Berita Terbaru" [level=1] [ref=f6e1725]
+        - generic [ref=f6e1726]:
+          - generic [ref=f6e1727]:
+            - button "Utama" [ref=f6e1728] [cursor=pointer]
+            - button "Kegiatan" [ref=f6e1729] [cursor=pointer]
+            - button "Daerah" [ref=f6e1730] [cursor=pointer]
+          - link "Lihat semua Berita Utama" [ref=f6e1731] [cursor=pointer]:
+            - /url: /berita/utama
+            - generic [ref=f6e1732]: Lihat Semuanya
+      - generic [ref=f6e1735]:
+        - article [ref=f6e1736]:
+          - link "Baca DWP BMKG Gelar Posbindu dan Pemeriksaan Pap Smear untuk Tingkatkan Kesadaran Kesehatan Pegawai" [ref=f6e1737] [cursor=pointer]:
+            - /url: /berita/utama/dwp-bmkg-gelar-posbindu-dan-pemeriksaan-pap-smear-untuk-tingkatkan-kesadaran-kesehatan-pegawai
+            - img "DWP BMKG Gelar Posbindu dan Pemeriksaan Pap Smear untuk Tingkatkan Kesadaran Kesehatan Pegawai" [ref=f6e1739]
+            - generic [ref=f6e1740]:
+              - generic [ref=f6e1741]:
+                - time [ref=f6e1742]: 24 Nov 2026
+                - heading "DWP BMKG Gelar Posbindu dan Pemeriksaan Pap Smear untuk Tingkatkan Kesadaran Kesehatan Pegawai" [level=2] [ref=f6e1743]
+                - generic [ref=f6e1744]: Dharma Wanita Persatuan (DWP) Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menyelenggarakan kegiatan Pos Pembinaan Terpadu (Posbindu), pemeriksaan Pap Smear, dan bazaar untuk menyambut Hari Ulang Tahun (HUT) ke-27 DWP BMKG, di BMKG Pusat, Jakarta, Selasa (24/11/2026).
+              - generic [ref=f6e1745]: Baca selengkapnya
+        - generic [ref=f6e1749]:
+          - article [ref=f6e1750]:
+            - 'link "Baca BMKG: Supermoon Pertama 2026 pada 24 November, Lebih Dekat dan Besar" [ref=f6e1751] [cursor=pointer]':
+              - /url: /berita/utama/bmkg-supermoon-pertama-2026-pada-24-november-lebih-dekat-dan-besar
+              - 'img "BMKG: Supermoon Pertama 2026 pada 24 November, Lebih Dekat dan Besar" [ref=f6e1754]'
+              - generic [ref=f6e1755]:
+                - generic [ref=f6e1756]:
+                  - time [ref=f6e1757]: 21 Nov 2026
+                  - 'heading "BMKG: Supermoon Pertama 2026 pada 24 November, Lebih Dekat dan Besar" [level=2] [ref=f6e1758]'
+                - generic [ref=f6e1759]: Baca selengkapnya
+          - article [ref=f6e1763]:
+            - link "Baca BMKG Dorong Transformasi Layanan MKG untuk Dukung Asta Cita dan Keselamatan Masyarakat" [ref=f6e1764] [cursor=pointer]:
+              - /url: /berita/utama/bmkg-dorong-transformasi-layanan-mkg-untuk-dukung-asta-cita-dan-keselamatan-masyarakat
+              - img "BMKG Dorong Transformasi Layanan MKG untuk Dukung Asta Cita dan Keselamatan Masyarakat" [ref=f6e1767]
+              - generic [ref=f6e1768]:
+                - generic [ref=f6e1769]:
+                  - time [ref=f6e1770]: 20 Nov 2026
+                  - heading "BMKG Dorong Transformasi Layanan MKG untuk Dukung Asta Cita dan Keselamatan Masyarakat" [level=2] [ref=f6e1771]
+                - generic [ref=f6e1772]: Baca selengkapnya
+    - generic [ref=f6e1777]:
+      - generic [ref=f6e1778]:
+        - heading "Siaran Pers" [level=1] [ref=f6e1780]
+        - link "Lihat semua Siaran Pers" [ref=f6e1781] [cursor=pointer]:
+          - /url: /siaran-pers
+          - generic [ref=f6e1782]: Lihat Semuanya
+      - generic [ref=f6e1785]:
+        - article [ref=f6e1786]:
+          - link "Baca Jelang dan Selama Musim Hujan, BMKG Ajak Masyarakat Tingkatkan Kesiapsiagaan Bencana Hidrometeorologi" [ref=f6e1787] [cursor=pointer]:
+            - /url: /siaran-pers/jelang-dan-selama-musim-hujan-bmkg-ajak-masyarakat-tingkatkan-kesiapsiagaan-bencana-hidrometeorologi
+            - img "Jelang dan Selama Musim Hujan, BMKG Ajak Masyarakat Tingkatkan Kesiapsiagaan Bencana Hidrometeorologi" [ref=f6e1790]
+            - generic [ref=f6e1791]:
+              - generic [ref=f6e1792]:
+                - time [ref=f6e1793]: 18 Nov 2026
+                - heading "Jelang dan Selama Musim Hujan, BMKG Ajak Masyarakat Tingkatkan Kesiapsiagaan Bencana Hidrometeorologi" [level=2] [ref=f6e1794]
+              - generic [ref=f6e1795]: Baca selengkapnya
+        - article [ref=f6e1799]:
+          - link "Baca BMKG Luncurkan Lima Buku Geofisika untuk Perkuat Mitigasi dan Pembangunan Tahan Gempa" [ref=f6e1800] [cursor=pointer]:
+            - /url: /siaran-pers/bmkg-luncurkan-lima-buku-geofisika-untuk-perkuat-mitigasi-dan-pembangunan-tahan-gempa
+            - img "BMKG Luncurkan Lima Buku Geofisika untuk Perkuat Mitigasi dan Pembangunan Tahan Gempa" [ref=f6e1803]
+            - generic [ref=f6e1804]:
+              - generic [ref=f6e1805]:
+                - time [ref=f6e1806]: 11 Nov 2026
+                - heading "BMKG Luncurkan Lima Buku Geofisika untuk Perkuat Mitigasi dan Pembangunan Tahan Gempa" [level=2] [ref=f6e1807]
+              - generic [ref=f6e1808]: Baca selengkapnya
+        - article [ref=f6e1812]:
+          - 'link "Baca BMKG: Siklon Tropis ARNAB Tak Berdampak, Tetap Waspadai Potensi Hujan Lebat di Sejumlah Wilayah Sepekan ke Depan" [ref=f6e1813] [cursor=pointer]':
+            - /url: /siaran-pers/bmkg-siklon-tropis-arnab-tak-berdampak-tetap-waspadai-potensi-hujan-lebat-di-sejumlah-wilayah-sepekan-ke-depan
+            - 'img "BMKG: Siklon Tropis ARNAB Tak Berdampak, Tetap Waspadai Potensi Hujan Lebat di Sejumlah Wilayah Sepekan ke Depan" [ref=f6e1816]'
+            - generic [ref=f6e1817]:
+              - generic [ref=f6e1818]:
+                - time [ref=f6e1819]: 27 Okt 2026
+                - 'heading "BMKG: Siklon Tropis ARNAB Tak Berdampak, Tetap Waspadai Potensi Hujan Lebat di Sejumlah Wilayah Sepekan ke Depan" [level=2] [ref=f6e1820]'
+              - generic [ref=f6e1821]: Baca selengkapnya
+    - generic [ref=f6e1826]:
+      - generic [ref=f6e1827]:
+        - heading "Pengumuman dan Artikel" [level=1] [ref=f6e1829]
+        - generic [ref=f6e1830]:
+          - generic [ref=f6e1831]:
+            - button "Pengumuman" [ref=f6e1832] [cursor=pointer]
+            - button "Artikel" [ref=f6e1833] [cursor=pointer]
+          - link "Lihat semua Pengumuman" [ref=f6e1834] [cursor=pointer]:
+            - /url: /pengumuman
+            - generic [ref=f6e1835]: Lihat Semuanya
+      - generic [ref=f6e1839]:
+        - link [ref=f6e1840] [cursor=pointer]:
+          - /url: /pengumuman/perpanjangan-pendaftaran-tugas-belajar-sekolah-tinggi-meteorologi-klimatologi-dan-geofisika-stmkg-tahun-2026
+          - article [ref=f6e1841]:
+            - generic [ref=f6e1842]:
+              - generic [ref=f6e1843]:
+                - generic [ref=f6e1844]: Pengumuman
+                - time [ref=f6e1845]: 23 Okt 2026
+              - heading "Perpanjangan Pendaftaran Tugas Belajar Sekolah Tinggi Meteorologi Klimatologi dan Geofisika (STMKG) Tahun 2026" [level=2] [ref=f6e1846]
+        - link [ref=f6e1847] [cursor=pointer]:
+          - /url: /pengumuman/perubahan-pengumuman-seleksi-tugas-belajar-diploma-iv-stmkg-tahun-2026
+          - article [ref=f6e1848]:
+            - generic [ref=f6e1849]:
+              - generic [ref=f6e1850]:
+                - generic [ref=f6e1851]: Pengumuman
+                - time [ref=f6e1852]: 16 Okt 2026
+              - heading "Perubahan Pengumuman Seleksi Tugas Belajar Diploma IV STMKG Tahun 2026" [level=2] [ref=f6e1853]
+        - link [ref=f6e1854] [cursor=pointer]:
+          - /url: /pengumuman/pengumuman-tb-stmkg-tahun-2026
+          - article [ref=f6e1855]:
+            - generic [ref=f6e1856]:
+              - generic [ref=f6e1857]:
+                - generic [ref=f6e1858]: Pengumuman
+                - time [ref=f6e1859]: 1 Okt 2026
+              - heading "Pengumuman Seleksi Tugas Belajar Program Diploma IV Sekolah Tinggi Meteorologi, Klimatologi, dan Geofisika (STMKG) Tahun 2026" [level=2] [ref=f6e1860]
+  - contentinfo "Footer" [ref=f6e1861]:
+    - heading "Footer" [level=2] [ref=f6e1862]
+    - generic [ref=f6e1863]:
+      - generic [ref=f6e1864]:
+        - generic [ref=f6e1866]:
+          - generic [ref=f6e1867]:
+            - paragraph [ref=f6e1874]: Badan Meteorologi, Klimatologi, dan Geofisika
+            - paragraph [ref=f6e1875]: BMKG adalah lembaga yang melaksanakan tugas pemerintahan di bidang meteorologi, klimatologi, kualitas udara dan geofisika.
+          - generic [ref=f6e1876]:
+            - heading "Kontak Kami" [level=3] [ref=f6e1877]
+            - list [ref=f6e1878]:
+              - listitem [ref=f6e1879]:
+                - paragraph [ref=f6e1884]: Jl. Angkasa I No.2 Kemayoran, Jakarta Pusat 10610, PO Box 3540 Jkt.
+              - listitem [ref=f6e1885]:
+                - paragraph [ref=f6e1890]: Contact Center (021) 196 Faks (021) 4246703
+              - listitem [ref=f6e1891]:
+                - paragraph [ref=f6e1897]: cc196[at]bmkg.go.id
+        - generic [ref=f6e1899]:
+          - generic [ref=f6e1900]:
+            - heading "Dukungan" [level=3] [ref=f6e1901]
+            - list [ref=f6e1902]:
+              - listitem [ref=f6e1903]:
+                - link "Informasi Cuaca" [ref=f6e1904] [cursor=pointer]:
+                  - /url: https://cuaca.bmkg.go.id
+              - listitem [ref=f6e1907]:
+                - link "Cuaca Maritim" [ref=f6e1908] [cursor=pointer]:
+                  - /url: https://maritim.bmkg.go.id
+              - listitem [ref=f6e1911]:
+                - link "Cuaca Penerbangan" [ref=f6e1912] [cursor=pointer]:
+                  - /url: https://aviation.bmkg.go.id
+              - listitem [ref=f6e1915]:
+                - link "Informasi Iklim" [ref=f6e1916] [cursor=pointer]:
+                  - /url: https://iklim.bmkg.go.id
+              - listitem [ref=f6e1919]:
+                - link "InaTEWS (Indonesia Tsunami Early Warning System)" [ref=f6e1920] [cursor=pointer]:
+                  - /url: https://inatews.bmkg.go.id
+          - generic [ref=f6e1923]:
+            - heading "Tautan" [level=3] [ref=f6e1924]
+            - list [ref=f6e1925]:
+              - listitem [ref=f6e1926]:
+                - link "Pusat Pengembangan SDM" [ref=f6e1927] [cursor=pointer]:
+                  - /url: https://ppsdm.bmkg.go.id
+              - listitem [ref=f6e1930]:
+                - link "STMKG" [ref=f6e1931] [cursor=pointer]:
+                  - /url: https://stmkg.ac.id
+              - listitem [ref=f6e1934]:
+                - link "Dokumentasi Hukum (JDIH)" [ref=f6e1935] [cursor=pointer]:
+                  - /url: https://jdih.bmkg.go.id
+              - listitem [ref=f6e1938]:
+                - link "Data Online BMKG" [ref=f6e1939] [cursor=pointer]:
+                  - /url: https://dataonline.bmkg.go.id
+              - listitem [ref=f6e1942]:
+                - link "Portal SSO BMKG" [ref=f6e1943] [cursor=pointer]:
+                  - /url: https://portal.bmkg.go.id
+          - generic [ref=f6e1946]:
+            - heading "Aplikasi Info BMKG" [level=3] [ref=f6e1947]
+            - generic [ref=f6e1948]:
+              - link "Unduh Aplikasi Info BMKG di Google Play Store" [ref=f6e1950] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.Info_BMKG
+              - link "Unduh Aplikasi Info BMKG di Apple Play Store" [ref=f6e1966] [cursor=pointer]:
+                - /url: https://apps.apple.com/id/app/info-bmkg/id1114372539
+            - heading "Media Sosial" [level=3] [ref=f6e1972]
+            - generic [ref=f6e1973]:
+              - link "Kunjungi YouTube @infoBMKG" [ref=f6e1975] [cursor=pointer]:
+                - /url: https://www.youtube.com/infoBMKG
+              - link "Kunjungi Facebook @infoBMKG" [ref=f6e1979] [cursor=pointer]:
+                - /url: https://www.facebook.com/infoBMKG
+              - link "Kunjungi X @infoBMKG" [ref=f6e1983] [cursor=pointer]:
+                - /url: https://x.com/infoBMKG
+              - link "Kunjungi Instagram @infoBMKG" [ref=f6e1987] [cursor=pointer]:
+                - /url: https://www.instagram.com/infoBMKG
+              - link "Kunjungi Threads @infoBMKG" [ref=f6e1991] [cursor=pointer]:
+                - /url: https://www.threads.com/@infobmkg
+              - link "Kunjungi TikTok @infoBMKG" [ref=f6e1995] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@infoBMKG
+              - link "Kunjungi WhatsApp Channel @infoBMKG" [ref=f6e1999] [cursor=pointer]:
+                - /url: https://whatsapp.com/channel/0029Va7gIOyBKfi4aw2cYy24
+            - img "TUV-SUD" [ref=f6e2003]
+      - generic [ref=f6e2004]:
+        - paragraph [ref=f6e2005]: © 2026 - Badan Meteorologi, Klimatologi, dan Geofisika
+        - generic [ref=f6e2006]:
+          - link "Kontak Kami" [ref=f6e2007] [cursor=pointer]:
+            - /url: /kontak
+          - link "Peta Situs" [ref=f6e2008] [cursor=pointer]:
+            - /url: /peta-situs
+          - link "Ketentuan Penggunaan" [ref=f6e2009] [cursor=pointer]:
+            - /url: /ketentuan-penggunaan
+          - link "Kebijakan Privasi" [ref=f6e2010] [cursor=pointer]:
+            - /url: /kebijakan-privasi
+        - button "Kembali ke atas" [ref=f6e2012] [cursor=pointer]
+  - generic [ref=f6e2015]:
+    - generic [ref=f6e2016]:
+      - text: Hubungi via WhatsApp
+      - button "Tutup" [ref=f6e2017] [cursor=pointer]
+    - link "Hubungi via WhatsApp" [ref=f6e2020] [cursor=pointer]:
+      - /url: https://wa.me/6285280196196

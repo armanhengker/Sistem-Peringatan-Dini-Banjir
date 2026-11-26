@@ -1,0 +1,4 @@
+timestamp,water_level,harmonic_wl,temperature_c,humidity_pct,precipitation_mm,pressure_hpa,wind_speed_ms,wind_dir_deg
+2026-11-18 01:00:00,-0.312,-0.3303,29.5,76.0,0.0,1010.5,1.8,0.0
+2026-11-18 02:00:00,-0.3793,-0.3948,29.5,76.0,0.0,1010.5,1.8,0.0
+2026-11-18 11:00:00,0.1223,0.1013,29.5,76.0,0.0,1010.5,1.8,0.0

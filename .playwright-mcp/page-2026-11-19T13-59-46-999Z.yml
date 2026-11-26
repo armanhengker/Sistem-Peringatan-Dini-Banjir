@@ -1,0 +1,90 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - link "Sira Logo Sira Sistem Informasi Rawan Banjir" [ref=f2e6] [cursor=pointer]:
+          - /url: /
+          - img "Sira Logo" [ref=f2e8]
+          - generic [ref=f2e9]:
+            - generic [ref=f2e10]: Sira
+            - generic [ref=f2e11]: Sistem Informasi Rawan Banjir
+        - navigation [ref=f2e12]:
+          - paragraph [ref=f2e13]: Menu Utama
+          - link "Dashboard" [ref=f2e14] [cursor=pointer]:
+            - /url: /
+          - link "Peta Sebaran" [ref=f2e21] [cursor=pointer]:
+            - /url: /peta
+          - link "Prakiraan Cuaca" [ref=f2e25] [cursor=pointer]:
+            - /url: /cuaca
+          - link "Analisis & Prediksi" [ref=f2e32] [cursor=pointer]:
+            - /url: /prediksi
+          - link "Data Wilayah" [ref=f2e37] [cursor=pointer]:
+            - /url: /wilayah
+          - link "Kalibrasi & Model" [ref=f2e41] [cursor=pointer]:
+            - /url: /kalibrasi
+          - link "Mitigasi & Darurat" [ref=f2e44] [cursor=pointer]:
+            - /url: /darurat
+        - generic [ref=f2e48]:
+          - generic [ref=f2e49]: Auto-Sync BIG × BMKG
+          - paragraph [ref=f2e52]: Pembaruan otomatis setiap 15 menit.
+          - paragraph [ref=f2e53]: Menyinkronkan...
+    - generic [ref=f2e54]:
+      - banner [ref=f2e55]:
+        - generic [ref=f2e56]:
+          - combobox "Pilih Kelurahan" [ref=f2e62] [cursor=pointer]:
+            - option "Kel. Bandarharjo (Pesisir)" [selected]
+          - generic [ref=f2e63]:
+            - generic [ref=f2e64]:
+              - button "+6j" [ref=f2e65] [cursor=pointer]
+              - button "+12j" [ref=f2e66] [cursor=pointer]
+              - button "+24j" [ref=f2e67] [cursor=pointer]
+              - button "+48j" [ref=f2e68] [cursor=pointer]
+              - button "+72j" [ref=f2e69] [cursor=pointer]
+            - button "Sync" [ref=f2e70] [cursor=pointer]
+      - main [ref=f2e77]:
+        - generic [ref=f2e78]:
+          - generic [ref=f2e79]:
+            - heading "Prakiraan Cuaca — Kel. Bandarharjo" [level=1] [ref=f2e80]
+            - paragraph [ref=f2e81]: Data meteorologi resmi API Publik BMKG terinterpolasi per 1 jam (WIB).
+          - generic [ref=f2e83]:
+            - img "Cerah Berawan" [ref=f2e85]
+            - generic [ref=f2e92]:
+              - generic [ref=f2e93]: SAAT INI
+              - generic [ref=f2e97]:
+                - generic [ref=f2e98]: "--"
+                - generic [ref=f2e99]: Memuat...
+                - generic [ref=f2e100]: • di Kel. Bandarharjo
+              - generic [ref=f2e101]:
+                - generic [ref=f2e102]:
+                  - generic [ref=f2e106]: "Kelembapan:"
+                  - generic [ref=f2e107]: "--"
+                - generic [ref=f2e108]:
+                  - generic [ref=f2e113]: "Kecepatan Angin:"
+                  - generic [ref=f2e114]: "--"
+                - generic [ref=f2e115]:
+                  - generic [ref=f2e119]: "Arah Angin dari:"
+                  - generic [ref=f2e120]: "-"
+          - generic [ref=f2e121]:
+            - generic [ref=f2e122]:
+              - heading "Prakiraan per Jam (WIB)" [level=2] [ref=f2e124]
+              - generic [ref=f2e127]:
+                - button "Geser Kiri" [ref=f2e128] [cursor=pointer]
+                - button "Geser Kanan" [ref=f2e131] [cursor=pointer]
+            - generic [ref=f2e134]: Memuat jadwal prakiraan per jam BMKG...
+          - generic [ref=f2e138]:
+            - heading "Dampak Cuaca Lokal Terhadap Tinggi Muka Air" [level=3] [ref=f2e140]
+            - generic [ref=f2e143]:
+              - generic [ref=f2e144]:
+                - paragraph [ref=f2e145]: Akumulasi Hujan (24 Jam)
+                - paragraph [ref=f2e146]: 0,0 mm
+                - paragraph [ref=f2e147]: Input debit limpasan ke model XGBoost
+              - generic [ref=f2e148]:
+                - paragraph [ref=f2e149]: Kontribusi Cuaca BMKG (SHAP)
+                - paragraph [ref=f2e150]: "--"
+                - paragraph [ref=f2e151]: Pengaruh angin & hujan pada puncak air
+              - generic [ref=f2e152]:
+                - paragraph [ref=f2e153]: Sumber & Pembaruan
+                - paragraph [ref=f2e154]: API Publik BMKG
+                - paragraph [ref=f2e155]: Auto-Sync 15 Menit
+  - button "Open Next.js Dev Tools" [ref=f2e161] [cursor=pointer]
+  - alert [ref=f2e165]

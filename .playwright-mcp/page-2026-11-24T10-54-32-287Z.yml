@@ -1,0 +1,239 @@
+- generic [ref=f4e2]:
+  - generic [ref=f4e3]:
+    - generic [ref=f4e5]:
+      - time [ref=f4e6]: Selasa, 24 November 2026
+      - generic [ref=f4e7]:
+        - paragraph [ref=f4e8]:
+          - link "Standar Waktu Indonesia" [ref=f4e9] [cursor=pointer]:
+            - /url: https://jam.bmkg.go.id
+        - time [ref=f4e10]:
+          - generic [ref=f4e11]: "17 : 54 : 32"
+          - generic [ref=f4e12]: /
+          - generic [ref=f4e13]: "10 : 54 : 32 UTC"
+    - banner [ref=f4e14]:
+      - navigation "Menu Utama" [ref=f4e16]:
+        - link "Beranda" [ref=f4e18] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f4e25]:
+          - button "Peringatan Dini" [ref=f4e26] [cursor=pointer]
+          - button "Cuaca" [ref=f4e28] [cursor=pointer]
+          - button "Iklim" [ref=f4e30] [cursor=pointer]
+          - button "Gempa Bumi" [ref=f4e32] [cursor=pointer]
+          - button "Geofisika Terapan" [ref=f4e34] [cursor=pointer]
+          - button "Profil" [ref=f4e36] [cursor=pointer]
+        - link "Contact Center 196" [ref=f4e41] [cursor=pointer]:
+          - /url: /kontak
+  - main [ref=f4e45]:
+    - generic [ref=f4e85]:
+      - heading "Provinsi Lainnya" [level=2] [ref=f4e87]
+      - generic [ref=f4e88]:
+        - link "Selengkapnya" [ref=f4e89] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/11
+          - paragraph [ref=f4e91]: Aceh
+        - link "Selengkapnya" [ref=f4e95] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/12
+          - paragraph [ref=f4e97]: Sumatera Utara
+        - link "Selengkapnya" [ref=f4e101] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/13
+          - paragraph [ref=f4e103]: Sumatera Barat
+        - link "Selengkapnya" [ref=f4e107] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/21
+          - paragraph [ref=f4e109]: Kepulauan Riau
+        - link "Selengkapnya" [ref=f4e113] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/14
+          - paragraph [ref=f4e115]: Riau
+        - link "Selengkapnya" [ref=f4e119] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/19
+          - paragraph [ref=f4e121]: Kep. Bangka Belitung
+        - link "Selengkapnya" [ref=f4e125] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/15
+          - paragraph [ref=f4e127]: Jambi
+        - link "Selengkapnya" [ref=f4e131] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/16
+          - paragraph [ref=f4e133]: Sumatera Selatan
+        - link "Selengkapnya" [ref=f4e137] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/17
+          - paragraph [ref=f4e139]: Bengkulu
+        - link "Selengkapnya" [ref=f4e143] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/18
+          - paragraph [ref=f4e145]: Lampung
+        - link "Selengkapnya" [ref=f4e149] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/36
+          - paragraph [ref=f4e151]: Banten
+        - link "Selengkapnya" [ref=f4e155] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/31
+          - paragraph [ref=f4e157]: DKI Jakarta
+        - link "Selengkapnya" [ref=f4e161] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/32
+          - paragraph [ref=f4e163]: Jawa Barat
+        - link "Selengkapnya" [ref=f4e167] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/33
+          - paragraph [ref=f4e169]: Jawa Tengah
+        - link "Selengkapnya" [ref=f4e173] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/34
+          - paragraph [ref=f4e175]: DI Yogyakarta
+        - link "Selengkapnya" [ref=f4e179] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/35
+          - paragraph [ref=f4e181]: Jawa Timur
+        - link "Selengkapnya" [ref=f4e185] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/51
+          - paragraph [ref=f4e187]: Bali
+        - link "Selengkapnya" [ref=f4e191] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/52
+          - paragraph [ref=f4e193]: Nusa Tenggara Barat
+        - link "Selengkapnya" [ref=f4e197] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/53
+          - paragraph [ref=f4e199]: Nusa Tenggara Timur
+        - link "Selengkapnya" [ref=f4e203] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/61
+          - paragraph [ref=f4e205]: Kalimantan Barat
+        - link "Selengkapnya" [ref=f4e209] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/62
+          - paragraph [ref=f4e211]: Kalimantan Tengah
+        - link "Selengkapnya" [ref=f4e215] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/63
+          - paragraph [ref=f4e217]: Kalimantan Selatan
+        - link "Selengkapnya" [ref=f4e221] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/64
+          - paragraph [ref=f4e223]: Kalimantan Timur
+        - link "Selengkapnya" [ref=f4e227] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/65
+          - paragraph [ref=f4e229]: Kalimantan Utara
+        - link "Selengkapnya" [ref=f4e233] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/71
+          - paragraph [ref=f4e235]: Sulawesi Utara
+        - link "Selengkapnya" [ref=f4e239] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/72
+          - paragraph [ref=f4e241]: Sulawesi Tengah
+        - link "Selengkapnya" [ref=f4e245] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/73
+          - paragraph [ref=f4e247]: Sulawesi Selatan
+        - link "Selengkapnya" [ref=f4e251] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/74
+          - paragraph [ref=f4e253]: Sulawesi Tenggara
+        - link "Selengkapnya" [ref=f4e257] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/75
+          - paragraph [ref=f4e259]: Gorontalo
+        - link "Selengkapnya" [ref=f4e263] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/76
+          - paragraph [ref=f4e265]: Sulawesi Barat
+        - link "Selengkapnya" [ref=f4e269] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/81
+          - paragraph [ref=f4e271]: Maluku
+        - link "Selengkapnya" [ref=f4e275] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/82
+          - paragraph [ref=f4e277]: Maluku Utara
+        - link "Selengkapnya" [ref=f4e281] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/91
+          - paragraph [ref=f4e283]: Papua
+        - link "Selengkapnya" [ref=f4e287] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/92
+          - paragraph [ref=f4e289]: Papua Barat
+        - link "Selengkapnya" [ref=f4e293] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/96
+          - paragraph [ref=f4e295]: Papua Barat Daya
+        - link "Selengkapnya" [ref=f4e299] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/93
+          - paragraph [ref=f4e301]: Papua Selatan
+        - link "Selengkapnya" [ref=f4e305] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/94
+          - paragraph [ref=f4e307]: Papua Tengah
+        - link "Selengkapnya" [ref=f4e311] [cursor=pointer]:
+          - /url: /cuaca/prakiraan-cuaca/95
+          - paragraph [ref=f4e313]: Papua Pegunungan
+  - contentinfo "Footer" [ref=f4e317]:
+    - heading "Footer" [level=2] [ref=f4e318]
+    - generic [ref=f4e319]:
+      - generic [ref=f4e320]:
+        - generic [ref=f4e322]:
+          - generic [ref=f4e323]:
+            - paragraph [ref=f4e330]: Badan Meteorologi, Klimatologi, dan Geofisika
+            - paragraph [ref=f4e331]: BMKG adalah lembaga yang melaksanakan tugas pemerintahan di bidang meteorologi, klimatologi, kualitas udara dan geofisika.
+          - generic [ref=f4e332]:
+            - heading "Kontak Kami" [level=3] [ref=f4e333]
+            - list [ref=f4e334]:
+              - listitem [ref=f4e335]:
+                - paragraph [ref=f4e340]: Jl. Angkasa I No.2 Kemayoran, Jakarta Pusat 10610, PO Box 3540 Jkt.
+              - listitem [ref=f4e341]:
+                - paragraph [ref=f4e346]: Contact Center (021) 196 Faks (021) 4246703
+              - listitem [ref=f4e347]:
+                - paragraph [ref=f4e353]: cc196[at]bmkg.go.id
+        - generic [ref=f4e355]:
+          - generic [ref=f4e356]:
+            - heading "Dukungan" [level=3] [ref=f4e357]
+            - list [ref=f4e358]:
+              - listitem [ref=f4e359]:
+                - link "Informasi Cuaca" [ref=f4e360] [cursor=pointer]:
+                  - /url: https://cuaca.bmkg.go.id
+              - listitem [ref=f4e363]:
+                - link "Cuaca Maritim" [ref=f4e364] [cursor=pointer]:
+                  - /url: https://maritim.bmkg.go.id
+              - listitem [ref=f4e367]:
+                - link "Cuaca Penerbangan" [ref=f4e368] [cursor=pointer]:
+                  - /url: https://aviation.bmkg.go.id
+              - listitem [ref=f4e371]:
+                - link "Informasi Iklim" [ref=f4e372] [cursor=pointer]:
+                  - /url: https://iklim.bmkg.go.id
+              - listitem [ref=f4e375]:
+                - link "InaTEWS (Indonesia Tsunami Early Warning System)" [ref=f4e376] [cursor=pointer]:
+                  - /url: https://inatews.bmkg.go.id
+          - generic [ref=f4e379]:
+            - heading "Tautan" [level=3] [ref=f4e380]
+            - list [ref=f4e381]:
+              - listitem [ref=f4e382]:
+                - link "Pusat Pengembangan SDM" [ref=f4e383] [cursor=pointer]:
+                  - /url: https://ppsdm.bmkg.go.id
+              - listitem [ref=f4e386]:
+                - link "STMKG" [ref=f4e387] [cursor=pointer]:
+                  - /url: https://stmkg.ac.id
+              - listitem [ref=f4e390]:
+                - link "Dokumentasi Hukum (JDIH)" [ref=f4e391] [cursor=pointer]:
+                  - /url: https://jdih.bmkg.go.id
+              - listitem [ref=f4e394]:
+                - link "Data Online BMKG" [ref=f4e395] [cursor=pointer]:
+                  - /url: https://dataonline.bmkg.go.id
+              - listitem [ref=f4e398]:
+                - link "Portal SSO BMKG" [ref=f4e399] [cursor=pointer]:
+                  - /url: https://portal.bmkg.go.id
+          - generic [ref=f4e402]:
+            - heading "Aplikasi Info BMKG" [level=3] [ref=f4e403]
+            - generic [ref=f4e404]:
+              - link "Unduh Aplikasi Info BMKG di Google Play Store" [ref=f4e406] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.Info_BMKG
+              - link "Unduh Aplikasi Info BMKG di Apple Play Store" [ref=f4e422] [cursor=pointer]:
+                - /url: https://apps.apple.com/id/app/info-bmkg/id1114372539
+            - heading "Media Sosial" [level=3] [ref=f4e428]
+            - generic [ref=f4e429]:
+              - link "Kunjungi YouTube @infoBMKG" [ref=f4e431] [cursor=pointer]:
+                - /url: https://www.youtube.com/infoBMKG
+              - link "Kunjungi Facebook @infoBMKG" [ref=f4e435] [cursor=pointer]:
+                - /url: https://www.facebook.com/infoBMKG
+              - link "Kunjungi X @infoBMKG" [ref=f4e439] [cursor=pointer]:
+                - /url: https://x.com/infoBMKG
+              - link "Kunjungi Instagram @infoBMKG" [ref=f4e443] [cursor=pointer]:
+                - /url: https://www.instagram.com/infoBMKG
+              - link "Kunjungi Threads @infoBMKG" [ref=f4e447] [cursor=pointer]:
+                - /url: https://www.threads.com/@infobmkg
+              - link "Kunjungi TikTok @infoBMKG" [ref=f4e451] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@infoBMKG
+              - link "Kunjungi WhatsApp Channel @infoBMKG" [ref=f4e455] [cursor=pointer]:
+                - /url: https://whatsapp.com/channel/0029Va7gIOyBKfi4aw2cYy24
+            - img "TUV-SUD" [ref=f4e459]
+      - generic [ref=f4e460]:
+        - paragraph [ref=f4e461]: © 2026 - Badan Meteorologi, Klimatologi, dan Geofisika
+        - generic [ref=f4e462]:
+          - link "Kontak Kami" [ref=f4e463] [cursor=pointer]:
+            - /url: /kontak
+          - link "Peta Situs" [ref=f4e464] [cursor=pointer]:
+            - /url: /peta-situs
+          - link "Ketentuan Penggunaan" [ref=f4e465] [cursor=pointer]:
+            - /url: /ketentuan-penggunaan
+          - link "Kebijakan Privasi" [ref=f4e466] [cursor=pointer]:
+            - /url: /kebijakan-privasi
+        - button "Kembali ke atas" [ref=f4e468] [cursor=pointer]
+  - generic [ref=f4e471]:
+    - generic [ref=f4e472]:
+      - text: Hubungi via WhatsApp
+      - button "Tutup" [ref=f4e473] [cursor=pointer]
+    - link "Hubungi via WhatsApp" [ref=f4e476] [cursor=pointer]:
+      - /url: https://wa.me/6285280196196

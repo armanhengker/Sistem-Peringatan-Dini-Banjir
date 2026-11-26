@@ -1,0 +1,6 @@
+[     753ms] [ERROR] Access to fetch at 'http://127.0.0.1:8000/api/kelurahan?hours=24' from origin 'http://127.0.0.1:3001' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:3001/peta:1
+[     754ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/kelurahan?hours=24:1
+[     758ms] [ERROR] Access to fetch at 'http://127.0.0.1:8000/api/predict?adm4=33.74.02.1001&hours=24' from origin 'http://127.0.0.1:3001' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:3001/peta:1
+[     758ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/predict?adm4=33.74.02.1001&hours=24:1
+[    2385ms] [ERROR] Access to fetch at 'http://127.0.0.1:8000/api/weather/realtime?adm4=33.74.02.1001&force=true' from origin 'http://127.0.0.1:3001' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://127.0.0.1:3001/peta:1
+[    2385ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/api/weather/realtime?adm4=33.74.02.1001&force=true:1

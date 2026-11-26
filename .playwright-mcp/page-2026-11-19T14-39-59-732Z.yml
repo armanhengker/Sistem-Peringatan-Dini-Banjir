@@ -1,0 +1,757 @@
+- generic [active] [ref=f34e1]:
+  - generic [ref=f34e2]:
+    - complementary [ref=f34e3]:
+      - generic [ref=f34e157]:
+        - link "Sira Logo Sira Sistem Informasi Rawan Banjir" [ref=f34e159] [cursor=pointer]:
+          - /url: /
+          - img "Sira Logo" [ref=f34e161]
+          - generic [ref=f34e162]:
+            - generic [ref=f34e163]: Sira
+            - generic [ref=f34e164]: Sistem Informasi Rawan Banjir
+        - navigation [ref=f34e165]:
+          - paragraph [ref=f34e166]: Menu Utama
+          - link "Dashboard" [ref=f34e167] [cursor=pointer]:
+            - /url: /
+          - link "Peta Sebaran" [ref=f34e174] [cursor=pointer]:
+            - /url: /peta
+          - link "Prakiraan Cuaca" [ref=f34e178] [cursor=pointer]:
+            - /url: /cuaca
+          - link "Analisis & Prediksi" [ref=f34e185] [cursor=pointer]:
+            - /url: /prediksi
+          - link "Data Wilayah" [ref=f34e190] [cursor=pointer]:
+            - /url: /wilayah
+          - link "Kalibrasi & Model" [ref=f34e194] [cursor=pointer]:
+            - /url: /kalibrasi
+          - link "Mitigasi & Darurat" [ref=f34e197] [cursor=pointer]:
+            - /url: /darurat
+        - generic [ref=f34e201]:
+          - generic [ref=f34e202]: Auto-Sync BIG × BMKG
+          - paragraph [ref=f34e205]: Pembaruan otomatis setiap 15 menit.
+          - paragraph [ref=f34e206]: Belum disinkronkan
+    - generic [ref=f34e54]:
+      - banner [ref=f34e55]:
+        - generic [ref=f34e56]:
+          - combobox "Pilih Kelurahan" [ref=f34e62] [cursor=pointer]:
+            - option "Kel. Miroto (Dataran Rendah)"
+            - option "Kel. Brumbungan (Dataran Rendah)"
+            - option "Kel. Jagalan (Dataran Rendah)"
+            - option "Kel. Kranggan (Dataran Rendah)"
+            - option "Kel. Gabahan (Dataran Rendah)"
+            - option "Kel. Kembangsari (Dataran Rendah)"
+            - option "Kel. Sekayu (Dataran Rendah)"
+            - option "Kel. Pandansari (Dataran Rendah)"
+            - option "Kel. Bangunharjo (Dataran Rendah)"
+            - option "Kel. Kauman (Dataran Rendah)"
+            - option "Kel. Purwodinatan (Dataran Rendah)"
+            - option "Kel. Karangkidul (Dataran Rendah)"
+            - option "Kel. Pekunden (Dataran Rendah)"
+            - option "Kel. Pendrikan Kidul (Dataran Rendah)"
+            - option "Kel. Pendrikan Lor (Dataran Rendah)"
+            - option "Kel. Bandarharjo (Pesisir)" [selected]
+            - option "Kel. Bulu Lor (Pesisir)"
+            - option "Kel. Plombokan (Pesisir)"
+            - option "Kel. Purwosari (Pesisir)"
+            - option "Kel. Kuningan (Pesisir)"
+            - option "Kel. Panggung Lor (Pesisir)"
+            - option "Kel. Panggung Kidul (Pesisir)"
+            - option "Kel. Dadapsari (Pesisir)"
+            - option "Kel. Tanjung Mas (Pesisir)"
+            - option "Kel. Kemijen (Pesisir)"
+            - option "Kel. Rejomulyo (Dataran Rendah)"
+            - option "Kel. Mlatibaru (Dataran Rendah)"
+            - option "Kel. Mlatiharjo (Dataran Rendah)"
+            - option "Kel. Kebonagung (Dataran Rendah)"
+            - option "Kel. Bugangan (Dataran Rendah)"
+            - option "Kel. Sarirejo (Dataran Rendah)"
+            - option "Kel. Rejosari (Dataran Rendah)"
+            - option "Kel. Karangturi (Dataran Rendah)"
+            - option "Kel. Karangtempel (Dataran Rendah)"
+            - option "Kel. Tambakrejo (Pesisir)"
+            - option "Kel. Kaligawe (Dataran Rendah)"
+            - option "Kel. Sawahbesar (Dataran Rendah)"
+            - option "Kel. Sambirejo (Dataran Rendah)"
+            - option "Kel. Siwalan (Dataran Rendah)"
+            - option "Kel. Pandean Lamper (Dataran Rendah)"
+            - option "Kel. Gayamsari (Dataran Rendah)"
+            - option "Kel. Penggaron Lor (Pesisir)"
+            - option "Kel. Muktiharjo Lor (Pesisir)"
+            - option "Kel. Gebangsari (Pesisir)"
+            - option "Kel. Genuksari (Pesisir)"
+            - option "Kel. Banjardowo (Pesisir)"
+            - option "Kel. Karangroto (Pesisir)"
+            - option "Kel. Kudu (Pesisir)"
+            - option "Kel. Sembungharjo (Pesisir)"
+            - option "Kel. Bangetayu Wetan (Pesisir)"
+            - option "Kel. Bangetayu Kulon (Pesisir)"
+            - option "Kel. Trimulyo (Pesisir)"
+            - option "Kel. Terboyo Wetan (Pesisir)"
+            - option "Kel. Terboyo Kulon (Pesisir)"
+            - option "Kel. Penggaron Kidul (Dataran Rendah)"
+            - option "Kel. Tlogomulyo (Dataran Rendah)"
+            - option "Kel. Tlogosari Wetan (Dataran Rendah)"
+            - option "Kel. Tlogosari Kulon (Dataran Rendah)"
+            - option "Kel. Muktiharjo Kidul (Dataran Rendah)"
+            - option "Kel. Plamongan Sari (Dataran Rendah)"
+            - option "Kel. Gemah (Dataran Rendah)"
+            - option "Kel. Pedurungan Kidul (Dataran Rendah)"
+            - option "Kel. Pedurungan Lor (Dataran Rendah)"
+            - option "Kel. Pedurungan Tengah (Dataran Rendah)"
+            - option "Kel. Palebon (Dataran Rendah)"
+            - option "Kel. Kalicari (Dataran Rendah)"
+            - option "Kel. Bulustalan (Transisi)"
+            - option "Kel. Barusari (Transisi)"
+            - option "Kel. Randusari (Transisi)"
+            - option "Kel. Mugassari (Transisi)"
+            - option "Kel. Pleburan (Transisi)"
+            - option "Kel. Wonodri (Transisi)"
+            - option "Kel. Peterongan (Transisi)"
+            - option "Kel. Lamper Kidul (Transisi)"
+            - option "Kel. Lamper Lor (Transisi)"
+            - option "Kel. Lamper Tengah (Transisi)"
+            - option "Kel. Candi (Perbukitan)"
+            - option "Kel. Karanganyar Gunung (Perbukitan)"
+            - option "Kel. Jatingaleh (Perbukitan)"
+            - option "Kel. Kaliwiru (Perbukitan)"
+            - option "Kel. Wonotingal (Perbukitan)"
+            - option "Kel. Tegalsari (Perbukitan)"
+            - option "Kel. Jomblang (Perbukitan)"
+            - option "Kel. Sampangan (Perbukitan)"
+            - option "Kel. Bendan Duwur (Perbukitan)"
+            - option "Kel. Bendan Ngisor (Perbukitan)"
+            - option "Kel. Karangrejo (Perbukitan)"
+            - option "Kel. Gajahmungkur (Perbukitan)"
+            - option "Kel. Lempongsari (Perbukitan)"
+            - option "Kel. Petompon (Perbukitan)"
+            - option "Kel. Bendungan (Perbukitan)"
+            - option "Kel. Meteseh (Perbukitan)"
+            - option "Kel. Rowosari (Perbukitan)"
+            - option "Kel. Kramas (Perbukitan)"
+            - option "Kel. Tembalang (Perbukitan)"
+            - option "Kel. Bulusan (Perbukitan)"
+            - option "Kel. Mangunharjo (Perbukitan)"
+            - option "Kel. Sambiroto (Perbukitan)"
+            - option "Kel. Jangli (Perbukitan)"
+            - option "Kel. Tandang (Perbukitan)"
+            - option "Kel. Kedungmundu (Perbukitan)"
+            - option "Kel. Sendangguwo (Perbukitan)"
+            - option "Kel. Sendangmulyo (Perbukitan)"
+            - option "Kel. Pudakpayung (Perbukitan)"
+            - option "Kel. Gedawang (Perbukitan)"
+            - option "Kel. Jabungan (Perbukitan)"
+            - option "Kel. Padangsari (Perbukitan)"
+            - option "Kel. Banyumanik (Perbukitan)"
+            - option "Kel. Srondol Wetan (Perbukitan)"
+            - option "Kel. Pedalangan (Perbukitan)"
+            - option "Kel. Sumurboto (Perbukitan)"
+            - option "Kel. Srondol Kulon (Perbukitan)"
+            - option "Kel. Tinjomoyo (Perbukitan)"
+            - option "Kel. Ngesrep (Perbukitan)"
+            - option "Kel. Gunungpati (Perbukitan)"
+            - option "Kel. Plalangan (Perbukitan)"
+            - option "Kel. Sumurrejo (Perbukitan)"
+            - option "Kel. Pakintelan (Perbukitan)"
+            - option "Kel. Mangunsari (Perbukitan)"
+            - option "Kel. Ngijo (Perbukitan)"
+            - option "Kel. Patemon (Perbukitan)"
+            - option "Kel. Sekaran (Perbukitan)"
+            - option "Kel. Sukorejo (Perbukitan)"
+            - option "Kel. Sadeng (Perbukitan)"
+            - option "Kel. Kandri (Perbukitan)"
+            - option "Kel. Cepoko (Perbukitan)"
+            - option "Kel. Jatirejo (Perbukitan)"
+            - option "Kel. Nongkosawit (Perbukitan)"
+            - option "Kel. Pongangan (Perbukitan)"
+            - option "Kel. Kalisegoro (Perbukitan)"
+            - option "Kel. Kembangarum (Pesisir)"
+            - option "Kel. Manyaran (Pesisir)"
+            - option "Kel. Ngemplak Simongan (Pesisir)"
+            - option "Kel. Bongsari (Pesisir)"
+            - option "Kel. Bojongsalaman (Pesisir)"
+            - option "Kel. Cabean (Pesisir)"
+            - option "Kel. Salaman Mloyo (Pesisir)"
+            - option "Kel. Gisikdrono (Pesisir)"
+            - option "Kel. Kalibanteng Kidul (Pesisir)"
+            - option "Kel. Kalibanteng Kulon (Pesisir)"
+            - option "Kel. Krapyak (Pesisir)"
+            - option "Kel. Tambakharjo (Pesisir)"
+            - option "Kel. Tawangsari (Pesisir)"
+            - option "Kel. Tawangmas (Pesisir)"
+            - option "Kel. Karangayu (Pesisir)"
+            - option "Kel. Krobokan (Pesisir)"
+            - option "Kel. Cangkiran (Perbukitan)"
+            - option "Kel. Bubakan (Perbukitan)"
+            - option "Kel. Karangmalang (Perbukitan)"
+            - option "Kel. Polaman (Perbukitan)"
+            - option "Kel. Purwosari (Perbukitan)"
+            - option "Kel. Tambangan (Perbukitan)"
+            - option "Kel. Wonolopo (Perbukitan)"
+            - option "Kel. Mijen (Perbukitan)"
+            - option "Kel. Jatibarang (Perbukitan)"
+            - option "Kel. Kedungpane (Perbukitan)"
+            - option "Kel. Ngadirgo (Perbukitan)"
+            - option "Kel. Wonoplumbon (Perbukitan)"
+            - option "Kel. Pesantren (Perbukitan)"
+            - option "Kel. Jatisari (Perbukitan)"
+            - option "Kel. Podorejo (Transisi)"
+            - option "Kel. Wates (Transisi)"
+            - option "Kel. Bringin (Transisi)"
+            - option "Kel. Gondoriyo (Transisi)"
+            - option "Kel. Ngaliyan (Transisi)"
+            - option "Kel. Bambankerep (Transisi)"
+            - option "Kel. Kalipancur (Transisi)"
+            - option "Kel. Purwoyoso (Transisi)"
+            - option "Kel. Tambakaji (Transisi)"
+            - option "Kel. Wonosari (Transisi)"
+            - option "Kel. Jrakah (Pesisir)"
+            - option "Kel. Tugurejo (Pesisir)"
+            - option "Kel. Karanganyar (Pesisir)"
+            - option "Kel. Randugarut (Pesisir)"
+            - option "Kel. Mangkang Wetan (Pesisir)"
+            - option "Kel. Mangunharjo (Pesisir)"
+            - option "Kel. Mangkang Kulon (Pesisir)"
+          - generic [ref=f34e63]:
+            - generic [ref=f34e64]:
+              - button "+6j" [ref=f34e65] [cursor=pointer]
+              - button "+12j" [ref=f34e66] [cursor=pointer]
+              - button "+24j" [ref=f34e67] [cursor=pointer]
+              - button "+48j" [ref=f34e68] [cursor=pointer]
+              - button "+72j" [ref=f34e69] [cursor=pointer]
+            - button "Sync" [ref=f34e70] [cursor=pointer]
+      - main [ref=f34e77]:
+        - generic [ref=f34e78]:
+          - generic [ref=f34e79]:
+            - heading "Prakiraan Cuaca — Kel. Bandarharjo" [level=1] [ref=f34e80]
+            - paragraph [ref=f34e81]: Data meteorologi resmi API Publik BMKG terinterpolasi per 1 jam (WIB).
+          - generic [ref=f34e83]:
+            - img "Hujan" [ref=f34e207]
+            - generic [ref=f34e92]:
+              - generic [ref=f34e93]: SAAT INI
+              - generic [ref=f34e97]:
+                - generic [ref=f34e98]: 26 °C
+                - generic [ref=f34e99]: Hujan Ringan
+                - generic [ref=f34e100]: • di Kel. Bandarharjo
+              - generic [ref=f34e101]:
+                - generic [ref=f34e102]:
+                  - generic [ref=f34e106]: "Kelembapan:"
+                  - generic [ref=f34e107]: 92%
+                - generic [ref=f34e108]:
+                  - generic [ref=f34e113]: "Kecepatan Angin:"
+                  - generic [ref=f34e114]: 4,6 km/jam
+                - generic [ref=f34e115]:
+                  - generic [ref=f34e119]: "Arah Angin dari:"
+                  - generic [ref=f34e120]: Tenggara ↖
+          - generic [ref=f34e121]:
+            - generic [ref=f34e122]:
+              - heading "Prakiraan per Jam (WIB)" [level=2] [ref=f34e124]
+              - generic [ref=f34e127]:
+                - button "Geser Kiri" [ref=f34e128] [cursor=pointer]
+                - button "Geser Kanan" [ref=f34e131] [cursor=pointer]
+            - generic [ref=f34e136]:
+              - generic [ref=f34e212]:
+                - generic [ref=f34e213]: 19 Nov 2026
+                - generic [ref=f34e215]: "22.00"
+                - generic [ref=f34e216]:
+                  - generic [ref=f34e217]: CUACA & SUHU
+                  - img "Hujan" [ref=f34e218]
+                  - generic [ref=f34e223]: 26°
+                  - generic [ref=f34e224]: 92%
+                - generic [ref=f34e225]:
+                  - generic [ref=f34e226]: ANGIN
+                  - generic [ref=f34e227]: 4,6 km/j
+                  - generic [ref=f34e228]: Tenggara ↖
+              - generic [ref=f34e229]:
+                - generic [ref=f34e230]: "-"
+                - generic [ref=f34e232]: "23.00"
+                - generic [ref=f34e233]:
+                  - img "Hujan" [ref=f34e234]
+                  - generic [ref=f34e239]: 26°
+                  - generic [ref=f34e240]: 92%
+                - generic [ref=f34e241]:
+                  - generic [ref=f34e242]: 4,6 km/j
+                  - generic [ref=f34e243]: Tenggara ↖
+              - generic [ref=f34e244]:
+                - generic [ref=f34e245]: 20 Nov 2026
+                - generic [ref=f34e247]: "00.00"
+                - generic [ref=f34e248]:
+                  - img "Hujan" [ref=f34e249]
+                  - generic [ref=f34e254]: 26°
+                  - generic [ref=f34e255]: 92%
+                - generic [ref=f34e256]:
+                  - generic [ref=f34e257]: 4,6 km/j
+                  - generic [ref=f34e258]: Tenggara ↖
+              - generic [ref=f34e259]:
+                - generic [ref=f34e260]: "-"
+                - generic [ref=f34e262]: "01.00"
+                - generic [ref=f34e263]:
+                  - img "Hujan" [ref=f34e264]
+                  - generic [ref=f34e269]: 25°
+                  - generic [ref=f34e270]: 92%
+                - generic [ref=f34e271]:
+                  - generic [ref=f34e272]: 3,2 km/j
+                  - generic [ref=f34e273]: Tenggara ↖
+              - generic [ref=f34e274]:
+                - generic [ref=f34e275]: "-"
+                - generic [ref=f34e277]: "02.00"
+                - generic [ref=f34e278]:
+                  - img "Hujan" [ref=f34e279]
+                  - generic [ref=f34e284]: 25°
+                  - generic [ref=f34e285]: 92%
+                - generic [ref=f34e286]:
+                  - generic [ref=f34e287]: 3,2 km/j
+                  - generic [ref=f34e288]: Tenggara ↖
+              - generic [ref=f34e289]:
+                - generic [ref=f34e290]: "-"
+                - generic [ref=f34e292]: "03.00"
+                - generic [ref=f34e293]:
+                  - img "Hujan" [ref=f34e294]
+                  - generic [ref=f34e299]: 25°
+                  - generic [ref=f34e300]: 92%
+                - generic [ref=f34e301]:
+                  - generic [ref=f34e302]: 3,2 km/j
+                  - generic [ref=f34e303]: Tenggara ↖
+              - generic [ref=f34e304]:
+                - generic [ref=f34e305]: "-"
+                - generic [ref=f34e307]: "04.00"
+                - generic [ref=f34e308]:
+                  - img "Berawan" [ref=f34e309]
+                  - generic [ref=f34e311]: 24°
+                  - generic [ref=f34e312]: 91%
+                - generic [ref=f34e313]:
+                  - generic [ref=f34e314]: 9,5 km/j
+                  - generic [ref=f34e315]: Selatan ↑
+              - generic [ref=f34e316]:
+                - generic [ref=f34e317]: "-"
+                - generic [ref=f34e319]: "05.00"
+                - generic [ref=f34e320]:
+                  - img "Berawan" [ref=f34e321]
+                  - generic [ref=f34e323]: 24°
+                  - generic [ref=f34e324]: 91%
+                - generic [ref=f34e325]:
+                  - generic [ref=f34e326]: 9,5 km/j
+                  - generic [ref=f34e327]: Selatan ↑
+              - generic [ref=f34e328]:
+                - generic [ref=f34e329]: "-"
+                - generic [ref=f34e331]: "06.00"
+                - generic [ref=f34e332]:
+                  - img "Berawan" [ref=f34e333]
+                  - generic [ref=f34e335]: 24°
+                  - generic [ref=f34e336]: 91%
+                - generic [ref=f34e337]:
+                  - generic [ref=f34e338]: 9,5 km/j
+                  - generic [ref=f34e339]: Selatan ↑
+              - generic [ref=f34e340]:
+                - generic [ref=f34e341]: "-"
+                - generic [ref=f34e343]: "07.00"
+                - generic [ref=f34e344]:
+                  - img "Cerah Berawan" [ref=f34e345]
+                  - generic [ref=f34e352]: 26°
+                  - generic [ref=f34e353]: 88%
+                - generic [ref=f34e354]:
+                  - generic [ref=f34e355]: 9,4 km/j
+                  - generic [ref=f34e356]: Timur ←
+              - generic [ref=f34e357]:
+                - generic [ref=f34e358]: "-"
+                - generic [ref=f34e360]: "08.00"
+                - generic [ref=f34e361]:
+                  - img "Cerah Berawan" [ref=f34e362]
+                  - generic [ref=f34e369]: 26°
+                  - generic [ref=f34e370]: 88%
+                - generic [ref=f34e371]:
+                  - generic [ref=f34e372]: 9,4 km/j
+                  - generic [ref=f34e373]: Timur ←
+              - generic [ref=f34e374]:
+                - generic [ref=f34e375]: "-"
+                - generic [ref=f34e377]: "09.00"
+                - generic [ref=f34e378]:
+                  - img "Cerah Berawan" [ref=f34e379]
+                  - generic [ref=f34e386]: 26°
+                  - generic [ref=f34e387]: 88%
+                - generic [ref=f34e388]:
+                  - generic [ref=f34e389]: 9,4 km/j
+                  - generic [ref=f34e390]: Timur ←
+              - generic [ref=f34e391]:
+                - generic [ref=f34e392]: "-"
+                - generic [ref=f34e394]: "10.00"
+                - generic [ref=f34e395]:
+                  - img "Cerah Berawan" [ref=f34e396]
+                  - generic [ref=f34e403]: 30°
+                  - generic [ref=f34e404]: 69%
+                - generic [ref=f34e405]:
+                  - generic [ref=f34e406]: 6,4 km/j
+                  - generic [ref=f34e407]: Timur Laut ↙
+              - generic [ref=f34e408]:
+                - generic [ref=f34e409]: "-"
+                - generic [ref=f34e411]: "11.00"
+                - generic [ref=f34e412]:
+                  - img "Cerah Berawan" [ref=f34e413]
+                  - generic [ref=f34e420]: 30°
+                  - generic [ref=f34e421]: 69%
+                - generic [ref=f34e422]:
+                  - generic [ref=f34e423]: 6,4 km/j
+                  - generic [ref=f34e424]: Timur Laut ↙
+              - generic [ref=f34e425]:
+                - generic [ref=f34e426]: "-"
+                - generic [ref=f34e428]: "12.00"
+                - generic [ref=f34e429]:
+                  - img "Cerah Berawan" [ref=f34e430]
+                  - generic [ref=f34e437]: 30°
+                  - generic [ref=f34e438]: 69%
+                - generic [ref=f34e439]:
+                  - generic [ref=f34e440]: 6,4 km/j
+                  - generic [ref=f34e441]: Timur Laut ↙
+              - generic [ref=f34e442]:
+                - generic [ref=f34e443]: "-"
+                - generic [ref=f34e445]: "13.00"
+                - generic [ref=f34e446]:
+                  - img "Cerah Berawan" [ref=f34e447]
+                  - generic [ref=f34e454]: 28°
+                  - generic [ref=f34e455]: 82%
+                - generic [ref=f34e456]:
+                  - generic [ref=f34e457]: 13,5 km/j
+                  - generic [ref=f34e458]: Barat Laut ↘
+              - generic [ref=f34e459]:
+                - generic [ref=f34e460]: "-"
+                - generic [ref=f34e462]: "14.00"
+                - generic [ref=f34e463]:
+                  - img "Cerah Berawan" [ref=f34e464]
+                  - generic [ref=f34e471]: 28°
+                  - generic [ref=f34e472]: 82%
+                - generic [ref=f34e473]:
+                  - generic [ref=f34e474]: 13,5 km/j
+                  - generic [ref=f34e475]: Barat Laut ↘
+              - generic [ref=f34e476]:
+                - generic [ref=f34e477]: "-"
+                - generic [ref=f34e479]: "15.00"
+                - generic [ref=f34e480]:
+                  - img "Cerah Berawan" [ref=f34e481]
+                  - generic [ref=f34e488]: 28°
+                  - generic [ref=f34e489]: 82%
+                - generic [ref=f34e490]:
+                  - generic [ref=f34e491]: 13,5 km/j
+                  - generic [ref=f34e492]: Barat Laut ↘
+              - generic [ref=f34e493]:
+                - generic [ref=f34e494]: "-"
+                - generic [ref=f34e496]: "16.00"
+                - generic [ref=f34e497]:
+                  - img "Hujan" [ref=f34e498]
+                  - generic [ref=f34e503]: 27°
+                  - generic [ref=f34e504]: 85%
+                - generic [ref=f34e505]:
+                  - generic [ref=f34e506]: 8,7 km/j
+                  - generic [ref=f34e507]: Timur ←
+              - generic [ref=f34e508]:
+                - generic [ref=f34e509]: "-"
+                - generic [ref=f34e511]: "17.00"
+                - generic [ref=f34e512]:
+                  - img "Hujan" [ref=f34e513]
+                  - generic [ref=f34e518]: 27°
+                  - generic [ref=f34e519]: 85%
+                - generic [ref=f34e520]:
+                  - generic [ref=f34e521]: 8,7 km/j
+                  - generic [ref=f34e522]: Timur ←
+              - generic [ref=f34e523]:
+                - generic [ref=f34e524]: "-"
+                - generic [ref=f34e526]: "18.00"
+                - generic [ref=f34e527]:
+                  - img "Hujan" [ref=f34e528]
+                  - generic [ref=f34e533]: 27°
+                  - generic [ref=f34e534]: 85%
+                - generic [ref=f34e535]:
+                  - generic [ref=f34e536]: 8,7 km/j
+                  - generic [ref=f34e537]: Timur ←
+              - generic [ref=f34e538]:
+                - generic [ref=f34e539]: "-"
+                - generic [ref=f34e541]: "19.00"
+                - generic [ref=f34e542]:
+                  - img "Hujan" [ref=f34e543]
+                  - generic [ref=f34e548]: 25°
+                  - generic [ref=f34e549]: 92%
+                - generic [ref=f34e550]:
+                  - generic [ref=f34e551]: 6,2 km/j
+                  - generic [ref=f34e552]: Utara ↓
+              - generic [ref=f34e553]:
+                - generic [ref=f34e554]: "-"
+                - generic [ref=f34e556]: "20.00"
+                - generic [ref=f34e557]:
+                  - img "Hujan" [ref=f34e558]
+                  - generic [ref=f34e563]: 25°
+                  - generic [ref=f34e564]: 92%
+                - generic [ref=f34e565]:
+                  - generic [ref=f34e566]: 6,2 km/j
+                  - generic [ref=f34e567]: Utara ↓
+              - generic [ref=f34e568]:
+                - generic [ref=f34e569]: "-"
+                - generic [ref=f34e571]: "21.00"
+                - generic [ref=f34e572]:
+                  - img "Hujan" [ref=f34e573]
+                  - generic [ref=f34e578]: 25°
+                  - generic [ref=f34e579]: 92%
+                - generic [ref=f34e580]:
+                  - generic [ref=f34e581]: 6,2 km/j
+                  - generic [ref=f34e582]: Utara ↓
+              - generic [ref=f34e583]:
+                - generic [ref=f34e584]: "-"
+                - generic [ref=f34e586]: "22.00"
+                - generic [ref=f34e587]:
+                  - img "Hujan" [ref=f34e588]
+                  - generic [ref=f34e593]: 24°
+                  - generic [ref=f34e594]: 94%
+                - generic [ref=f34e595]:
+                  - generic [ref=f34e596]: 6,9 km/j
+                  - generic [ref=f34e597]: Timur ←
+              - generic [ref=f34e598]:
+                - generic [ref=f34e599]: "-"
+                - generic [ref=f34e601]: "23.00"
+                - generic [ref=f34e602]:
+                  - img "Hujan" [ref=f34e603]
+                  - generic [ref=f34e608]: 24°
+                  - generic [ref=f34e609]: 94%
+                - generic [ref=f34e610]:
+                  - generic [ref=f34e611]: 6,9 km/j
+                  - generic [ref=f34e612]: Timur ←
+              - generic [ref=f34e613]:
+                - generic [ref=f34e614]: 21 Nov 2026
+                - generic [ref=f34e616]: "00.00"
+                - generic [ref=f34e617]:
+                  - img "Hujan" [ref=f34e618]
+                  - generic [ref=f34e623]: 24°
+                  - generic [ref=f34e624]: 94%
+                - generic [ref=f34e625]:
+                  - generic [ref=f34e626]: 6,9 km/j
+                  - generic [ref=f34e627]: Timur ←
+              - generic [ref=f34e628]:
+                - generic [ref=f34e629]: "-"
+                - generic [ref=f34e631]: "01.00"
+                - generic [ref=f34e632]:
+                  - img "Berawan" [ref=f34e633]
+                  - generic [ref=f34e635]: 24°
+                  - generic [ref=f34e636]: 95%
+                - generic [ref=f34e637]:
+                  - generic [ref=f34e638]: 10,5 km/j
+                  - generic [ref=f34e639]: Tenggara ↖
+              - generic [ref=f34e640]:
+                - generic [ref=f34e641]: "-"
+                - generic [ref=f34e643]: "02.00"
+                - generic [ref=f34e644]:
+                  - img "Berawan" [ref=f34e645]
+                  - generic [ref=f34e647]: 24°
+                  - generic [ref=f34e648]: 95%
+                - generic [ref=f34e649]:
+                  - generic [ref=f34e650]: 10,5 km/j
+                  - generic [ref=f34e651]: Tenggara ↖
+              - generic [ref=f34e652]:
+                - generic [ref=f34e653]: "-"
+                - generic [ref=f34e655]: "03.00"
+                - generic [ref=f34e656]:
+                  - img "Berawan" [ref=f34e657]
+                  - generic [ref=f34e659]: 24°
+                  - generic [ref=f34e660]: 95%
+                - generic [ref=f34e661]:
+                  - generic [ref=f34e662]: 10,5 km/j
+                  - generic [ref=f34e663]: Tenggara ↖
+              - generic [ref=f34e664]:
+                - generic [ref=f34e665]: "-"
+                - generic [ref=f34e667]: "04.00"
+                - generic [ref=f34e668]:
+                  - img "Berawan" [ref=f34e669]
+                  - generic [ref=f34e671]: 24°
+                  - generic [ref=f34e672]: 95%
+                - generic [ref=f34e673]:
+                  - generic [ref=f34e674]: 7,0 km/j
+                  - generic [ref=f34e675]: Tenggara ↖
+              - generic [ref=f34e676]:
+                - generic [ref=f34e677]: "-"
+                - generic [ref=f34e679]: "05.00"
+                - generic [ref=f34e680]:
+                  - img "Berawan" [ref=f34e681]
+                  - generic [ref=f34e683]: 24°
+                  - generic [ref=f34e684]: 95%
+                - generic [ref=f34e685]:
+                  - generic [ref=f34e686]: 7,0 km/j
+                  - generic [ref=f34e687]: Tenggara ↖
+              - generic [ref=f34e688]:
+                - generic [ref=f34e689]: "-"
+                - generic [ref=f34e691]: "06.00"
+                - generic [ref=f34e692]:
+                  - img "Berawan" [ref=f34e693]
+                  - generic [ref=f34e695]: 24°
+                  - generic [ref=f34e696]: 95%
+                - generic [ref=f34e697]:
+                  - generic [ref=f34e698]: 7,0 km/j
+                  - generic [ref=f34e699]: Tenggara ↖
+              - generic [ref=f34e700]:
+                - generic [ref=f34e701]: "-"
+                - generic [ref=f34e703]: "07.00"
+                - generic [ref=f34e704]:
+                  - img "Cerah Berawan" [ref=f34e705]
+                  - generic [ref=f34e712]: 26°
+                  - generic [ref=f34e713]: 89%
+                - generic [ref=f34e714]:
+                  - generic [ref=f34e715]: 7,2 km/j
+                  - generic [ref=f34e716]: Timur ←
+              - generic [ref=f34e717]:
+                - generic [ref=f34e718]: "-"
+                - generic [ref=f34e720]: "08.00"
+                - generic [ref=f34e721]:
+                  - img "Cerah Berawan" [ref=f34e722]
+                  - generic [ref=f34e729]: 26°
+                  - generic [ref=f34e730]: 89%
+                - generic [ref=f34e731]:
+                  - generic [ref=f34e732]: 7,2 km/j
+                  - generic [ref=f34e733]: Timur ←
+              - generic [ref=f34e734]:
+                - generic [ref=f34e735]: "-"
+                - generic [ref=f34e737]: "09.00"
+                - generic [ref=f34e738]:
+                  - img "Cerah Berawan" [ref=f34e739]
+                  - generic [ref=f34e746]: 26°
+                  - generic [ref=f34e747]: 89%
+                - generic [ref=f34e748]:
+                  - generic [ref=f34e749]: 7,2 km/j
+                  - generic [ref=f34e750]: Timur ←
+              - generic [ref=f34e751]:
+                - generic [ref=f34e752]: "-"
+                - generic [ref=f34e754]: "10.00"
+                - generic [ref=f34e755]:
+                  - img "Cerah Berawan" [ref=f34e756]
+                  - generic [ref=f34e763]: 30°
+                  - generic [ref=f34e764]: 72%
+                - generic [ref=f34e765]:
+                  - generic [ref=f34e766]: 8,2 km/j
+                  - generic [ref=f34e767]: Timur Laut ↙
+              - generic [ref=f34e768]:
+                - generic [ref=f34e769]: "-"
+                - generic [ref=f34e771]: "11.00"
+                - generic [ref=f34e772]:
+                  - img "Cerah Berawan" [ref=f34e773]
+                  - generic [ref=f34e780]: 30°
+                  - generic [ref=f34e781]: 72%
+                - generic [ref=f34e782]:
+                  - generic [ref=f34e783]: 8,2 km/j
+                  - generic [ref=f34e784]: Timur Laut ↙
+              - generic [ref=f34e785]:
+                - generic [ref=f34e786]: "-"
+                - generic [ref=f34e788]: "12.00"
+                - generic [ref=f34e789]:
+                  - img "Cerah Berawan" [ref=f34e790]
+                  - generic [ref=f34e797]: 30°
+                  - generic [ref=f34e798]: 72%
+                - generic [ref=f34e799]:
+                  - generic [ref=f34e800]: 8,2 km/j
+                  - generic [ref=f34e801]: Timur Laut ↙
+              - generic [ref=f34e802]:
+                - generic [ref=f34e803]: "-"
+                - generic [ref=f34e805]: "13.00"
+                - generic [ref=f34e806]:
+                  - img "Cerah Berawan" [ref=f34e807]
+                  - generic [ref=f34e814]: 30°
+                  - generic [ref=f34e815]: 74%
+                - generic [ref=f34e816]:
+                  - generic [ref=f34e817]: 5,6 km/j
+                  - generic [ref=f34e818]: Barat →
+              - generic [ref=f34e819]:
+                - generic [ref=f34e820]: "-"
+                - generic [ref=f34e822]: "14.00"
+                - generic [ref=f34e823]:
+                  - img "Cerah Berawan" [ref=f34e824]
+                  - generic [ref=f34e831]: 30°
+                  - generic [ref=f34e832]: 74%
+                - generic [ref=f34e833]:
+                  - generic [ref=f34e834]: 5,6 km/j
+                  - generic [ref=f34e835]: Barat →
+              - generic [ref=f34e836]:
+                - generic [ref=f34e837]: "-"
+                - generic [ref=f34e839]: "15.00"
+                - generic [ref=f34e840]:
+                  - img "Cerah Berawan" [ref=f34e841]
+                  - generic [ref=f34e848]: 30°
+                  - generic [ref=f34e849]: 74%
+                - generic [ref=f34e850]:
+                  - generic [ref=f34e851]: 5,6 km/j
+                  - generic [ref=f34e852]: Barat →
+              - generic [ref=f34e853]:
+                - generic [ref=f34e854]: "-"
+                - generic [ref=f34e856]: "16.00"
+                - generic [ref=f34e857]:
+                  - img "Hujan" [ref=f34e858]
+                  - generic [ref=f34e863]: 27°
+                  - generic [ref=f34e864]: 83%
+                - generic [ref=f34e865]:
+                  - generic [ref=f34e866]: 3,9 km/j
+                  - generic [ref=f34e867]: Barat Laut ↘
+              - generic [ref=f34e868]:
+                - generic [ref=f34e869]: "-"
+                - generic [ref=f34e871]: "17.00"
+                - generic [ref=f34e872]:
+                  - img "Hujan" [ref=f34e873]
+                  - generic [ref=f34e878]: 27°
+                  - generic [ref=f34e879]: 83%
+                - generic [ref=f34e880]:
+                  - generic [ref=f34e881]: 3,9 km/j
+                  - generic [ref=f34e882]: Barat Laut ↘
+              - generic [ref=f34e883]:
+                - generic [ref=f34e884]: "-"
+                - generic [ref=f34e886]: "18.00"
+                - generic [ref=f34e887]:
+                  - img "Hujan" [ref=f34e888]
+                  - generic [ref=f34e893]: 27°
+                  - generic [ref=f34e894]: 83%
+                - generic [ref=f34e895]:
+                  - generic [ref=f34e896]: 3,9 km/j
+                  - generic [ref=f34e897]: Barat Laut ↘
+              - generic [ref=f34e898]:
+                - generic [ref=f34e899]: "-"
+                - generic [ref=f34e901]: "19.00"
+                - generic [ref=f34e902]:
+                  - img "Hujan" [ref=f34e903]
+                  - generic [ref=f34e908]: 26°
+                  - generic [ref=f34e909]: 89%
+                - generic [ref=f34e910]:
+                  - generic [ref=f34e911]: 5,4 km/j
+                  - generic [ref=f34e912]: Timur Laut ↙
+              - generic [ref=f34e913]:
+                - generic [ref=f34e914]: "-"
+                - generic [ref=f34e916]: "20.00"
+                - generic [ref=f34e917]:
+                  - img "Hujan" [ref=f34e918]
+                  - generic [ref=f34e923]: 26°
+                  - generic [ref=f34e924]: 89%
+                - generic [ref=f34e925]:
+                  - generic [ref=f34e926]: 5,4 km/j
+                  - generic [ref=f34e927]: Timur Laut ↙
+              - generic [ref=f34e928]:
+                - generic [ref=f34e929]: "-"
+                - generic [ref=f34e931]: "21.00"
+                - generic [ref=f34e932]:
+                  - img "Hujan" [ref=f34e933]
+                  - generic [ref=f34e938]: 26°
+                  - generic [ref=f34e939]: 89%
+                - generic [ref=f34e940]:
+                  - generic [ref=f34e941]: 5,4 km/j
+                  - generic [ref=f34e942]: Timur Laut ↙
+              - generic [ref=f34e943]:
+                - generic [ref=f34e944]: "-"
+                - generic [ref=f34e946]: "22.00"
+                - generic [ref=f34e947]:
+                  - img "Berawan" [ref=f34e948]
+                  - generic [ref=f34e950]: 26°
+                  - generic [ref=f34e951]: 93%
+                - generic [ref=f34e952]:
+                  - generic [ref=f34e953]: 7,0 km/j
+                  - generic [ref=f34e954]: Timur ←
+          - generic [ref=f34e138]:
+            - heading "Dampak Cuaca Lokal Terhadap Tinggi Muka Air" [level=3] [ref=f34e140]
+            - generic [ref=f34e143]:
+              - generic [ref=f34e144]:
+                - paragraph [ref=f34e145]: Akumulasi Hujan (24 Jam)
+                - paragraph [ref=f34e146]: 31,5 mm
+                - paragraph [ref=f34e147]: Input debit limpasan ke model XGBoost
+              - generic [ref=f34e148]:
+                - paragraph [ref=f34e149]: Kontribusi Cuaca BMKG (SHAP)
+                - paragraph [ref=f34e150]: 4.2%
+                - paragraph [ref=f34e151]: Pengaruh angin & hujan pada puncak air
+              - generic [ref=f34e152]:
+                - paragraph [ref=f34e153]: Sumber & Pembaruan
+                - paragraph [ref=f34e154]: API Publik BMKG
+                - paragraph [ref=f34e155]: 19 Nov 2026 21.39 WIB
+  - alert [ref=f34e156]

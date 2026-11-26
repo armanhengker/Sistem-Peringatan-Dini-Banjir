@@ -1,0 +1,17 @@
+[  314679ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/?_rsc=OPtZPV02u7UwdWjN:1
+[  314680ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/peta?_rsc=OPtZPV02u7UwdWjN:1
+[  314680ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/cuaca?_rsc=OPtZPV02u7UwdWjN:1
+[  314681ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/prediksi?_rsc=OPtZPV02u7UwdWjN:1
+[  314682ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/wilayah?_rsc=OPtZPV02u7UwdWjN:1
+[  314682ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/kalibrasi?_rsc=OPtZPV02u7UwdWjN:1
+[  314682ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/darurat?_rsc=OPtZPV02u7UwdWjN:1
+[  364953ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/wilayah?_rsc=OPtZPV02u7UwdWjN:1
+[  364960ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/prediksi?_rsc=OPtZPV02u7UwdWjN:1
+[  365122ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/cuaca?_rsc=OPtZPV02u7UwdWjN:1
+[  365140ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/peta?_rsc=OPtZPV02u7UwdWjN:1
+[  365626ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/peta?_rsc=bfnRxWWCGZqZ8ppu:1
+[  365627ms] [ERROR] Failed to fetch RSC payload for http://127.0.0.1:3001/peta. Falling back to browser navigation. TypeError: Failed to fetch
+    at n (http://127.0.0.1:3001/_next/static/chunks/41yg3r8a3egyx.js:2:37226)
+    at M (http://127.0.0.1:3001/_next/static/chunks/41yg3r8a3egyx.js:1:32952)
+    at async b (http://127.0.0.1:3001/_next/static/chunks/41yg3r8a3egyx.js:1:30395)
+    at async S (http://127.0.0.1:3001/_next/static/chunks/41yg3r8a3egyx.js:1:7975) @ http://127.0.0.1:3001/_next/static/chunks/41yg3r8a3egyx.js:1

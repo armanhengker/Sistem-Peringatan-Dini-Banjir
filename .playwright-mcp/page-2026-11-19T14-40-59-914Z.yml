@@ -1,0 +1,317 @@
+- generic [active] [ref=f35e1]:
+  - generic [ref=f35e2]:
+    - complementary [ref=f35e3]:
+      - generic [ref=f35e189]:
+        - link "Sira Logo Sira Sistem Informasi Rawan Banjir" [ref=f35e191] [cursor=pointer]:
+          - /url: /
+          - img "Sira Logo" [ref=f35e193]
+          - generic [ref=f35e194]:
+            - generic [ref=f35e195]: Sira
+            - generic [ref=f35e196]: Sistem Informasi Rawan Banjir
+        - navigation [ref=f35e197]:
+          - paragraph [ref=f35e198]: Menu Utama
+          - link "Dashboard" [ref=f35e199] [cursor=pointer]:
+            - /url: /
+          - link "Peta Sebaran" [ref=f35e206] [cursor=pointer]:
+            - /url: /peta
+          - link "Prakiraan Cuaca" [ref=f35e210] [cursor=pointer]:
+            - /url: /cuaca
+          - link "Analisis & Prediksi" [ref=f35e217] [cursor=pointer]:
+            - /url: /prediksi
+          - link "Data Wilayah" [ref=f35e222] [cursor=pointer]:
+            - /url: /wilayah
+          - link "Kalibrasi & Model" [ref=f35e226] [cursor=pointer]:
+            - /url: /kalibrasi
+          - link "Mitigasi & Darurat" [ref=f35e229] [cursor=pointer]:
+            - /url: /darurat
+        - generic [ref=f35e233]:
+          - generic [ref=f35e234]: Auto-Sync BIG × BMKG
+          - paragraph [ref=f35e237]: Pembaruan otomatis setiap 15 menit.
+          - paragraph [ref=f35e238]: 19 Nov 2026, 21:39:52 WIB
+    - generic [ref=f35e54]:
+      - banner [ref=f35e55]:
+        - generic [ref=f35e56]:
+          - combobox "Pilih Kelurahan" [ref=f35e62] [cursor=pointer]:
+            - option "Kel. Miroto (Dataran Rendah)"
+            - option "Kel. Brumbungan (Dataran Rendah)"
+            - option "Kel. Jagalan (Dataran Rendah)"
+            - option "Kel. Kranggan (Dataran Rendah)"
+            - option "Kel. Gabahan (Dataran Rendah)"
+            - option "Kel. Kembangsari (Dataran Rendah)"
+            - option "Kel. Sekayu (Dataran Rendah)"
+            - option "Kel. Pandansari (Dataran Rendah)"
+            - option "Kel. Bangunharjo (Dataran Rendah)"
+            - option "Kel. Kauman (Dataran Rendah)"
+            - option "Kel. Purwodinatan (Dataran Rendah)"
+            - option "Kel. Karangkidul (Dataran Rendah)"
+            - option "Kel. Pekunden (Dataran Rendah)"
+            - option "Kel. Pendrikan Kidul (Dataran Rendah)"
+            - option "Kel. Pendrikan Lor (Dataran Rendah)"
+            - option "Kel. Bandarharjo (Pesisir)" [selected]
+            - option "Kel. Bulu Lor (Pesisir)"
+            - option "Kel. Plombokan (Pesisir)"
+            - option "Kel. Purwosari (Pesisir)"
+            - option "Kel. Kuningan (Pesisir)"
+            - option "Kel. Panggung Lor (Pesisir)"
+            - option "Kel. Panggung Kidul (Pesisir)"
+            - option "Kel. Dadapsari (Pesisir)"
+            - option "Kel. Tanjung Mas (Pesisir)"
+            - option "Kel. Kemijen (Pesisir)"
+            - option "Kel. Rejomulyo (Dataran Rendah)"
+            - option "Kel. Mlatibaru (Dataran Rendah)"
+            - option "Kel. Mlatiharjo (Dataran Rendah)"
+            - option "Kel. Kebonagung (Dataran Rendah)"
+            - option "Kel. Bugangan (Dataran Rendah)"
+            - option "Kel. Sarirejo (Dataran Rendah)"
+            - option "Kel. Rejosari (Dataran Rendah)"
+            - option "Kel. Karangturi (Dataran Rendah)"
+            - option "Kel. Karangtempel (Dataran Rendah)"
+            - option "Kel. Tambakrejo (Pesisir)"
+            - option "Kel. Kaligawe (Dataran Rendah)"
+            - option "Kel. Sawahbesar (Dataran Rendah)"
+            - option "Kel. Sambirejo (Dataran Rendah)"
+            - option "Kel. Siwalan (Dataran Rendah)"
+            - option "Kel. Pandean Lamper (Dataran Rendah)"
+            - option "Kel. Gayamsari (Dataran Rendah)"
+            - option "Kel. Penggaron Lor (Pesisir)"
+            - option "Kel. Muktiharjo Lor (Pesisir)"
+            - option "Kel. Gebangsari (Pesisir)"
+            - option "Kel. Genuksari (Pesisir)"
+            - option "Kel. Banjardowo (Pesisir)"
+            - option "Kel. Karangroto (Pesisir)"
+            - option "Kel. Kudu (Pesisir)"
+            - option "Kel. Sembungharjo (Pesisir)"
+            - option "Kel. Bangetayu Wetan (Pesisir)"
+            - option "Kel. Bangetayu Kulon (Pesisir)"
+            - option "Kel. Trimulyo (Pesisir)"
+            - option "Kel. Terboyo Wetan (Pesisir)"
+            - option "Kel. Terboyo Kulon (Pesisir)"
+            - option "Kel. Penggaron Kidul (Dataran Rendah)"
+            - option "Kel. Tlogomulyo (Dataran Rendah)"
+            - option "Kel. Tlogosari Wetan (Dataran Rendah)"
+            - option "Kel. Tlogosari Kulon (Dataran Rendah)"
+            - option "Kel. Muktiharjo Kidul (Dataran Rendah)"
+            - option "Kel. Plamongan Sari (Dataran Rendah)"
+            - option "Kel. Gemah (Dataran Rendah)"
+            - option "Kel. Pedurungan Kidul (Dataran Rendah)"
+            - option "Kel. Pedurungan Lor (Dataran Rendah)"
+            - option "Kel. Pedurungan Tengah (Dataran Rendah)"
+            - option "Kel. Palebon (Dataran Rendah)"
+            - option "Kel. Kalicari (Dataran Rendah)"
+            - option "Kel. Bulustalan (Transisi)"
+            - option "Kel. Barusari (Transisi)"
+            - option "Kel. Randusari (Transisi)"
+            - option "Kel. Mugassari (Transisi)"
+            - option "Kel. Pleburan (Transisi)"
+            - option "Kel. Wonodri (Transisi)"
+            - option "Kel. Peterongan (Transisi)"
+            - option "Kel. Lamper Kidul (Transisi)"
+            - option "Kel. Lamper Lor (Transisi)"
+            - option "Kel. Lamper Tengah (Transisi)"
+            - option "Kel. Candi (Perbukitan)"
+            - option "Kel. Karanganyar Gunung (Perbukitan)"
+            - option "Kel. Jatingaleh (Perbukitan)"
+            - option "Kel. Kaliwiru (Perbukitan)"
+            - option "Kel. Wonotingal (Perbukitan)"
+            - option "Kel. Tegalsari (Perbukitan)"
+            - option "Kel. Jomblang (Perbukitan)"
+            - option "Kel. Sampangan (Perbukitan)"
+            - option "Kel. Bendan Duwur (Perbukitan)"
+            - option "Kel. Bendan Ngisor (Perbukitan)"
+            - option "Kel. Karangrejo (Perbukitan)"
+            - option "Kel. Gajahmungkur (Perbukitan)"
+            - option "Kel. Lempongsari (Perbukitan)"
+            - option "Kel. Petompon (Perbukitan)"
+            - option "Kel. Bendungan (Perbukitan)"
+            - option "Kel. Meteseh (Perbukitan)"
+            - option "Kel. Rowosari (Perbukitan)"
+            - option "Kel. Kramas (Perbukitan)"
+            - option "Kel. Tembalang (Perbukitan)"
+            - option "Kel. Bulusan (Perbukitan)"
+            - option "Kel. Mangunharjo (Perbukitan)"
+            - option "Kel. Sambiroto (Perbukitan)"
+            - option "Kel. Jangli (Perbukitan)"
+            - option "Kel. Tandang (Perbukitan)"
+            - option "Kel. Kedungmundu (Perbukitan)"
+            - option "Kel. Sendangguwo (Perbukitan)"
+            - option "Kel. Sendangmulyo (Perbukitan)"
+            - option "Kel. Pudakpayung (Perbukitan)"
+            - option "Kel. Gedawang (Perbukitan)"
+            - option "Kel. Jabungan (Perbukitan)"
+            - option "Kel. Padangsari (Perbukitan)"
+            - option "Kel. Banyumanik (Perbukitan)"
+            - option "Kel. Srondol Wetan (Perbukitan)"
+            - option "Kel. Pedalangan (Perbukitan)"
+            - option "Kel. Sumurboto (Perbukitan)"
+            - option "Kel. Srondol Kulon (Perbukitan)"
+            - option "Kel. Tinjomoyo (Perbukitan)"
+            - option "Kel. Ngesrep (Perbukitan)"
+            - option "Kel. Gunungpati (Perbukitan)"
+            - option "Kel. Plalangan (Perbukitan)"
+            - option "Kel. Sumurrejo (Perbukitan)"
+            - option "Kel. Pakintelan (Perbukitan)"
+            - option "Kel. Mangunsari (Perbukitan)"
+            - option "Kel. Ngijo (Perbukitan)"
+            - option "Kel. Patemon (Perbukitan)"
+            - option "Kel. Sekaran (Perbukitan)"
+            - option "Kel. Sukorejo (Perbukitan)"
+            - option "Kel. Sadeng (Perbukitan)"
+            - option "Kel. Kandri (Perbukitan)"
+            - option "Kel. Cepoko (Perbukitan)"
+            - option "Kel. Jatirejo (Perbukitan)"
+            - option "Kel. Nongkosawit (Perbukitan)"
+            - option "Kel. Pongangan (Perbukitan)"
+            - option "Kel. Kalisegoro (Perbukitan)"
+            - option "Kel. Kembangarum (Pesisir)"
+            - option "Kel. Manyaran (Pesisir)"
+            - option "Kel. Ngemplak Simongan (Pesisir)"
+            - option "Kel. Bongsari (Pesisir)"
+            - option "Kel. Bojongsalaman (Pesisir)"
+            - option "Kel. Cabean (Pesisir)"
+            - option "Kel. Salaman Mloyo (Pesisir)"
+            - option "Kel. Gisikdrono (Pesisir)"
+            - option "Kel. Kalibanteng Kidul (Pesisir)"
+            - option "Kel. Kalibanteng Kulon (Pesisir)"
+            - option "Kel. Krapyak (Pesisir)"
+            - option "Kel. Tambakharjo (Pesisir)"
+            - option "Kel. Tawangsari (Pesisir)"
+            - option "Kel. Tawangmas (Pesisir)"
+            - option "Kel. Karangayu (Pesisir)"
+            - option "Kel. Krobokan (Pesisir)"
+            - option "Kel. Cangkiran (Perbukitan)"
+            - option "Kel. Bubakan (Perbukitan)"
+            - option "Kel. Karangmalang (Perbukitan)"
+            - option "Kel. Polaman (Perbukitan)"
+            - option "Kel. Purwosari (Perbukitan)"
+            - option "Kel. Tambangan (Perbukitan)"
+            - option "Kel. Wonolopo (Perbukitan)"
+            - option "Kel. Mijen (Perbukitan)"
+            - option "Kel. Jatibarang (Perbukitan)"
+            - option "Kel. Kedungpane (Perbukitan)"
+            - option "Kel. Ngadirgo (Perbukitan)"
+            - option "Kel. Wonoplumbon (Perbukitan)"
+            - option "Kel. Pesantren (Perbukitan)"
+            - option "Kel. Jatisari (Perbukitan)"
+            - option "Kel. Podorejo (Transisi)"
+            - option "Kel. Wates (Transisi)"
+            - option "Kel. Bringin (Transisi)"
+            - option "Kel. Gondoriyo (Transisi)"
+            - option "Kel. Ngaliyan (Transisi)"
+            - option "Kel. Bambankerep (Transisi)"
+            - option "Kel. Kalipancur (Transisi)"
+            - option "Kel. Purwoyoso (Transisi)"
+            - option "Kel. Tambakaji (Transisi)"
+            - option "Kel. Wonosari (Transisi)"
+            - option "Kel. Jrakah (Pesisir)"
+            - option "Kel. Tugurejo (Pesisir)"
+            - option "Kel. Karanganyar (Pesisir)"
+            - option "Kel. Randugarut (Pesisir)"
+            - option "Kel. Mangkang Wetan (Pesisir)"
+            - option "Kel. Mangunharjo (Pesisir)"
+            - option "Kel. Mangkang Kulon (Pesisir)"
+          - generic [ref=f35e63]:
+            - generic [ref=f35e64]:
+              - button "+6j" [ref=f35e65] [cursor=pointer]
+              - button "+12j" [ref=f35e66] [cursor=pointer]
+              - button "+24j" [ref=f35e67] [cursor=pointer]
+              - button "+48j" [ref=f35e68] [cursor=pointer]
+              - button "+72j" [ref=f35e69] [cursor=pointer]
+            - button "Sync" [ref=f35e70] [cursor=pointer]
+      - main [ref=f35e77]:
+        - generic [ref=f35e78]:
+          - generic [ref=f35e80]:
+            - heading "Halo, Warga Kel. Bandarharjo!" [level=1] [ref=f35e81]
+            - paragraph [ref=f35e82]: Ringkasan kondisi pasang surut laut & cuaca terkini untuk 24 jam ke depan.
+          - generic [ref=f35e83]:
+            - generic [ref=f35e85]:
+              - generic [ref=f35e87]:
+                - generic [ref=f35e88]:
+                  - generic [ref=f35e89]: Status Potensi Rob
+                  - generic [ref=f35e90]: Siaga 4
+                - heading "Waspada" [level=2] [ref=f35e239]
+                - paragraph [ref=f35e92]: Memuat hasil analisis model Coupled XGBoost...
+              - generic [ref=f35e104]:
+                - generic [ref=f35e105]:
+                  - paragraph [ref=f35e106]: Curah Hujan
+                  - paragraph [ref=f35e109]: 2.7 mm
+                  - paragraph [ref=f35e110]: BMKG Aktual
+                - generic [ref=f35e111]:
+                  - paragraph [ref=f35e112]: Tinggi Air Puncak
+                  - paragraph [ref=f35e117]: 0.51 m
+                  - paragraph [ref=f35e118]: Surut Turun
+                - generic [ref=f35e119]:
+                  - paragraph [ref=f35e120]: Kecepatan Angin
+                  - paragraph [ref=f35e125]: 1.3 m/s
+                  - paragraph [ref=f35e126]: Arah Tenggara
+            - generic [ref=f35e128]:
+              - generic [ref=f35e130]:
+                - text: Cuaca BMKG Lokal
+                - generic [ref=f35e131]:
+                  - generic [ref=f35e132]: 26°C
+                  - generic [ref=f35e133]: Hujan Ringan
+                - paragraph [ref=f35e134]: Puncak pasang diprediksi pada 20 Nov 20:00 WIB
+              - generic [ref=f35e143]:
+                - generic [ref=f35e144]:
+                  - paragraph [ref=f35e145]: Pantauan Kota Semarang
+                  - paragraph [ref=f35e146]: 177 dari 177 Kecamatan berstatus Waspada/Siaga
+                - link "Lihat" [ref=f35e147] [cursor=pointer]:
+                  - /url: /wilayah
+          - generic [ref=f35e150]:
+            - generic [ref=f35e151]:
+              - generic [ref=f35e152]:
+                - heading "Tren Elevasi Muka Air — Kel. Bandarharjo" [level=3] [ref=f35e153]
+                - paragraph [ref=f35e154]: Pratinjau 24 jam pertama hasil kombinasi BIG SRGI & BMKG
+              - link [ref=f35e155] [cursor=pointer]:
+                - /url: /prediksi
+                - button "Analisis Lengkap" [ref=f35e156]
+            - application [ref=f35e241]:
+              - generic [ref=f35e252]:
+                - generic [ref=f35e253]:
+                  - generic [ref=f35e254]: 22:00
+                  - generic [ref=f35e256]: 23:00
+                  - generic [ref=f35e258]: 00:00
+                  - generic [ref=f35e260]: 01:00
+                  - generic [ref=f35e262]: 02:00
+                  - generic [ref=f35e264]: 03:00
+                  - generic [ref=f35e266]: 04:00
+                  - generic [ref=f35e268]: 05:00
+                  - generic [ref=f35e270]: 06:00
+                  - generic [ref=f35e272]: 07:00
+                  - generic [ref=f35e274]: 08:00
+                  - generic [ref=f35e276]: 09:00
+                  - generic [ref=f35e278]: 10:00
+                  - generic [ref=f35e280]: 11:00
+                  - generic [ref=f35e282]: 12:00
+                  - generic [ref=f35e284]: 13:00
+                  - generic [ref=f35e286]: 14:00
+                  - generic [ref=f35e288]: 15:00
+                  - generic [ref=f35e290]: 16:00
+                  - generic [ref=f35e292]: 17:00
+                  - generic [ref=f35e294]: 18:00
+                  - generic [ref=f35e296]: 19:00
+                  - generic [ref=f35e298]: 20:00
+                  - generic [ref=f35e300]: 21:00
+                - generic [ref=f35e302]:
+                  - generic [ref=f35e303]: "-0.6m"
+                  - generic [ref=f35e305]: "-0.3m"
+                  - generic [ref=f35e307]: 0m
+                  - generic [ref=f35e309]: 0.3m
+                  - generic [ref=f35e311]: 0.6m
+          - generic [ref=f35e162]:
+            - link [ref=f35e163] [cursor=pointer]:
+              - /url: /peta
+              - generic [ref=f35e167]:
+                - heading "Peta Sebaran" [level=3] [ref=f35e168]
+                - paragraph [ref=f35e169]: Eksplorasi pin risiko banjir rob di seluruh 177 kecamatan Kota Semarang.
+            - link [ref=f35e170] [cursor=pointer]:
+              - /url: /prediksi
+              - generic [ref=f35e177]:
+                - heading "Analisis & Prediksi" [level=3] [ref=f35e178]
+                - paragraph [ref=f35e179]: Bandingkan pasut BIG vs cuaca BMKG, kontribusi SHAP, dan unduh CSV.
+            - link [ref=f35e180] [cursor=pointer]:
+              - /url: /kalibrasi
+              - generic [ref=f35e185]:
+                - heading "Kalibrasi & Model" [level=3] [ref=f35e186]
+                - paragraph [ref=f35e187]: Sesuaikan dan simpan permanen elevasi lokal serta ambang batas wilayah.
+  - alert [ref=f35e188]
+  - generic [aria-hidden] [ref=f35e313]: "-0.6"

@@ -1,0 +1,104 @@
+- generic [ref=f9e2]:
+  - complementary [ref=f9e3]:
+    - generic [ref=f9e4]:
+      - link "Sira Logo Sira Sistem Informasi Rawan Banjir" [ref=f9e6] [cursor=pointer]:
+        - /url: /
+        - img "Sira Logo" [ref=f9e8]
+        - generic [ref=f9e9]:
+          - generic [ref=f9e10]: Sira
+          - generic [ref=f9e11]: Sistem Informasi Rawan Banjir
+      - navigation [ref=f9e12]:
+        - paragraph [ref=f9e13]: Menu Utama
+        - link "Dashboard" [ref=f9e14] [cursor=pointer]:
+          - /url: /
+        - link "Peta Sebaran" [ref=f9e21] [cursor=pointer]:
+          - /url: /peta
+        - link "Prakiraan Cuaca" [ref=f9e25] [cursor=pointer]:
+          - /url: /cuaca
+        - link "Analisis & Prediksi" [ref=f9e32] [cursor=pointer]:
+          - /url: /prediksi
+        - link "Data Wilayah" [ref=f9e37] [cursor=pointer]:
+          - /url: /wilayah
+        - link "Kalibrasi & Model" [ref=f9e41] [cursor=pointer]:
+          - /url: /kalibrasi
+        - link "Mitigasi & Darurat" [ref=f9e44] [cursor=pointer]:
+          - /url: /darurat
+      - generic [ref=f9e48]:
+        - generic [ref=f9e49]: Auto-Sync BIG × BMKG
+        - paragraph [ref=f9e52]: Pembaruan otomatis setiap 15 menit.
+        - paragraph [ref=f9e53]: Menyinkronkan...
+  - generic [ref=f9e54]:
+    - banner [ref=f9e55]:
+      - generic [ref=f9e56]:
+        - combobox "Pilih Kelurahan" [ref=f9e62] [cursor=pointer]:
+          - option "Kel. Bandarharjo (Pesisir)" [selected]
+        - generic [ref=f9e63]:
+          - generic [ref=f9e64]:
+            - button "+6j" [ref=f9e65] [cursor=pointer]
+            - button "+12j" [ref=f9e66] [cursor=pointer]
+            - button "+24j" [ref=f9e67] [cursor=pointer]
+            - button "+48j" [ref=f9e68] [cursor=pointer]
+            - button "+72j" [ref=f9e69] [cursor=pointer]
+          - button "Sync" [ref=f9e70] [cursor=pointer]
+    - main [ref=f9e77]:
+      - generic [ref=f9e78]:
+        - generic [ref=f9e80]:
+          - heading "Halo, Warga Kel. Bandarharjo!" [level=1] [ref=f9e81]
+          - paragraph [ref=f9e82]: Ringkasan kondisi pasang surut laut & cuaca terkini untuk 24 jam ke depan.
+        - generic [ref=f9e83]:
+          - generic [ref=f9e85]:
+            - generic [ref=f9e87]:
+              - generic [ref=f9e88]:
+                - generic [ref=f9e89]: Status Potensi Rob
+                - generic [ref=f9e90]: Siaga 4
+              - heading "Aman" [level=2] [ref=f9e91]
+              - paragraph [ref=f9e92]: Memuat hasil analisis model Coupled XGBoost...
+            - generic [ref=f9e104]:
+              - generic [ref=f9e105]:
+                - paragraph [ref=f9e106]: Curah Hujan
+                - paragraph [ref=f9e109]: "--"
+                - paragraph [ref=f9e110]: BMKG Aktual
+              - generic [ref=f9e111]:
+                - paragraph [ref=f9e112]: Tinggi Air Puncak
+                - paragraph [ref=f9e117]: "--"
+                - paragraph [ref=f9e118]: "-"
+              - generic [ref=f9e119]:
+                - paragraph [ref=f9e120]: Kecepatan Angin
+                - paragraph [ref=f9e125]: "--"
+                - paragraph [ref=f9e126]: Arah -
+          - generic [ref=f9e128]:
+            - generic [ref=f9e130]:
+              - text: Cuaca BMKG Lokal
+              - generic [ref=f9e131]:
+                - generic [ref=f9e132]: "--"
+                - generic [ref=f9e133]: "-"
+              - paragraph [ref=f9e134]: Puncak pasang diprediksi pada -
+            - generic [ref=f9e143]:
+              - generic [ref=f9e144]:
+                - paragraph [ref=f9e145]: Pantauan Kota Semarang
+                - paragraph [ref=f9e146]: 0 dari 16 Kecamatan berstatus Waspada/Siaga
+              - link "Lihat" [ref=f9e147] [cursor=pointer]:
+                - /url: /wilayah
+        - generic [ref=f9e151]:
+          - generic [ref=f9e152]:
+            - heading "Tren Elevasi Muka Air — Kel. Bandarharjo" [level=3] [ref=f9e153]
+            - paragraph [ref=f9e154]: Pratinjau 24 jam pertama hasil kombinasi BIG SRGI & BMKG
+          - link [ref=f9e155] [cursor=pointer]:
+            - /url: /prediksi
+            - button "Analisis Lengkap" [ref=f9e156]
+        - generic [ref=f9e162]:
+          - link [ref=f9e163] [cursor=pointer]:
+            - /url: /peta
+            - generic [ref=f9e167]:
+              - heading "Peta Sebaran" [level=3] [ref=f9e168]
+              - paragraph [ref=f9e169]: Eksplorasi pin risiko banjir rob di seluruh 177 kecamatan Kota Semarang.
+          - link [ref=f9e170] [cursor=pointer]:
+            - /url: /prediksi
+            - generic [ref=f9e177]:
+              - heading "Analisis & Prediksi" [level=3] [ref=f9e178]
+              - paragraph [ref=f9e179]: Bandingkan pasut BIG vs cuaca BMKG, kontribusi SHAP, dan unduh CSV.
+          - link [ref=f9e180] [cursor=pointer]:
+            - /url: /kalibrasi
+            - generic [ref=f9e185]:
+              - heading "Kalibrasi & Model" [level=3] [ref=f9e186]
+              - paragraph [ref=f9e187]: Sesuaikan dan simpan permanen elevasi lokal serta ambang batas wilayah.

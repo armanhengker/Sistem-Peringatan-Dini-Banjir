@@ -1,0 +1,7 @@
+[  706733ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/?_rsc=9vLfwyG2vDXgYCL6:1
+[  706735ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/peta?_rsc=9vLfwyG2vDXgYCL6:1
+[  706735ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/cuaca?_rsc=9vLfwyG2vDXgYCL6:1
+[  706736ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/prediksi?_rsc=9vLfwyG2vDXgYCL6:1
+[  706736ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/wilayah?_rsc=9vLfwyG2vDXgYCL6:1
+[  706736ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/kalibrasi?_rsc=9vLfwyG2vDXgYCL6:1
+[  706736ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3001/darurat?_rsc=9vLfwyG2vDXgYCL6:1

@@ -1,0 +1,129 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - time [ref=e6]: Selasa, 24 November 2026
+      - generic [ref=e7]:
+        - paragraph [ref=e8]:
+          - link "Standar Waktu Indonesia" [ref=e9] [cursor=pointer]:
+            - /url: https://jam.bmkg.go.id
+        - time [ref=e10]:
+          - generic [ref=e11]: "17 : 54 : 19"
+          - generic [ref=e12]: /
+          - generic [ref=e13]: "10 : 54 : 19 UTC"
+    - banner [ref=e14]:
+      - navigation "Menu Utama" [ref=e16]:
+        - link "Beranda" [ref=e18] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e25]:
+          - button "Peringatan Dini" [ref=e26] [cursor=pointer]
+          - button "Cuaca" [ref=e28] [cursor=pointer]
+          - button "Iklim" [ref=e30] [cursor=pointer]
+          - button "Gempa Bumi" [ref=e32] [cursor=pointer]
+          - button "Geofisika Terapan" [ref=e34] [cursor=pointer]
+          - button "Profil" [ref=e36] [cursor=pointer]
+        - link "Contact Center 196" [ref=e41] [cursor=pointer]:
+          - /url: /kontak
+  - main [ref=e45]:
+    - generic [ref=e47]:
+      - paragraph [ref=e48]: "404"
+      - heading "Laman Tidak Ditemukan" [level=1] [ref=e49]
+      - paragraph [ref=e50]: Maaf, kami tidak dapat menemukan laman yang Anda cari.
+      - link "Selengkapnya" [ref=e52] [cursor=pointer]:
+        - /url: /
+        - text: Kembali ke Beranda
+  - contentinfo "Footer" [ref=e53]:
+    - heading "Footer" [level=2] [ref=e54]
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - paragraph [ref=e66]: Badan Meteorologi, Klimatologi, dan Geofisika
+            - paragraph [ref=e67]: BMKG adalah lembaga yang melaksanakan tugas pemerintahan di bidang meteorologi, klimatologi, kualitas udara dan geofisika.
+          - generic [ref=e68]:
+            - heading "Kontak Kami" [level=3] [ref=e69]
+            - list [ref=e70]:
+              - listitem [ref=e71]:
+                - paragraph [ref=e76]: Jl. Angkasa I No.2 Kemayoran, Jakarta Pusat 10610, PO Box 3540 Jkt.
+              - listitem [ref=e77]:
+                - paragraph [ref=e82]: Contact Center (021) 196 Faks (021) 4246703
+              - listitem [ref=e83]:
+                - paragraph [ref=e89]: cc196[at]bmkg.go.id
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - heading "Dukungan" [level=3] [ref=e93]
+            - list [ref=e94]:
+              - listitem [ref=e95]:
+                - link "Informasi Cuaca" [ref=e96] [cursor=pointer]:
+                  - /url: https://cuaca.bmkg.go.id
+              - listitem [ref=e99]:
+                - link "Cuaca Maritim" [ref=e100] [cursor=pointer]:
+                  - /url: https://maritim.bmkg.go.id
+              - listitem [ref=e103]:
+                - link "Cuaca Penerbangan" [ref=e104] [cursor=pointer]:
+                  - /url: https://aviation.bmkg.go.id
+              - listitem [ref=e107]:
+                - link "Informasi Iklim" [ref=e108] [cursor=pointer]:
+                  - /url: https://iklim.bmkg.go.id
+              - listitem [ref=e111]:
+                - link "InaTEWS (Indonesia Tsunami Early Warning System)" [ref=e112] [cursor=pointer]:
+                  - /url: https://inatews.bmkg.go.id
+          - generic [ref=e115]:
+            - heading "Tautan" [level=3] [ref=e116]
+            - list [ref=e117]:
+              - listitem [ref=e118]:
+                - link "Pusat Pengembangan SDM" [ref=e119] [cursor=pointer]:
+                  - /url: https://ppsdm.bmkg.go.id
+              - listitem [ref=e122]:
+                - link "STMKG" [ref=e123] [cursor=pointer]:
+                  - /url: https://stmkg.ac.id
+              - listitem [ref=e126]:
+                - link "Dokumentasi Hukum (JDIH)" [ref=e127] [cursor=pointer]:
+                  - /url: https://jdih.bmkg.go.id
+              - listitem [ref=e130]:
+                - link "Data Online BMKG" [ref=e131] [cursor=pointer]:
+                  - /url: https://dataonline.bmkg.go.id
+              - listitem [ref=e134]:
+                - link "Portal SSO BMKG" [ref=e135] [cursor=pointer]:
+                  - /url: https://portal.bmkg.go.id
+          - generic [ref=e138]:
+            - heading "Aplikasi Info BMKG" [level=3] [ref=e139]
+            - generic [ref=e140]:
+              - link "Unduh Aplikasi Info BMKG di Google Play Store" [ref=e142] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.Info_BMKG
+              - link "Unduh Aplikasi Info BMKG di Apple Play Store" [ref=e158] [cursor=pointer]:
+                - /url: https://apps.apple.com/id/app/info-bmkg/id1114372539
+            - heading "Media Sosial" [level=3] [ref=e164]
+            - generic [ref=e165]:
+              - link "Kunjungi YouTube @infoBMKG" [ref=e167] [cursor=pointer]:
+                - /url: https://www.youtube.com/infoBMKG
+              - link "Kunjungi Facebook @infoBMKG" [ref=e171] [cursor=pointer]:
+                - /url: https://www.facebook.com/infoBMKG
+              - link "Kunjungi X @infoBMKG" [ref=e175] [cursor=pointer]:
+                - /url: https://x.com/infoBMKG
+              - link "Kunjungi Instagram @infoBMKG" [ref=e179] [cursor=pointer]:
+                - /url: https://www.instagram.com/infoBMKG
+              - link "Kunjungi Threads @infoBMKG" [ref=e183] [cursor=pointer]:
+                - /url: https://www.threads.com/@infobmkg
+              - link "Kunjungi TikTok @infoBMKG" [ref=e187] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@infoBMKG
+              - link "Kunjungi WhatsApp Channel @infoBMKG" [ref=e191] [cursor=pointer]:
+                - /url: https://whatsapp.com/channel/0029Va7gIOyBKfi4aw2cYy24
+            - img "TUV-SUD" [ref=e195]
+      - generic [ref=e196]:
+        - paragraph [ref=e197]: © 2026 - Badan Meteorologi, Klimatologi, dan Geofisika
+        - generic [ref=e198]:
+          - link "Kontak Kami" [ref=e199] [cursor=pointer]:
+            - /url: /kontak
+          - link "Peta Situs" [ref=e200] [cursor=pointer]:
+            - /url: /peta-situs
+          - link "Ketentuan Penggunaan" [ref=e201] [cursor=pointer]:
+            - /url: /ketentuan-penggunaan
+          - link "Kebijakan Privasi" [ref=e202] [cursor=pointer]:
+            - /url: /kebijakan-privasi
+        - button "Kembali ke atas" [ref=e204] [cursor=pointer]
+  - generic [ref=e207]:
+    - generic [ref=e208]:
+      - text: Hubungi via WhatsApp
+      - button "Tutup" [ref=e209] [cursor=pointer]
+    - link "Hubungi via WhatsApp" [ref=e212] [cursor=pointer]:
+      - /url: https://wa.me/6285280196196

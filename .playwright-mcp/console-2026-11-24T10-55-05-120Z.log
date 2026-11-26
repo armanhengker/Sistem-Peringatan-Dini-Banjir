@@ -1,0 +1,2 @@
+[  579236ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.bmkg.go.id/api/auth-token/refresh:1
+[  602670ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.bmkg.go.id/api/auth-token/refresh:1

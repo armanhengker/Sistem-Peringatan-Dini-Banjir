@@ -1,0 +1,63 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - link "Sira Logo Sira Sistem Informasi Rawan Banjir" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Sira Logo" [ref=e8]
+          - generic [ref=e9]:
+            - generic [ref=e10]: Sira
+            - generic [ref=e11]: Sistem Informasi Rawan Banjir
+        - navigation [ref=e12]:
+          - paragraph [ref=e13]: Menu Utama
+          - link "Dashboard" [ref=e14] [cursor=pointer]:
+            - /url: /
+          - link "Peta Sebaran" [ref=e21] [cursor=pointer]:
+            - /url: /peta
+          - link "Prakiraan Cuaca" [ref=e25] [cursor=pointer]:
+            - /url: /cuaca
+          - link "Analisis & Prediksi" [ref=e32] [cursor=pointer]:
+            - /url: /prediksi
+          - link "Data Wilayah" [ref=e37] [cursor=pointer]:
+            - /url: /wilayah
+          - link "Kalibrasi & Model" [ref=e41] [cursor=pointer]:
+            - /url: /kalibrasi
+          - link "Mitigasi & Darurat" [ref=e44] [cursor=pointer]:
+            - /url: /darurat
+        - generic [ref=e48]:
+          - generic [ref=e49]: Auto-Sync BIG × BMKG
+          - paragraph [ref=e52]: Pembaruan otomatis setiap 15 menit.
+          - paragraph [ref=e53]: Menyinkronkan...
+    - generic [ref=e54]:
+      - banner [ref=e55]:
+        - generic [ref=e56]:
+          - combobox "Pilih Kelurahan" [ref=e62] [cursor=pointer]:
+            - option "Kel. Bandarharjo (Pesisir)" [selected]
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - button "+6j" [ref=e65] [cursor=pointer]
+              - button "+12j" [ref=e66] [cursor=pointer]
+              - button "+24j" [ref=e67] [cursor=pointer]
+              - button "+48j" [ref=e68] [cursor=pointer]
+              - button "+72j" [ref=e69] [cursor=pointer]
+            - button "Sync" [ref=e70] [cursor=pointer]
+      - main [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e80]:
+              - heading "Peta Sebaran 177 Kelurahan" [level=1] [ref=e81]
+              - paragraph [ref=e82]: Klik pin kelurahan pada peta untuk melihat elevasi pasang dan cuaca BMKG (adm4) secara real-time.
+            - generic [ref=e83]: Menampilkan 0 dari 0 Kelurahan
+          - generic [ref=e84]:
+            - generic [ref=e85]:
+              - button "Semua" [ref=e86]
+              - button "Aman" [ref=e87]
+              - button "Waspada" [ref=e88]
+              - button "Siaga" [ref=e89]
+              - button "Awas" [ref=e90]
+            - generic [ref=e91]:
+              - combobox [ref=e92]:
+                - option "Semua Kecamatan (177 Kel.)" [selected]
+              - textbox "Cari kelurahan atau kode adm4..." [ref=e93]
+          - paragraph [ref=e98]: Pilih pin kelurahan pada peta untuk melihat detail.
+  - alert [ref=e99]

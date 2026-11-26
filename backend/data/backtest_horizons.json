@@ -1,0 +1,60 @@
+{
+  "origins": 12,
+  "window": "2026-11-18 20:00:00..2026-11-28 19:00:00",
+  "perfect_weather": {
+    "1": {
+      "mae_m": 0.0277,
+      "rmse_m": 0.0347,
+      "n": 12
+    },
+    "2": {
+      "mae_m": 0.0293,
+      "rmse_m": 0.0392,
+      "n": 12
+    },
+    "3": {
+      "mae_m": 0.0227,
+      "rmse_m": 0.0292,
+      "n": 12
+    },
+    "4": {
+      "mae_m": 0.0115,
+      "rmse_m": 0.0158,
+      "n": 12
+    },
+    "5": {
+      "mae_m": 0.0018,
+      "rmse_m": 0.0023,
+      "n": 12
+    }
+  },
+  "persist_weather": {
+    "1": {
+      "mae_m": 0.0273,
+      "rmse_m": 0.0348,
+      "n": 12
+    },
+    "2": {
+      "mae_m": 0.0271,
+      "rmse_m": 0.0389,
+      "n": 12
+    },
+    "3": {
+      "mae_m": 0.0155,
+      "rmse_m": 0.0223,
+      "n": 12
+    },
+    "4": {
+      "mae_m": 0.0101,
+      "rmse_m": 0.0112,
+      "n": 12
+    },
+    "5": {
+      "mae_m": 0.0154,
+      "rmse_m": 0.0165,
+      "n": 12
+    }
+  },
+  "note": "perfect=actual weather+harmonic at target (upper bound, isolates rollout error); persist=origin weather carried (lower bound). LIMITS: inputs are actuals, so BMKG forecast error is NOT included \u2014 operational error is larger; curve flat/decreasing because tide dominates and harmonic is near-truth in this calm window. Conclusion: rollout stable to 5h (no error explosion); +1h kept as siren-primary (freshest inputs, forward causality), full 1..5 shown.",
+  "siren_primary_h": 1
+}

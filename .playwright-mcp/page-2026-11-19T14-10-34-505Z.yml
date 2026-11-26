@@ -1,0 +1,87 @@
+- generic [ref=f5e2]:
+  - complementary [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - link "Sira Logo Sira Sistem Informasi Rawan Banjir" [ref=f5e6] [cursor=pointer]:
+        - /url: /
+        - img "Sira Logo" [ref=f5e8]
+        - generic [ref=f5e9]:
+          - generic [ref=f5e10]: Sira
+          - generic [ref=f5e11]: Sistem Informasi Rawan Banjir
+      - navigation [ref=f5e12]:
+        - paragraph [ref=f5e13]: Menu Utama
+        - link "Dashboard" [ref=f5e14] [cursor=pointer]:
+          - /url: /
+        - link "Peta Sebaran" [ref=f5e21] [cursor=pointer]:
+          - /url: /peta
+        - link "Prakiraan Cuaca" [ref=f5e25] [cursor=pointer]:
+          - /url: /cuaca
+        - link "Analisis & Prediksi" [ref=f5e32] [cursor=pointer]:
+          - /url: /prediksi
+        - link "Data Wilayah" [ref=f5e37] [cursor=pointer]:
+          - /url: /wilayah
+        - link "Kalibrasi & Model" [ref=f5e41] [cursor=pointer]:
+          - /url: /kalibrasi
+        - link "Mitigasi & Darurat" [ref=f5e44] [cursor=pointer]:
+          - /url: /darurat
+      - generic [ref=f5e48]:
+        - generic [ref=f5e49]: Auto-Sync BIG × BMKG
+        - paragraph [ref=f5e52]: Pembaruan otomatis setiap 15 menit.
+        - paragraph [ref=f5e53]: Menyinkronkan...
+  - generic [ref=f5e54]:
+    - banner [ref=f5e55]:
+      - generic [ref=f5e56]:
+        - combobox "Pilih Kelurahan" [ref=f5e62] [cursor=pointer]:
+          - option "Kel. Bandarharjo (Pesisir)" [selected]
+        - generic [ref=f5e63]:
+          - generic [ref=f5e64]:
+            - button "+6j" [ref=f5e65] [cursor=pointer]
+            - button "+12j" [ref=f5e66] [cursor=pointer]
+            - button "+24j" [ref=f5e67] [cursor=pointer]
+            - button "+48j" [ref=f5e68] [cursor=pointer]
+            - button "+72j" [ref=f5e69] [cursor=pointer]
+          - button "Sync" [ref=f5e70] [cursor=pointer]
+    - main [ref=f5e77]:
+      - generic [ref=f5e78]:
+        - generic [ref=f5e79]:
+          - heading "Prakiraan Cuaca — Kel. Bandarharjo" [level=1] [ref=f5e80]
+          - paragraph [ref=f5e81]: Data meteorologi resmi API Publik BMKG terinterpolasi per 1 jam (WIB).
+        - generic [ref=f5e83]:
+          - img "Cerah Berawan" [ref=f5e85]
+          - generic [ref=f5e92]:
+            - generic [ref=f5e93]: SAAT INI
+            - generic [ref=f5e97]:
+              - generic [ref=f5e98]: "--"
+              - generic [ref=f5e99]: Memuat...
+              - generic [ref=f5e100]: • di Kel. Bandarharjo
+            - generic [ref=f5e101]:
+              - generic [ref=f5e102]:
+                - generic [ref=f5e106]: "Kelembapan:"
+                - generic [ref=f5e107]: "--"
+              - generic [ref=f5e108]:
+                - generic [ref=f5e113]: "Kecepatan Angin:"
+                - generic [ref=f5e114]: "--"
+              - generic [ref=f5e115]:
+                - generic [ref=f5e119]: "Arah Angin dari:"
+                - generic [ref=f5e120]: "-"
+        - generic [ref=f5e121]:
+          - generic [ref=f5e122]:
+            - heading "Prakiraan per Jam (WIB)" [level=2] [ref=f5e124]
+            - generic [ref=f5e127]:
+              - button "Geser Kiri" [ref=f5e128] [cursor=pointer]
+              - button "Geser Kanan" [ref=f5e131] [cursor=pointer]
+          - generic [ref=f5e134]: Memuat jadwal prakiraan per jam BMKG...
+        - generic [ref=f5e138]:
+          - heading "Dampak Cuaca Lokal Terhadap Tinggi Muka Air" [level=3] [ref=f5e140]
+          - generic [ref=f5e143]:
+            - generic [ref=f5e144]:
+              - paragraph [ref=f5e145]: Akumulasi Hujan (24 Jam)
+              - paragraph [ref=f5e146]: 0,0 mm
+              - paragraph [ref=f5e147]: Input debit limpasan ke model XGBoost
+            - generic [ref=f5e148]:
+              - paragraph [ref=f5e149]: Kontribusi Cuaca BMKG (SHAP)
+              - paragraph [ref=f5e150]: "--"
+              - paragraph [ref=f5e151]: Pengaruh angin & hujan pada puncak air
+            - generic [ref=f5e152]:
+              - paragraph [ref=f5e153]: Sumber & Pembaruan
+              - paragraph [ref=f5e154]: API Publik BMKG
+              - paragraph [ref=f5e155]: Auto-Sync 15 Menit

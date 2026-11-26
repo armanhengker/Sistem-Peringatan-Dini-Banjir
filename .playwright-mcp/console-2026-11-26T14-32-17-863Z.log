@@ -1,0 +1,3 @@
+[    2912ms] [ERROR] A bad HTTP response code (404) was received when fetching the script. @ :1
+[    2913ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://pantaubanjir.semarangkota.go.id/manifest.json:1
+[    2915ms] [ERROR] Manifest fetch from https://pantaubanjir.semarangkota.go.id/manifest.json failed, code 404 @ https://pantaubanjir.semarangkota.go.id/cctv:1
